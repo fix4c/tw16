@@ -40,7 +40,7 @@ export default function AdUnit({
     <ins
       className={`adsbygoogle ${className ?? ""}`}
       style={{ display: "block" }}
-      data-ad-client="ca-pub-8501375619420785"
+      data-ad-client="ca-pub-5550313361262542"
       data-ad-slot={slot}
       data-ad-format={format}
       data-full-width-responsive={responsive ? "true" : "false"}
