@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Header } from "./components/Header";
 
 export default function NotFound() {
@@ -39,11 +39,6 @@ export default function NotFound() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-200 bg-white mt-auto">
-        <div className="max-w-3xl mx-auto px-6 py-6 text-xs text-slate-500 text-center">
-          <p>© {new Date().getFullYear()} tw16.net · 本站為非營利資訊導航站</p>
-        </div>
-      </footer>
-    </main>
+      </main>
   );
 }

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Header } from "../components/Header";
+import PageDisclaimer from "@/components/PageDisclaimer";
 
 type RankItem = { id: string; good_count: number; bad_count: number };
 
@@ -94,12 +95,9 @@ export default function RankingsPage() {
         )}
       </section>
 
-      <footer className="border-t border-slate-200 bg-white mt-auto">
-        <div className="max-w-3xl mx-auto px-6 py-6 text-xs text-slate-500 text-center">
-          <p>排行榜數據即時更新，僅供參考，不構成醫療機構評鑑之依據。</p>
-          <p className="mt-2">© {new Date().getFullYear()} tw16.net · 非營利資訊導航站</p>
-        </div>
-      </footer>
+      <PageDisclaimer>
+        排行榜數據即時更新，僅供參考，不構成醫療機構評鑑之依據。
+      </PageDisclaimer>
     </main>
   );
 }

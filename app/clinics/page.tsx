@@ -4,6 +4,7 @@ import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import rawData from "@/data/clinics.json";
 import { Header } from "../components/Header";
+import PageDisclaimer from "@/components/PageDisclaimer";
 
 type Clinic = { name: string; type: string; address: string; phone: string; specialty: string; };
 const clinics = (rawData as { clinics: Clinic[] }).clinics;
@@ -450,12 +451,10 @@ export default function ClinicsPage() {
       </section>
 
       <div id="turnstile-container" aria-hidden="true" style={{ position: "fixed", bottom: "10px", right: "10px", width: "300px", minHeight: "65px", zIndex: 9999 }} />
-      
-      <footer className="border-t border-slate-200 bg-slate-50 mt-auto">
-        <div className="max-w-5xl mx-auto px-6 py-6 text-xs text-slate-500">
-          <p>資料來源：衛生福利部中央健康保險署開放資料平台 · 每日更新</p>
-        </div>
-      </footer>
+
+      <PageDisclaimer>
+        資料來源：衛生福利部中央健康保險署開放資料平台 · 每日更新。
+      </PageDisclaimer>
     </main>
   );
 }

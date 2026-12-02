@@ -192,28 +192,6 @@ export default function HomePage() {
           ))}
         </div>
       </section>
-
-      <footer className="border-t border-slate-200 bg-slate-50 mt-auto">
-        <div className="max-w-5xl mx-auto px-6 py-8 text-xs text-slate-500 leading-relaxed">
-          <div className="mb-6 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-teal-700 text-xs font-medium">
-            <span>🏆</span>
-            <span>本站入圍衛福部 2006 年度優良健康資訊網站</span>
-          </div>
-          <p className="mb-2 font-semibold text-slate-700">醫療聲明</p>
-          <p className="mb-4">
-            本站內容僅供就醫參考，不能取代醫師診斷與個別化建議。若症狀緊急，請立即撥打 119 或前往急診。
-          </p>
-
-          <div className="flex gap-4 mb-4">
-            <Link href="/privacy" className="hover:text-teal-700 transition-colors">隱私權政策</Link>
-            <Link href="/disclaimer" className="hover:text-teal-700 transition-colors">免責聲明</Link>
-          </div>
-
-          <p className="text-slate-400">
-            © {new Date().getFullYear()} tw16.net · 本站為非營利資訊導航站
-          </p>
-        </div>
-      </footer>
     </main>
   );
 }

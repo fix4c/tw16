@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -95,11 +95,6 @@ export default function WaterCalculatorPage() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-200 bg-slate-50 mt-auto">
-        <div className="max-w-3xl mx-auto px-6 py-6 text-xs text-slate-500 text-center">
-          <p>© {new Date().getFullYear()} tw16.net · 本站為非營利資訊導航站</p>
-        </div>
-      </footer>
-    </main>
+      </main>
   );
 }

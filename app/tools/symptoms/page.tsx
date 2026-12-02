@@ -8,6 +8,7 @@ import { Header } from "../../components/Header";
 import { ToolNav } from "../../components/ToolNav";
 import { getSafeDepartments } from "@/lib/department-constants";
 import { getTriageReason } from "@/lib/triage";
+import PageDisclaimer from "@/components/PageDisclaimer";
 
 type Option = {
   label: string;
@@ -494,12 +495,9 @@ export default function SymptomsFlowPage() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-200 bg-white mt-auto">
-        <div className="max-w-3xl mx-auto px-6 py-6 text-xs text-slate-500 text-center">
-          <p className="mb-2">本工具僅供初步導航參考，無法取代專業醫師的診斷與治療。若症狀緊急，請立即撥打 119。</p>
-          <p>© {new Date().getFullYear()} tw16.net · 非營利資訊導航站</p>
-        </div>
-      </footer>
+      <PageDisclaimer>
+          本工具僅供初步導航參考，無法取代專業醫師的診斷與治療。若症狀緊急，請立即撥打 119。
+      </PageDisclaimer>
     </main>
   );
 }

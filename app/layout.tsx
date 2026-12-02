@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://tw16.net"),
@@ -86,7 +87,11 @@ export default function RootLayout({
           }}
         />
 
-        {children}
+        {/* 頁面內容用 div 包裹，避免與頁面內的 main 嵌套 */}
+        <div className="flex-1">{children}</div>
+
+        {/* 全站制式 Footer */}
+        <SiteFooter />
 
         {/* AdSense */}
         <script

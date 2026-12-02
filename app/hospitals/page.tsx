@@ -4,6 +4,7 @@ import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import rawData from "@/data/hospitals.json";
 import { Header } from "../components/Header";
+import PageDisclaimer from "@/components/PageDisclaimer";
 
 type Hospital = {
   id: string;
@@ -353,14 +354,9 @@ export default function HospitalsPage() {
         }}
       ></div>
 
-      <footer className="border-t border-slate-200 bg-slate-50 mt-auto">
-        <div className="max-w-5xl mx-auto px-6 py-6 text-xs text-slate-500">
-          <p className="mb-2">
-            本站僅提供掛號入口連結，不代為掛號、不處理個人醫療資料。掛號規則與看診時間請以各醫院官網公告為準。
-          </p>
-          <p>© {new Date().getFullYear()} tw16.net · 非營利資訊導航站</p>
-        </div>
-      </footer>
+      <PageDisclaimer>
+        本站僅提供掛號入口連結，不代為掛號、不處理個人醫療資料。掛號規則與看診時間請以各醫院官網公告為準。
+      </PageDisclaimer>
     </main>
   );
 }

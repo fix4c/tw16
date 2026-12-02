@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import rawData from "@/data/clinics.json";
 import { Header } from "../../components/Header";
@@ -305,11 +305,6 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
         )}
       </section>
 
-      <footer className="border-t border-slate-200 bg-white mt-auto">
-        <div className="max-w-5xl mx-auto px-6 py-6 text-xs text-slate-500 text-center">
-          <p>© {new Date().getFullYear()} tw16.net · 本站為非營利資訊導航站</p>
-        </div>
-      </footer>
-    </main>
+      </main>
   );
 }
