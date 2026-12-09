@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-08T12:08:23.764Z",
+  "lastUpdated": "2026-12-09T06:33:00.516Z",
   "headlines": [
     {
       "id": "H1wzmulr3Pfo7h1sg3i4bg",
-      "title": "國內新增麻疹境外移入個案 前往東南亞流行區請留意",
-      "summary": "疾病管制署公布國內新增1例前往越南旅遊後確診麻疹的境外移入個案，衛生單位已匡列120名接觸者進行監測。目前全球麻疹疫情持續，東南亞多國病例數較多，呼籲民眾出國時加強個人防護。",
-      "whyItMatters": "麻疹傳染力極強且可經由空氣傳播，出國前往流行地區應評估疫苗接種狀態並落實防護；返國後若有發燒或出疹症狀，請儘速就醫並告知旅遊史。",
+      "title": "出國旅遊防麻疹！中部新增1例越南境外移入病例",
+      "summary": "疾病管制署公布中部一名30多歲男性赴越南旅遊後確診麻疹，目前衛生單位已匡列120名相關接觸者進行監測。由於國際間及東南亞地區麻疹疫情持續，且麻疹傳染力極強可經由空氣傳播，民眾赴流行地區需特別加強防護。",
+      "whyItMatters": "若規劃前往越南或東南亞國家旅遊，應落實個人防護與衛生習慣；返國後若出現發燒、出疹或呼吸道症狀，應戴上口罩儘速就醫並主動告知旅遊史。",
       "sourceName": "疾病管制署",
       "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/H1wzmulr3Pfo7h1sg3i4bg?typeId=9",
       "sourceTier": 1,
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "fetchedAt": "2026-12-08T12:01:54.621Z"
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "fetchedAt": "2026-12-09T06:32:43.775Z"
     },
     {
-      "id": "PQSB8Huiq6rq40NEpLD2Xg",
-      "title": "輪狀病毒疫苗完成應變調度 幼兒公費接種將於明年開辦",
-      "summary": "因應部分醫療院所自費3劑型輪狀病毒疫苗短缺，疾管署已緊急調度1800劑公費疫苗支應自費需求，2劑型疫苗則維持穩定供應。此外，政府規劃於2027年1月1日起正式實施幼兒公費輪狀病毒疫苗接種政策。",
-      "whyItMatters": "家中有欲接種輪狀病毒疫苗的嬰幼兒，可先向醫療院所確認劑型與庫存；適齡幼兒家長亦可關注明年起的公費新制，依時程帶寶寶前往接種。",
-      "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/PQSB8Huiq6rq40NEpLD2Xg?typeId=9",
+      "id": "t634803",
+      "title": "迎春節放心買！食藥署啟動春節專案把關年節食安",
+      "summary": "因應農曆春節年菜與應景食品需求增加，食藥署聯合各地方政府衛生局啟動「春節複合式專案」。針對瓜子、香菇等常見年貨強化邊境查驗，並對國內年菜製造、販售與餐飲業者展開全面稽查與抽驗。",
+      "whyItMatters": "幫民眾在採買年貨與預購年菜時把關源頭與製程安全，減少買到違規或劣質食品的風險，保障全家春節期間的飲食衛生。",
+      "sourceName": "食品藥物管理署",
+      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "fetchedAt": "2026-12-08T12:01:54.621Z"
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "fetchedAt": "2026-12-09T06:32:43.775Z"
     },
     {
       "id": "t634764",
-      "title": "看懂骨密度檢查 雙能量X光與超音波篩檢差異解析",
-      "summary": "臨床診斷骨質疏鬆症主要以雙能量X光吸光式測定儀（DXA）檢測腰椎與髖部骨密度。足跟超音波（QUS）因無游離輻射且便利，多用於社區初步篩檢，但其數據無法取代標準DXA檢測結果。",
-      "whyItMatters": "若在社區接受超音波骨密度篩檢發現異常，應至醫療院所進一步接受標準DXA檢查，才能取得準確診斷並由醫師評估合適的治療或追蹤方案。",
+      "title": "別等骨折才發現！看懂骨密度檢測與診斷儀器差異",
+      "summary": "臨床診斷骨質疏鬆多使用雙能量X光吸光式測定儀（DXA）測量腰椎及髖部；而社區常見的足跟超音波（QUS）無輻射且便利，但數值不能直接替代DXA。若超音波篩檢異常，仍需至醫院接受DXA檢查以確診。",
+      "whyItMatters": "瞭解不同骨密度檢測工具的用途與差異，有助於早期發現骨質疏鬆風險，並在篩檢異常時及時尋求專業醫師評估，降低未來骨折發生的機會。",
       "sourceName": "食品藥物管理署",
       "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634764&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "fetchedAt": "2026-12-08T12:01:54.621Z"
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "fetchedAt": "2026-12-09T06:32:43.775Z"
     }
   ]
 }
