@@ -6,6 +6,8 @@ import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
 
+const PAGE_LIMIT = 200;
+
 export async function generateStaticParams() {
   const out: { category: string; city: string }[] = [];
   for (const cat of CATEGORIES) {
@@ -36,6 +38,8 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
   if (!(CITIES as readonly string[]).includes(cityName)) notFound();
 
   const list = filterByCity(loadCategory(category), cityName);
+  const visible = list.slice(0, PAGE_LIMIT);
+  const hasMore = list.length > PAGE_LIMIT;
 
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
@@ -54,8 +58,15 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
         <h1 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-3">
           {cityName} {meta.label}
         </h1>
-        <p className="text-slate-600 mb-8">
-          共 {list.length} 笔。来源：{meta.source}。
+        <p className="text-slate-600 mb-2">
+          共 {list.length} 笔{hasMore ? `，以下显示前 ${PAGE_LIMIT} 笔` : ""}。来源：{meta.source}。
+        </p>
+        <p className="text-sm text-slate-400 mb-8">
+          {hasMore ? (
+            <>资料量较大，建议使用<a href="/" className="text-teal-600 hover:underline mx-1">全站搜索</a>或切换到其他县市精确查找。</>
+          ) : (
+            <>资料由开放平台同步，如发现错误请<a href="/disclaimer" className="text-teal-600 hover:underline mx-1">回报</a>。</>
+          )}
         </p>
 
         <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
@@ -82,18 +93,25 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
             {cityName}目前无「{meta.label}」资料。可先回 <Link href={`/institutions/${category}`} className="underline">全国总览</Link> 浏览其他县市。
           </div>
         ) : (
-          <div className="grid md:grid-cols-2 gap-4">
-            {list.map((i, idx) => (
-              <article key={idx} className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
-                <h3 className="font-serif text-lg font-bold text-slate-900">{i.name}</h3>
-                <p className="text-sm text-slate-600 mt-2">{i.address}</p>
-                <p className="text-sm text-slate-500 mt-1">电话：{i.phone || "—"}</p>
-                {i.district && (
-                  <p className="text-xs text-slate-400 mt-2">行政区：{i.district}</p>
-                )}
-              </article>
-            ))}
-          </div>
+          <>
+            <div className="grid md:grid-cols-2 gap-4">
+              {visible.map((i, idx) => (
+                <article key={idx} className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
+                  <h3 className="font-serif text-lg font-bold text-slate-900">{i.name}</h3>
+                  <p className="text-sm text-slate-600 mt-2">{i.address}</p>
+                  <p className="text-sm text-slate-500 mt-1">电话：{i.phone || "—"}</p>
+                  {i.district && (
+                    <p className="text-xs text-slate-400 mt-2">行政区：{i.district}</p>
+                  )}
+                </article>
+              ))}
+            </div>
+            {hasMore ? (
+              <div className="text-center text-sm text-slate-400 mt-8">
+                还有 {list.length - PAGE_LIMIT} 笔未显示，请使用 <a href="/" className="text-teal-600 underline">全站搜索</a> 精确查找。
+              </div>
+            ) : null}
+          </>
         )}
       </section>
     </main>
