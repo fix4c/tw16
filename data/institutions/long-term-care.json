@@ -1,0 +1,21 @@
+{
+  "category": "long-term-care",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺北市私立安康長照機構",
+      "address": "臺北市文山區羅斯福路五段200號",
+      "phone": "(02)2930-1234",
+      "city": "臺北市",
+      "district": "文山區"
+    },
+    {
+      "name": "臺中市私立樂齡長照中心",
+      "address": "臺中市南屯區公益路二段88號",
+      "phone": "(04)2252-1234",
+      "city": "臺中市",
+      "district": "南屯區"
+    }
+  ]
+}

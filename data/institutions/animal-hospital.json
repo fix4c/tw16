@@ -1,0 +1,21 @@
+{
+  "category": "animal-hospital",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺大動物醫院",
+      "address": "臺北市大安區基隆路三段153號",
+      "phone": "(02)2739-6828",
+      "city": "臺北市",
+      "district": "大安區"
+    },
+    {
+      "name": "中興大學獸醫教學醫院",
+      "address": "臺中市南區國光路250號",
+      "phone": "(04)2287-0180",
+      "city": "臺中市",
+      "district": "南區"
+    }
+  ]
+}

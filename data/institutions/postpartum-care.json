@@ -1,0 +1,21 @@
+{
+  "category": "postpartum-care",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺北市私立薇閣產後護理之家",
+      "address": "臺北市中山區樂群三路100號",
+      "phone": "(02)8501-1234",
+      "city": "臺北市",
+      "district": "中山區"
+    },
+    {
+      "name": "臺中市私立璽悅產後護理之家",
+      "address": "臺中市西屯區市政北二路200號",
+      "phone": "(04)2258-1234",
+      "city": "臺中市",
+      "district": "西屯區"
+    }
+  ]
+}

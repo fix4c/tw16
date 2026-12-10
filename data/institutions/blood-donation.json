@@ -1,0 +1,21 @@
+{
+  "category": "blood-donation",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "台北捐血中心",
+      "address": "臺北市北投區立德路11號",
+      "phone": "(02)2897-1000",
+      "city": "臺北市",
+      "district": "北投區"
+    },
+    {
+      "name": "台中捐血中心",
+      "address": "臺中市西屯區中港路三段160號",
+      "phone": "(04)2461-2345",
+      "city": "臺中市",
+      "district": "西屯區"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "category": "smoking-cessation",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺大醫院戒烟门诊",
+      "address": "臺北市中正區中山南路7號",
+      "phone": "(02)2312-3456",
+      "city": "臺北市",
+      "district": "中正區"
+    },
+    {
+      "name": "中國醫藥大學附設醫院戒烟门诊",
+      "address": "臺中市北區育德路2號",
+      "phone": "(04)2205-2121",
+      "city": "臺中市",
+      "district": "北區"
+    }
+  ]
+}

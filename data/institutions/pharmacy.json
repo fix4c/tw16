@@ -1,0 +1,21 @@
+{
+  "category": "pharmacy",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "博登藥局",
+      "address": "臺北市大安區復興南路二段123號",
+      "phone": "(02)2700-1234",
+      "city": "臺北市",
+      "district": "大安區"
+    },
+    {
+      "name": "大樹藥局臺中店",
+      "address": "臺中市西屯區臺灣大道三段99號",
+      "phone": "(04)2251-1234",
+      "city": "臺中市",
+      "district": "西屯區"
+    }
+  ]
+}

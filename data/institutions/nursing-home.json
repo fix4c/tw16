@@ -1,0 +1,21 @@
+{
+  "category": "nursing-home",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺北市私立慈安護理之家",
+      "address": "臺北市士林區中山北路六段200號",
+      "phone": "(02)2831-1234",
+      "city": "臺北市",
+      "district": "士林區"
+    },
+    {
+      "name": "臺中市私立康寧護理之家",
+      "address": "臺中市北屯區文心路四段500號",
+      "phone": "(04)2238-1234",
+      "city": "臺中市",
+      "district": "北屯區"
+    }
+  ]
+}

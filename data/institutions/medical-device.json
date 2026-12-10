@@ -1,0 +1,27 @@
+{
+  "category": "medical-device",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "台灣醫材股份有限公司",
+      "address": "臺北市內湖區瑞光路300號",
+      "phone": "(02)2658-1234",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "licenseNo": "衛署醫器製字第000001號"
+      }
+    },
+    {
+      "name": "中部醫材有限公司",
+      "address": "臺中市南屯區工業區一路50號",
+      "phone": "(04)2359-1234",
+      "city": "臺中市",
+      "district": "南屯區",
+      "extra": {
+        "licenseNo": "衛署醫器製字第000002號"
+      }
+    }
+  ]
+}

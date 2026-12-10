@@ -1,0 +1,21 @@
+{
+  "category": "health-center",
+  "updatedAt": "2026-12-10",
+  "count": 2,
+  "institutions": [
+    {
+      "name": "臺北市大安區健康服務中心",
+      "address": "臺北市大安區辛亥路三段15號",
+      "phone": "(02)2733-1234",
+      "city": "臺北市",
+      "district": "大安區"
+    },
+    {
+      "name": "臺中市北區衛生所",
+      "address": "臺中市北區健行路321號",
+      "phone": "(04)2231-1234",
+      "city": "臺中市",
+      "district": "北區"
+    }
+  ]
+}
