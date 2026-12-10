@@ -44,3 +44,11 @@ next-env.d.ts
 .dev.vars
 
 .wrangler/
+
+# 原始下? CSV（体?大，不入?）
+/raw/
+
+
+# ETL ????
+data/institutions/_preview/
+
