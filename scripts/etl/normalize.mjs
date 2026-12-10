@@ -1,0 +1,55 @@
+export const CITY_ALIAS = new Map([
+  ["台北市", "臺北市"], ["台北", "臺北市"], ["臺北", "臺北市"],
+  ["台中市", "臺中市"], ["台中", "臺中市"], ["臺中", "臺中市"],
+  ["台南市", "臺南市"], ["台南", "臺南市"], ["臺南", "臺南市"],
+  ["台東縣", "臺東縣"], ["台東", "臺東縣"],
+]);
+
+const CITY_LIST = [
+  "基隆市", "臺北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣",
+  "臺中市", "彰化縣", "南投縣", "雲林縣", "嘉義市", "嘉義縣",
+  "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣",
+  "澎湖縣", "金門縣", "連江縣",
+];
+
+/** 从地址字符串开头解析县市；兼容 台/臺 */
+export function parseCity(address) {
+  if (!address) return null;
+  const trimmed = address.trim();
+  for (const city of CITY_LIST) {
+    if (trimmed.startsWith(city)) return city;
+    // 台 ↔ 臺 互换尝试
+    const alt = city.replace(/臺/g, "台");
+    if (trimmed.startsWith(alt)) return city;
+  }
+  // 模糊：前 3 个字
+  const head = trimmed.slice(0, 3);
+  return CITY_ALIAS.get(head) ?? null;
+}
+
+/** 从地址抽出行政区（县市之后到「区/乡/镇/市」为止） */
+export function parseDistrict(address, city) {
+  if (!address || !city) return undefined;
+  const rest = address.slice(city.length);
+  const m = rest.match(/^(.{1,5}?[區鄉鎮市])/);
+  return m ? m[1] : undefined;
+}
+
+/** 台湾电话格式化：(02)2501-3862 / 04-2231-1234 / 0912-345-678 */
+export function formatPhone(raw) {
+  if (!raw) return "";
+  const digits = raw.replace(/[^\d]/g, "");
+  if (!digits) return "";
+  if (digits.startsWith("09") && digits.length === 10) {
+    return `${digits.slice(0, 4)}-${digits.slice(4, 7)}-${digits.slice(7)}`;
+  }
+  if (digits.startsWith("0") && digits.length >= 9) {
+    const areaLen = digits[1] === "2" || digits[1] === "4" || digits[1] === "3" ? 2 : 3;
+    const area = digits.slice(0, areaLen);
+    const rest = digits.slice(areaLen);
+    const mid = rest.length > 4 ? rest.slice(0, rest.length - 4) : rest;
+    const tail = rest.length > 4 ? rest.slice(-4) : "";
+    return tail ? `(${area})${mid}-${tail}` : `(${area})${mid}`;
+  }
+  return raw.trim();
+}
