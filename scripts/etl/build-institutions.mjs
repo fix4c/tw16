@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { readCsvAuto } from "./read-csv.mjs";
-import { parseCity, parseDistrict, formatPhone } from "./normalize.mjs";
+import { parseCity, parseDistrict, formatPhone, fixLegacyCounty } from "./normalize.mjs";
 
 const ROOT = process.cwd();
 const RAW_DIR = path.join(ROOT, "raw");
@@ -269,6 +269,7 @@ function processCategory(category, adapter, csvFiles) {
       let mapped;
       try { mapped = adapter.map(row); } catch { continue; }
       if (!mapped.name || !mapped.address) continue;
+      mapped.address = fixLegacyCounty(mapped.address);
       const city = parseCity(mapped.address) || parseCity(mapped._rawCity);
       if (!city) continue;
       const district = parseDistrict(mapped.address, city);

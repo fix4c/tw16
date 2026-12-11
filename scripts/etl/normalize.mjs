@@ -53,3 +53,19 @@ export function formatPhone(raw) {
   }
   return raw.trim();
 }
+/** 舊縣名 → 現行縣市（2010、2014 升格前的地址） */
+const LEGACY_PREFIX = [
+  ["桃園縣", "桃園市"],
+  ["臺北縣", "新北市"], ["台北縣", "新北市"],
+  ["臺中縣", "臺中市"], ["台中縣", "臺中市"],
+  ["臺南縣", "臺南市"], ["台南縣", "臺南市"],
+  ["高雄縣", "高雄市"],
+];
+export function fixLegacyCounty(address) {
+  if (!address) return address;
+  const a = address.trim();
+  for (const [oldName, newName] of LEGACY_PREFIX) {
+    if (a.startsWith(oldName)) return newName + a.slice(oldName.length);
+  }
+  return a;
+}
