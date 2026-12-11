@@ -20,61 +20,60 @@ const ADAPTERS = {
     }),
   },
 
-"long-term-care": {
-  map: (row) => {
-    const r = {};
-    for (const k of Object.keys(row)) r[k.trim()] = row[k];
-    return {
-      name: r["機構名稱"] || r["名稱"] || r["單位名稱"] || r["title"],
-      address: r["地址全址"] || r["地址"] || r["長照地址"] || r["address"],
-      phone: r["機構電話"] || r["電話"] || r["telephone"],
-      _rawCity: r["縣市"] || r["特約縣市"] || r["縣市別"] || "",
-      _extra: {
-        code: r["機構代碼"] || r["機構代碼 "] || r["編號"],
-        type: r["機構種類"] || r["類別"] || r["屬性"],
-      },
-      _dedupeKey: r["機構代碼"] || r["機構代碼 "] || r["編號"] || null,
-    };
-  },
-},
-
-"smoking-cessation": {
-  map: (row) => {
-    const r = {};
-    for (const k of Object.keys(row)) r[k.trim()] = row[k];
-    return {
-      name: r["院所名稱"] || r["機構名稱"] || r["醫事機構名稱"],
-      address: r["地址"] || r["機構地址"],
-      phone: r["電話"] || r["機構電話"] || r["市話"],
-      _rawCity: r["縣市"] || r["縣市別"] || "",
-      _extra: {
-        type: r["醫事機構類別"] || r["機構層級"] || r["層級"],
-        code: r["院所代碼"] || r["醫事機構代碼"],
-      },
-      _dedupeKey: r["院所代碼"] || r["醫事機構代碼"] || null,
-    };
-  },
-},
-
-"medical-device": {
-  map: (row) => ({
-    name: row["機構名稱"],
-    address: row["地址"],
-    phone: row["電話"],
-    _rawCity: row["縣市"] || "",
-    _extra: {
-      code: row["機構代碼"],
-      type: row["種類"],
-      status: row["開業狀態"],
+  "long-term-care": {
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      return {
+        name: r["機構名稱"] || r["名稱"] || r["單位名稱"] || r["title"],
+        address: r["地址全址"] || r["地址"] || r["長照地址"] || r["address"],
+        phone: r["機構電話"] || r["電話"] || r["telephone"],
+        _rawCity: r["縣市"] || r["特約縣市"] || r["縣市別"] || "",
+        _extra: {
+          code: r["機構代碼"] || r["機構代碼 "] || r["編號"],
+          type: r["機構種類"] || r["類別"] || r["屬性"],
+        },
+        _dedupeKey: r["機構代碼"] || r["機構代碼 "] || r["編號"] || null,
+      };
     },
-    _dedupeKey: row["機構代碼"],
-  }),
-  // 只保留营业中或状态为空的记录，过滤掉歇业
-  _filter: (r) => {
-    const status = (r["開業狀態"] || "").trim();
-    return status === "" || status === "開業";
   },
-},
+
+  "smoking-cessation": {
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      return {
+        name: r["院所名稱"] || r["機構名稱"] || r["醫事機構名稱"],
+        address: r["地址"] || r["機構地址"],
+        phone: r["電話"] || r["機構電話"] || r["市話"],
+        _rawCity: r["縣市"] || r["縣市別"] || "",
+        _extra: {
+          type: r["醫事機構類別"] || r["機構層級"] || r["層級"],
+          code: r["院所代碼"] || r["醫事機構代碼"],
+        },
+        _dedupeKey: r["院所代碼"] || r["醫事機構代碼"] || null,
+      };
+    },
+  },
+
+  "medical-device": {
+    map: (row) => ({
+      name: row["機構名稱"],
+      address: row["地址"],
+      phone: row["電話"],
+      _rawCity: row["縣市"] || "",
+      _extra: {
+        code: row["機構代碼"],
+        type: row["種類"],
+        status: row["開業狀態"],
+      },
+      _dedupeKey: row["機構代碼"],
+    }),
+    _filter: (r) => {
+      const status = (r["開業狀態"] || "").trim();
+      return status === "" || status === "開業";
+    },
+  },
 
   "nursing-home": {
     map: (row) => ({
@@ -89,10 +88,8 @@ const ADAPTERS = {
       _dedupeKey: row["機構代碼"] || row["機構代碼 "] || null,
     }),
     _filter: (r) => {
-      // 容错多种列名
       const type = (r["機構類別"] || r["機構類型"] || r["類型"] || r["類別"] || "").toString().trim();
       if (!type) return false;
-      // 一般护理之家才留，排除产后护理（产后单独走 postpartum-care）
       return type.includes("一般護理之家") || type.includes("一般护理之家");
     },
   },
@@ -112,45 +109,129 @@ const ADAPTERS = {
     _filter: (r) => {
       const type = (r["機構類別"] || r["機構類型"] || r["類型"] || r["類別"] || "").toString().trim();
       if (!type) return false;
-      // 产后护理之家才留
       return type.includes("產後護理") || type.includes("产后护理") || type.includes("產後");
     },
   },
+
   "animal-hospital": {
-    map: (row) => ({
-      name: row["機構名稱"] || row["醫院名稱"] || row["Name"],
-      address: row["機構地址"] || row["地址"] || row["Address"],
-      phone: row["機構電話"] || row["電話"] || row["Phone"],
-      _rawCity: row["縣市"] || row["Area"] || "",
-      _extra: { license: row["字號"] || row["開業證號"], vet: row["負責獸醫"] },
-    }),
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+
+      // 1. cityHint 初始值（桃园用「地區」）
+      let cityHint = r["縣市"] || r["地區"] || r["Area"] || "";
+
+      // 2. 桃园：地區是纯区名 → 映射到桃园市
+      const districtToCity = {
+        "桃園區": "桃園市", "中壢區": "桃園市", "大溪區": "桃園市",
+        "楊梅區": "桃園市", "蘆竹區": "桃園市", "大園區": "桃園市",
+        "龜山區": "桃園市", "八德區": "桃園市", "龍潭區": "桃園市",
+        "平鎮區": "桃園市", "新屋區": "桃園市", "觀音區": "桃園市",
+        "復興區": "桃園市",
+      };
+      if (cityHint && districtToCity[cityHint]) {
+        cityHint = districtToCity[cityHint];
+      }
+
+      // 3. 用代码映射（台中 縣市別代碼、台南 CountyCode）
+      if (!cityHint) {
+        const codeToCity = {
+          "63000": "臺北市", "64000": "高雄市", "65000": "新北市",
+          "66000": "臺中市", "67000": "臺南市", "68000": "桃園市",
+          "10001": "基隆市", "10002": "新竹市", "10004": "新竹縣",
+          "10005": "苗栗縣", "10007": "彰化縣", "10008": "南投縣",
+          "10009": "雲林縣", "10010": "嘉義縣", "10013": "屏東縣",
+          "10015": "宜蘭縣", "10016": "花蓮縣", "10017": "臺東縣",
+          "10018": "澎湖縣", "10020": "嘉義市",
+          "09007": "金門縣", "09020": "連江縣",
+        };
+        const rawCode = String(r["縣市別代碼"] || r["CountyCode"] || "").trim();
+        if (rawCode && codeToCity[rawCode]) cityHint = codeToCity[rawCode];
+      }
+
+      // 4. 构建地址
+      let address = r["地址"] || r["機構地址"] || r["Address"] || r["地址-街路門牌"];
+      if (!address) {
+        const village = r["Village"] || "";
+        const street = r["StreetDoorPlate"] || "";
+        if (village || street) address = `${village}${street}`.trim();
+      }
+
+      // 5. 若地址缺县市前缀则补
+      if (cityHint && address) {
+        const hasCity = address.includes(cityHint) || address.includes(cityHint.replace(/臺/g, "台"));
+        if (!hasCity) address = cityHint + address;
+      }
+
+      return {
+        name: r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"],
+        address,
+        phone: r["電話"] || r["機構電話"] || r["Phone"],
+        _rawCity: cityHint,
+        _extra: {
+          license: r["開業證號"] || r["字號"] || r["執照類別"],
+          vet: r["負責獸醫"],
+          services: r["業務類別"],
+        },
+        _dedupeKey: r["開業證號"] || r["字號"] || null,
+      };
+    },
   },
+
   nursery: {
-    map: (row) => ({
-      name: row["機構名稱"] || row["托嬰中心名稱"] || row["中心名稱"] || row["title"],
-      address: row["地址"] || row["機構地址"] || row["address"],
-      phone: row["電話"] || row["機構電話"] || row["localcallservice"],
-      _rawCity: row["縣市"] || row["county"] || "",
-      _extra: { type: row["屬性"], capacity: row["收托人數"] || row["person"] },
-    }),
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      return {
+        name: r["機構名稱"] || r["托嬰中心名稱"] || r["中心名稱"] || r["title"],
+        address: r["地址"] || r["機構地址"] || r["address"],
+        phone: r["電話"] || r["機構電話"] || r["localcallservice"],
+        _rawCity: r["縣市"] || r["county"] || "",
+        _extra: {
+          type: r["機構類型"] || r["屬性"],
+          capacity: r["核定收托人數"] || r["可收托人數"] || r["person"] || r["收托人數"],
+        },
+        _dedupeKey: r["機構名稱"] || r["title"] || null,
+      };
+    },
   },
+
   "health-center": {
-    map: (row) => ({
-      name: row["機構名稱"] || row["單位名稱"] || row["衛生所名稱"],
-      address: row["地址"] || row["機構地址"],
-      phone: row["電話"] || row["機構電話"],
-      _rawCity: row["市"] || row["縣市"] || "",
-      _extra: { code: row["醫事機構代碼"] || row["機構代碼"] },
-    }),
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      // 地址可能是完整地址，也可能拆成 Village + StreetDoorPlate
+      let address = r["地址"] || r["機構地址"];
+      if (!address && r["Village"] && r["StreetDoorPlate"]) {
+        address = `${r["Village"]}${r["StreetDoorPlate"]}`;
+      }
+      // 若是 StreetDoorPlate 但缺 Village，直接用 StreetDoorPlate
+      if (!address && r["StreetDoorPlate"]) {
+        address = r["StreetDoorPlate"];
+      }
+      return {
+        name: r["機構名稱"] || r["單位名稱"] || r["衛生所名稱"],
+        address,
+        phone: r["電話"] || r["機構電話"],
+        _rawCity: r["市"] || r["縣市"] || "",
+        _extra: { code: r["醫事機構代碼"] || r["機構代碼"] },
+        _dedupeKey: r["醫事機構代碼"] || r["機構名稱"] || r["單位名稱"] || null,
+      };
+    },
   },
+
   "blood-donation": {
-    map: (row) => ({
-      name: row["固定捐血點名稱"] || row["名稱"] || row["地點"],
-      address: row["地址"],
-      phone: row["電話"],
-      _rawCity: row["縣市"] || "",
-      _extra: { hours: row["作業時間"] },
-    }),
+    map: (row) => {
+      const r = {};
+      for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      return {
+        name: r["固定捐血點名稱"] || r["名稱"] || r["地點"],
+        address: r["地址"],
+        phone: r["電話"],
+        _rawCity: r["縣市"] || "",
+        _extra: { hours: r["作業時間"] },
+      };
+    },
   },
 };
 
