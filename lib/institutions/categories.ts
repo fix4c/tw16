@@ -1,4 +1,4 @@
-﻿export type CategoryMeta = {
+export type CategoryMeta = {
   slug: string;
   label: string;
   shortLabel: string;
@@ -8,16 +8,16 @@
 };
 
 export const CATEGORIES: CategoryMeta[] = [
-  { slug: "health-center",     label: "各地卫生所",       shortLabel: "卫生所",   icon: "🏥", description: "全台各县市乡镇市区卫生所", source: "卫福部 / 县市卫生局" },
-  { slug: "pharmacy",          label: "药局",             shortLabel: "药局",     icon: "💊", description: "全台健保特约药局",         source: "食药署 / 健保署" },
-  { slug: "long-term-care",    label: "长照机构",         shortLabel: "长照",     icon: "🏠", description: "全台长照服务机构",         source: "卫福部长照司" },
-  { slug: "animal-hospital",   label: "动物医院",         shortLabel: "动物医院", icon: "🐾", description: "全台动物医院",             source: "农业部动保司" },
-  { slug: "nursing-home",      label: "护理之家",         shortLabel: "护理之家", icon: "🛏️", description: "全台一般护理之家",         source: "卫福部照护司" },
-  { slug: "postpartum-care",   label: "产后护理之家",     shortLabel: "产后护理", icon: "👶", description: "全台产后护理机构",         source: "卫福部照护司" },
-  { slug: "nursery",           label: "托婴中心",         shortLabel: "托婴",     icon: "🍼", description: "全台托育服务机构",         source: "卫福部社家署" },
-  { slug: "blood-donation",    label: "捐血地点",         shortLabel: "捐血",     icon: "🩸", description: "全台捐血站与捐血车",       source: "台湾血液基金会" },
-  { slug: "smoking-cessation", label: "戒烟机构",         shortLabel: "戒烟",     icon: "🚭", description: "全台戒烟服务合约机构",     source: "国健署" },
-  { slug: "medical-device",    label: "医疗器材登记",     shortLabel: "医材",     icon: "🩺", description: "医疗器材许可证登记资料",   source: "食药署" },
+  { slug: "health-center",     label: "各地衛生所",       shortLabel: "衛生所",   icon: "🏥", description: "全台各縣市鄉鎮市區衛生所", source: "衛福部 / 縣市衛生局" },
+  { slug: "pharmacy",          label: "藥局",             shortLabel: "藥局",     icon: "💊", description: "全台健保特約藥局",         source: "食藥署 / 健保署" },
+  { slug: "long-term-care",    label: "長照機構",         shortLabel: "長照",     icon: "🏠", description: "全台長照服務機構",         source: "衛福部長照司" },
+  { slug: "animal-hospital",   label: "動物醫院",         shortLabel: "動物醫院", icon: "🐾", description: "全台動物醫院",             source: "農業部動保司" },
+  { slug: "nursing-home",      label: "護理之家",         shortLabel: "護理之家", icon: "🛏️", description: "全台一般護理之家",         source: "衛福部照護司" },
+  { slug: "postpartum-care",   label: "產後護理之家",     shortLabel: "產後護理", icon: "👶", description: "全台產後護理機構",         source: "衛福部照護司" },
+  { slug: "nursery",           label: "托嬰中心",         shortLabel: "托嬰",     icon: "🍼", description: "全台托育服務機構",         source: "衛福部社家署" },
+  { slug: "blood-donation",    label: "捐血地點",         shortLabel: "捐血",     icon: "🩸", description: "全台捐血站與捐血車",       source: "台灣血液基金會" },
+  { slug: "smoking-cessation", label: "戒菸機構",         shortLabel: "戒菸",     icon: "🚭", description: "全台戒菸服務合約機構",     source: "國健署" },
+  { slug: "medical-device",    label: "醫療器材登記",     shortLabel: "醫材",     icon: "🩺", description: "醫療器材許可證登記資料",   source: "食藥署" },
 ];
 
 export const CATEGORY_MAP = new Map(CATEGORIES.map((c) => [c.slug, c]));

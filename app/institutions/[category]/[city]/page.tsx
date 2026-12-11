@@ -22,10 +22,10 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { category, city } = await params;
   const meta = CATEGORY_MAP.get(category);
   const c = normalizeCity(decodeURIComponent(city));
-  if (!meta) return { title: "未找到类别 | 台湾医疗入口" };
+  if (!meta) return { title: "未找到類別 | 台灣醫療入口" };
   return {
-    title: `${c}${meta.label}一览 | 台湾医疗入口`,
-    description: `${c}${meta.label}清单，提供机构名称、地址与电话。资料来自${meta.source}。`,
+    title: `${c}${meta.label}一覽 | 台灣醫療入口`,
+    description: `${c}${meta.label}清單，提供機構名稱、地址與電話。資料來自${meta.source}。`,
   };
 }
 
@@ -46,9 +46,9 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
         <nav className="flex items-center text-sm text-slate-500 mb-6 flex-wrap gap-y-1">
-          <Link href="/" className="hover:text-teal-600">首页</Link>
+          <Link href="/" className="hover:text-teal-600">首頁</Link>
           <span className="mx-2 text-slate-300">/</span>
-          <Link href="/institutions" className="hover:text-teal-600">机构总览</Link>
+          <Link href="/institutions" className="hover:text-teal-600">機構總覽</Link>
           <span className="mx-2 text-slate-300">/</span>
           <Link href={`/institutions/${category}`} className="hover:text-teal-600">{meta.label}</Link>
           <span className="mx-2 text-slate-300">/</span>
@@ -59,18 +59,18 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
           {cityName} {meta.label}
         </h1>
         <p className="text-slate-600 mb-2">
-          共 {list.length} 笔{hasMore ? `，以下显示前 ${PAGE_LIMIT} 笔` : ""}。来源：{meta.source}。
+          共 {list.length} 筆{hasMore ? `，以下顯示前 ${PAGE_LIMIT} 筆` : ""}。來源：{meta.source}。
         </p>
         <p className="text-sm text-slate-400 mb-8">
           {hasMore ? (
-            <>资料量较大，建议使用<a href="/" className="text-teal-600 hover:underline mx-1">全站搜索</a>或切换到其他县市精确查找。</>
+            <>資料量較大，建議使用<a href="/" className="text-teal-600 hover:underline mx-1">全站搜尋</a>或切換到其他縣市精確查找。</>
           ) : (
-            <>资料由开放平台同步，如发现错误请<a href="/disclaimer" className="text-teal-600 hover:underline mx-1">回报</a>。</>
+            <>資料由開放平台同步，如發現錯誤請<a href="/disclaimer" className="text-teal-600 hover:underline mx-1">回報</a>。</>
           )}
         </p>
 
         <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
-          <p className="text-sm font-bold text-slate-500 mb-3">📍 切换县市</p>
+          <p className="text-sm font-bold text-slate-500 mb-3">📍 切換縣市</p>
           <div className="flex flex-wrap gap-2">
             {CITIES.map((c) => (
               <Link
@@ -90,7 +90,7 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
 
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
-            {cityName}目前无「{meta.label}」资料。可先回 <Link href={`/institutions/${category}`} className="underline">全国总览</Link> 浏览其他县市。
+            {cityName}目前無「{meta.label}」資料。可先回 <Link href={`/institutions/${category}`} className="underline">全國總覽</Link> 瀏覽其他縣市。
           </div>
         ) : (
           <>
@@ -99,16 +99,16 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
                 <article key={idx} className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
                   <h3 className="font-serif text-lg font-bold text-slate-900">{i.name}</h3>
                   <p className="text-sm text-slate-600 mt-2">{i.address}</p>
-                  <p className="text-sm text-slate-500 mt-1">电话：{i.phone || "—"}</p>
+                  <p className="text-sm text-slate-500 mt-1">電話：{i.phone || "—"}</p>
                   {i.district && (
-                    <p className="text-xs text-slate-400 mt-2">行政区：{i.district}</p>
+                    <p className="text-xs text-slate-400 mt-2">行政區：{i.district}</p>
                   )}
                 </article>
               ))}
             </div>
             {hasMore ? (
               <div className="text-center text-sm text-slate-400 mt-8">
-                还有 {list.length - PAGE_LIMIT} 笔未显示，请使用 <a href="/" className="text-teal-600 underline">全站搜索</a> 精确查找。
+                還有 {list.length - PAGE_LIMIT} 筆未顯示，請使用 <a href="/" className="text-teal-600 underline">全站搜尋</a> 精確查找。
               </div>
             ) : null}
           </>

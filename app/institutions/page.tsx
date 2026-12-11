@@ -1,11 +1,11 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Header } from "../components/Header";
 import { CATEGORIES } from "@/lib/institutions/categories";
 
 export const metadata: Metadata = {
-  title: "全台机构总览 | 台湾医疗入口",
-  description: "收录全台卫生所、药局、长照机构、动物医院、护理之家、产后护理之家、托婴中心、捐血地点、戒烟机构与医疗器材登记资料。",
+  title: "全台機構總覽 | 台灣醫療入口",
+  description: "收錄全台衛生所、藥局、長照機構、動物醫院、護理之家、產後護理之家、托嬰中心、捐血地點、戒菸機構與醫療器材登記資料。",
 };
 
 export default function InstitutionsIndexPage() {
@@ -14,10 +14,10 @@ export default function InstitutionsIndexPage() {
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-12 w-full flex-1">
         <h1 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-3">
-          全台机构总览
+          全台機構總覽
         </h1>
         <p className="text-slate-600 mb-10">
-          依类别浏览全台各县市机构资料，资料来自政府开放平台。
+          依類別瀏覽全台各縣市機構資料，資料來自政府開放平台。
         </p>
         <div className="grid md:grid-cols-2 gap-4">
           {CATEGORIES.map((c) => (
@@ -29,7 +29,7 @@ export default function InstitutionsIndexPage() {
               <div className="text-3xl mb-2">{c.icon}</div>
               <h2 className="font-serif text-xl font-bold text-slate-900">{c.label}</h2>
               <p className="text-sm text-slate-600 mt-1">{c.description}</p>
-              <p className="text-xs text-slate-400 mt-3">来源：{c.source}</p>
+              <p className="text-xs text-slate-400 mt-3">來源：{c.source}</p>
             </Link>
           ))}
         </div>

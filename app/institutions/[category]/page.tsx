@@ -12,10 +12,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
   const { category } = await params;
   const meta = CATEGORY_MAP.get(category);
-  if (!meta) return { title: "未找到类别 | 台湾医疗入口" };
+  if (!meta) return { title: "未找到類別 | 台灣醫療入口" };
   return {
-    title: `全台${meta.label}一览 | 台湾医疗入口`,
-    description: `${meta.description}。依 22 县市浏览，提供机构名称、地址与电话。`,
+    title: `全台${meta.label}一覽 | 台灣醫療入口`,
+    description: `${meta.description}。依 22 縣市瀏覽，提供機構名稱、地址與電話。`,
   };
 }
 
@@ -27,8 +27,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       <main className="min-h-screen flex flex-col bg-slate-50">
         <Header />
         <section className="max-w-5xl mx-auto px-6 py-12 w-full flex-1">
-          <p className="text-slate-600">未找到类别：{category}</p>
-          <Link href="/institutions" className="text-teal-600 hover:underline">← 返回总览</Link>
+          <p className="text-slate-600">未找到類別：{category}</p>
+          <Link href="/institutions" className="text-teal-600 hover:underline">← 返回總覽</Link>
         </section>
       </main>
     );
@@ -43,9 +43,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
         <nav className="flex items-center text-sm text-slate-500 mb-6">
-          <Link href="/" className="hover:text-teal-600">首页</Link>
+          <Link href="/" className="hover:text-teal-600">首頁</Link>
           <span className="mx-2 text-slate-300">/</span>
-          <Link href="/institutions" className="hover:text-teal-600">机构总览</Link>
+          <Link href="/institutions" className="hover:text-teal-600">機構總覽</Link>
           <span className="mx-2 text-slate-300">/</span>
           <span className="text-teal-700">{meta.label}</span>
         </nav>
@@ -55,10 +55,10 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           <h1 className="font-serif text-3xl md:text-4xl font-bold text-slate-900">{meta.label}</h1>
         </div>
         <p className="text-slate-600 mb-2">{meta.description}</p>
-        <p className="text-sm text-slate-400 mb-8">共收录 {list.length} 笔，来源：{meta.source}</p>
+        <p className="text-sm text-slate-400 mb-8">共收錄 {list.length} 筆，來源：{meta.source}</p>
 
         <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-8">
-          <p className="text-sm font-bold text-slate-500 mb-3">📍 依县市浏览</p>
+          <p className="text-sm font-bold text-slate-500 mb-3">📍 依縣市瀏覽</p>
           <div className="flex flex-wrap gap-2">
             {CITIES.map((city) => {
               const n = cityCount.get(city) ?? 0;
@@ -78,7 +78,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
-            此类别尚未导入资料。请先执行 ETL 将 CSV 导入 <code className="mx-1 px-1.5 py-0.5 bg-white rounded text-xs">data/institutions/{category}.json</code>。
+            此類別尚未匯入資料。請先執行 ETL 將 CSV 匯入 <code className="mx-1 px-1.5 py-0.5 bg-white rounded text-xs">data/institutions/{category}.json</code>。
           </div>
         ) : (
           <div className="grid md:grid-cols-2 gap-4">
@@ -86,7 +86,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
               <article key={idx} className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
                 <h3 className="font-serif text-lg font-bold text-slate-900">{i.name}</h3>
                 <p className="text-sm text-slate-600 mt-2">{i.address}</p>
-                <p className="text-sm text-slate-500 mt-1">电话：{i.phone || "—"}</p>
+                <p className="text-sm text-slate-500 mt-1">電話：{i.phone || "—"}</p>
               </article>
             ))}
           </div>
