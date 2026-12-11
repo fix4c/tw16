@@ -20,37 +20,41 @@ const ADAPTERS = {
     }),
   },
 
-  "long-term-care": {
-    map: (row) => ({
-      // 兼容衛福部與各縣市不同命名：機構名稱 / 單位名稱 / 辦理單位
-      name: row["機構名稱"] || row["單位名稱"] || row["辦理單位"],
-      address: row["地址全址"] || row["地址"] || row["機構地址"],
-      phone: row["機構電話"] || row["電話"] || row["連絡電話"],
-      _rawCity: row["縣市"] || row["特約縣市"] || row["縣市別"] || "",
+"long-term-care": {
+  map: (row) => {
+    const r = {};
+    for (const k of Object.keys(row)) r[k.trim()] = row[k];
+    return {
+      name: r["機構名稱"] || r["名稱"] || r["單位名稱"] || r["title"],
+      address: r["地址全址"] || r["地址"] || r["長照地址"] || r["address"],
+      phone: r["機構電話"] || r["電話"] || r["telephone"],
+      _rawCity: r["縣市"] || r["特約縣市"] || r["縣市別"] || "",
       _extra: {
-        code: row["機構代碼"] || row["單位代碼"],
-        type: row["機構種類"] || row["服務類型"] || row["特約服務項目"] || row["O_ABC"],
+        code: r["機構代碼"] || r["機構代碼 "] || r["編號"],
+        type: r["機構種類"] || r["類別"] || r["屬性"],
       },
-      _dedupeKey: row["機構代碼"] || row["單位代碼"] || null,
-    }),
+      _dedupeKey: r["機構代碼"] || r["機構代碼 "] || r["編號"] || null,
+    };
   },
+},
 
-  "smoking-cessation": {
-    map: (row) => ({
-      // 兼容：院所名稱 / 機構名稱 / 醫事機構名稱
-      name: row["院所名稱"] || row["機構名稱"] || row["醫事機構名稱"],
-      address: row["地址"] || row["機構地址"],
-      phone: row["電話"] || row["機構電話"] || row["市話"] || row["連絡電話"],
-      _rawCity: row["縣市"] || row["縣市別"] || "",
+"smoking-cessation": {
+  map: (row) => {
+    const r = {};
+    for (const k of Object.keys(row)) r[k.trim()] = row[k];
+    return {
+      name: r["院所名稱"] || r["機構名稱"] || r["醫事機構名稱"],
+      address: r["地址"] || r["機構地址"],
+      phone: r["電話"] || r["機構電話"] || r["市話"],
+      _rawCity: r["縣市"] || r["縣市別"] || "",
       _extra: {
-        type: row["醫事機構類別"] || row["機構層級"] || row["層級"],
-        code: row["院所代碼"] || row["醫事機構代碼"],
-        medication: row["給藥"] || row["可給藥"],
-        education: row["衛教"] || row["可衛教"],
+        type: r["醫事機構類別"] || r["機構層級"] || r["層級"],
+        code: r["院所代碼"] || r["醫事機構代碼"],
       },
-      _dedupeKey: row["院所代碼"] || row["醫事機構代碼"] || null,
-    }),
+      _dedupeKey: r["院所代碼"] || r["醫事機構代碼"] || null,
+    };
   },
+},
 
 "medical-device": {
   map: (row) => ({
@@ -74,23 +78,43 @@ const ADAPTERS = {
 
   "nursing-home": {
     map: (row) => ({
-      name: row["機構名稱"],
-      address: row["地址"] || row["機構地址"],
-      phone: row["機構電話"] || row["電話"],
-      _rawCity: row["縣市別"] || row["縣市"],
-      _extra: { code: row["機構代碼"], type: row["機構類別"] },
-      _filter: (r) => (r["機構類別"] || "").includes("一般護理之家"),
+      name: row["機構名稱"] || row["機構名稱 "] || row["機構名稱"],
+      address: row["地址"] || row["地址全址"] || row["地址 "] || row["機構地址"],
+      phone: row["機構電話"] || row["電話"] || row["電話 "] || row["連絡電話"],
+      _rawCity: row["縣市別"] || row["縣市"] || row["縣市 "] || row["縣市別 "],
+      _extra: {
+        code: row["機構代碼"] || row["機構代碼 "],
+        type: row["機構類別"] || row["機構類型"] || row["類型"] || row["類別"],
+      },
+      _dedupeKey: row["機構代碼"] || row["機構代碼 "] || null,
     }),
+    _filter: (r) => {
+      // 容错多种列名
+      const type = (r["機構類別"] || r["機構類型"] || r["類型"] || r["類別"] || "").toString().trim();
+      if (!type) return false;
+      // 一般护理之家才留，排除产后护理（产后单独走 postpartum-care）
+      return type.includes("一般護理之家") || type.includes("一般护理之家");
+    },
   },
+
   "postpartum-care": {
     map: (row) => ({
-      name: row["機構名稱"] || row["產後護理機構"],
-      address: row["地址"] || row["機構地址"],
-      phone: row["機構電話"] || row["電話"],
-      _rawCity: row["縣市別"] || row["縣市"],
-      _extra: { code: row["機構代碼"], type: row["機構類別"] },
-      _filter: (r) => (r["機構類別"] || "").includes("產後護理"),
+      name: row["機構名稱"] || row["機構名稱 "] || row["機構名稱"],
+      address: row["地址"] || row["地址全址"] || row["地址 "] || row["機構地址"],
+      phone: row["機構電話"] || row["電話"] || row["電話 "] || row["連絡電話"],
+      _rawCity: row["縣市別"] || row["縣市"] || row["縣市 "] || row["縣市別 "],
+      _extra: {
+        code: row["機構代碼"] || row["機構代碼 "],
+        type: row["機構類別"] || row["機構類型"] || row["類型"] || row["類別"],
+      },
+      _dedupeKey: row["機構代碼"] || row["機構代碼 "] || null,
     }),
+    _filter: (r) => {
+      const type = (r["機構類別"] || r["機構類型"] || r["類型"] || r["類別"] || "").toString().trim();
+      if (!type) return false;
+      // 产后护理之家才留
+      return type.includes("產後護理") || type.includes("产后护理") || type.includes("產後");
+    },
   },
   "animal-hospital": {
     map: (row) => ({
