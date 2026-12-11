@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory } from "@/lib/institutions/loader";
+import { categoryJsonLd } from "@/lib/institutions/seo";
 
 export async function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }));
@@ -13,9 +14,20 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { category } = await params;
   const meta = CATEGORY_MAP.get(category);
   if (!meta) return { title: "未找到類別 | 台灣醫療入口" };
+  const all = loadCategory(category);
+  const count = all.length;
   return {
-    title: `全台${meta.label}一覽 | 台灣醫療入口`,
-    description: `${meta.description}。依 22 縣市瀏覽，提供機構名稱、地址與電話。`,
+    title: `全台${meta.label}一覽（共 ${count} 筆） | 台灣醫療入口`,
+    description: `${meta.description}。全台共 ${count} 筆，依 22 縣市瀏覽，提供機構名稱、地址與電話。`,
+    alternates: {
+      canonical: `https://tw16.net/institutions/${category}`,
+    },
+    openGraph: {
+      title: `全台${meta.label}一覽 | 台灣醫療入口`,
+      description: `${meta.description}。全台共 ${count} 筆`,
+      url: `https://tw16.net/institutions/${category}`,
+      type: "website",
+    },
   };
 }
 
@@ -40,6 +52,10 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryJsonLd(meta)) }}
+      />
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
         <nav className="flex items-center text-sm text-slate-500 mb-6">

@@ -5,6 +5,7 @@ import { Header } from "../../../components/Header";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
+import { categoryCityJsonLd } from "@/lib/institutions/seo";
 
 const PAGE_LIMIT = 200;
 
@@ -23,9 +24,21 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const meta = CATEGORY_MAP.get(category);
   const c = normalizeCity(decodeURIComponent(city));
   if (!meta) return { title: "未找到類別 | 台灣醫療入口" };
+  const list = filterByCity(loadCategory(category), c);
+  const count = list.length;
+  const canonicalUrl = `https://tw16.net/institutions/${category}/${encodeURIComponent(c)}`;
   return {
-    title: `${c}${meta.label}一覽 | 台灣醫療入口`,
-    description: `${c}${meta.label}清單，提供機構名稱、地址與電話。資料來自${meta.source}。`,
+    title: `${c}${meta.label}推薦（共 ${count} 家） | 台灣醫療入口`,
+    description: `${c}共 ${count} 家${meta.label}，提供機構名稱、地址與電話。資料來自${meta.source}。`,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title: `${c}${meta.label}推薦 | 台灣醫療入口`,
+      description: `${c}共 ${count} 家${meta.label}`,
+      url: canonicalUrl,
+      type: "website",
+    },
   };
 }
 
@@ -43,6 +56,10 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
 
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryCityJsonLd(meta, cityName, list)) }}
+      />
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
         <nav className="flex items-center text-sm text-slate-500 mb-6 flex-wrap gap-y-1">

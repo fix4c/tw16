@@ -2,15 +2,23 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Header } from "../components/Header";
 import { CATEGORIES } from "@/lib/institutions/categories";
+import { institutionsIndexJsonLd } from "@/lib/institutions/seo";
 
 export const metadata: Metadata = {
   title: "全台機構總覽 | 台灣醫療入口",
   description: "收錄全台衛生所、藥局、長照機構、動物醫院、護理之家、產後護理之家、托嬰中心、捐血地點、戒菸機構與醫療器材登記資料。",
+  alternates: {
+    canonical: "https://tw16.net/institutions",
+  },
 };
 
 export default function InstitutionsIndexPage() {
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(institutionsIndexJsonLd()) }}
+      />
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-12 w-full flex-1">
         <h1 className="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-3">
