@@ -6,6 +6,9 @@ import {
   normalizeCountyName,
   getCountyFromAddress,
 } from "@/lib/clinics/departments";
+import { CATEGORIES } from "@/lib/institutions/categories";
+import { CITIES } from "@/lib/institutions/cities";
+import { loadCategory } from "@/lib/institutions/loader";
 
 export const dynamic = "force-static";
 
@@ -14,14 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes = [
     '', '/hospitals', '/clinics', '/rankings', '/guides',
-
-    // 既有 7 篇指南
     '/guides/cross-strait-guide', '/guides/health-checkup-guide',
     '/guides/new-resident-guide', '/guides/nhi-card-guide',
     '/guides/registration-guide', '/guides/blood-test-guide',
     '/guides/hypertension-guide',
-
-    // 新增 21 篇指南（2026-11 擴充）
     '/guides/hospital-level-guide',
     '/guides/first-visit-guide',
     '/guides/referral-guide',
@@ -43,12 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guides/child-medical-guide',
     '/guides/pregnancy-checkup-guide',
     '/guides/diabetes-management-guide',
-
-    // 工具頁
     '/tools/assistant', '/tools/bmi',
     '/tools/health-tracker', '/tools/symptoms', '/tools/water',
-
-    // 靜態頁
     '/about', '/privacy', '/disclaimer'
   ]
 
@@ -71,7 +66,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const dynamicUrls: MetadataRoute.Sitemap = [];
   countyMap.forEach((specs, county) => {
-    // 縣市頁（同時生成 臺 / 台 兩種變體，與頁面 generateStaticParams 一致）
     dynamicUrls.push({
       url: `${baseUrl}/clinics/${encodeURIComponent(county)}`,
       lastModified: new Date(),
@@ -87,7 +81,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
 
-    // 縣市-科別頁（同樣兩種變體）
     specs.forEach((spec) => {
       dynamicUrls.push({
         url: `${baseUrl}/clinics/${encodeURIComponent(`${county}-${spec}`)}`,
@@ -106,5 +99,33 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  return [...staticUrls, ...dynamicUrls]
+  const institutionUrls: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/institutions`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+  ];
+  for (const cat of CATEGORIES) {
+    institutionUrls.push({
+      url: `${baseUrl}/institutions/${cat.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    });
+    const list = loadCategory(cat.slug);
+    const citiesWithData = new Set(list.map((i) => i.city));
+    for (const city of citiesWithData) {
+      if (!(CITIES as readonly string[]).includes(city)) continue;
+      institutionUrls.push({
+        url: `${baseUrl}/institutions/${cat.slug}/${encodeURIComponent(city)}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: 0.6,
+      });
+    }
+  }
+
+  return [...staticUrls, ...dynamicUrls, ...institutionUrls]
 }
