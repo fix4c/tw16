@@ -41,7 +41,10 @@ async function main() {
   while (hasMore) {
     const data = await fetchPage(offset);
     const records = data.result?.records || (Array.isArray(data) ? data : []);
-    if (records.length === 0) break;
+    if (records.length === 0) {
+      if (offset === 0) throw new Error("first page returned 0 records; response keys: " + Object.keys(data || {}).join(","));
+      break;
+    }
 
     const mapped = records.map((r) => ({
       name: r["HOSP_NAME"] || "",
@@ -59,6 +62,12 @@ async function main() {
   }
 
   const cleaned = all.filter((c) => c.name && c.address);
+
+let prevTotal = 0;
+try { prevTotal = JSON.parse(fs.readFileSync("data/clinics.json", "utf8")).total || 0; } catch {}
+if (cleaned.length < 1000 || (prevTotal > 0 && cleaned.length < prevTotal * 0.8)) {
+  throw new Error(`abort: fetched ${cleaned.length} clinics but previous file has ${prevTotal}; keeping old data`);
+}
 
   const output = {
     lastUpdated: new Date().toISOString(),
