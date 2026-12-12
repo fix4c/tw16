@@ -68,14 +68,14 @@ export default function ArticleReader({
   if (failed && (!data || !data.content)) {
     return (
       <div className="p-8 text-center space-y-4">
-        <p className="text-gray-600">无法在站内渲染完整内容。</p>
+        <p className="text-gray-600">無法在站內渲染完整內容。</p>
         <a
           href={sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block rounded bg-blue-600 px-4 py-2 text-white"
         >
-          前往原文阅读
+          前往原文閱讀
         </a>
       </div>
     );
@@ -88,7 +88,7 @@ export default function ArticleReader({
         <p className="text-sm text-gray-500">{data.byline}</p>
       )}
       {data?.siteName && (
-        <p className="text-xs text-gray-400">来源：{data.siteName}</p>
+        <p className="text-xs text-gray-400">來源：{data.siteName}</p>
       )}
       <div
         className="article-body"
@@ -96,7 +96,7 @@ export default function ArticleReader({
       />
       <hr className="my-6" />
       <p className="text-xs text-gray-400">
-        资料经 tw16.net 阅读模式提取，原始内容版权归来源网站所有。
+        資料經 tw16.net 閱讀模式提取，原始內容版權歸來源網站所有。
         <a
           href={sourceUrl}
           target="_blank"
