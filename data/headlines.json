@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-09T06:33:00.516Z",
+  "lastUpdated": "2026-12-12T11:46:48.481Z",
   "headlines": [
     {
-      "id": "H1wzmulr3Pfo7h1sg3i4bg",
-      "title": "出國旅遊防麻疹！中部新增1例越南境外移入病例",
-      "summary": "疾病管制署公布中部一名30多歲男性赴越南旅遊後確診麻疹，目前衛生單位已匡列120名相關接觸者進行監測。由於國際間及東南亞地區麻疹疫情持續，且麻疹傳染力極強可經由空氣傳播，民眾赴流行地區需特別加強防護。",
-      "whyItMatters": "若規劃前往越南或東南亞國家旅遊，應落實個人防護與衛生習慣；返國後若出現發燒、出疹或呼吸道症狀，應戴上口罩儘速就醫並主動告知旅遊史。",
-      "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/H1wzmulr3Pfo7h1sg3i4bg?typeId=9",
+      "id": "cp-16-88752-1",
+      "title": "綁定Health GO App免費抽獎！衛福部送2.1萬份健康大禮包",
+      "summary": "衛生福利部國民健康署推出「健康幣聖誕大禮包」抽獎活動，提供超商健康餐盒、嫩雞胸肉及無糖茶飲等2萬1,000份好禮。民眾只要在12月23日前完成Health GO App註冊綁定即可取得抽獎資格，無需消費或累積點數。",
+      "whyItMatters": "只要動動手指完成App綁定就能免費參加抽獎，獲得健康餐飲，同時能運用數位工具建立個人健康管理習慣。",
+      "sourceName": "衛生福利部",
+      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88752-1.html",
       "sourceTier": 1,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "fetchedAt": "2026-12-09T06:32:43.775Z"
+      "publishedAt": "2026-12-10",
+      "fetchedAt": "2026-12-12T11:46:21.188Z"
+    },
+    {
+      "id": "BQQpLHWTQB_13rCLMndqIw",
+      "title": "網傳感染新病毒？疾管署澄清：目前為多種已知呼吸道疾病流行期",
+      "summary": "針對網路謠傳出現未知新病毒，疾管署澄清實驗室監測並未發現新病毒，目前主要為流感（以A型H1N1為主）、腺病毒、呼吸道細胞融合病毒（RSV）等多種已知病原體共同流行。此外，世界衛生組織評估新冠變異株PJ.2.1對全球公衛風險仍低，國內尚未發現本土病例。",
+      "whyItMatters": "民眾切勿聽信無根據的網路謠言造成恐慌，冬季搭乘大眾運輸或出入人潮擁擠場所時，落實勤洗手與佩戴口罩即可做好自我防護。",
+      "sourceName": "疾病管制署",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/BQQpLHWTQB_13rCLMndqIw?typeId=9",
+      "sourceTier": 1,
+      "publishedAt": "2026-12-10",
+      "fetchedAt": "2026-12-12T11:46:21.188Z"
     },
     {
       "id": "t634803",
-      "title": "迎春節放心買！食藥署啟動春節專案把關年節食安",
-      "summary": "因應農曆春節年菜與應景食品需求增加，食藥署聯合各地方政府衛生局啟動「春節複合式專案」。針對瓜子、香菇等常見年貨強化邊境查驗，並對國內年菜製造、販售與餐飲業者展開全面稽查與抽驗。",
-      "whyItMatters": "幫民眾在採買年貨與預購年菜時把關源頭與製程安全，減少買到違規或劣質食品的風險，保障全家春節期間的飲食衛生。",
+      "title": "迎年節採買潮！食藥署啟動春節食安專案把關邊境與餐飲",
+      "summary": "因應農曆春節採買需求增加，食藥署攜手地方政府衛生局啟動「春節複合式專案」，採邊境查驗與國內稽查雙軌並進。重點針對瓜子、香菇等年節應景食品、製造業與餐飲業加強抽驗，嚴格阻絕不合格產品於境外。",
+      "whyItMatters": "春節採買年貨與預訂團圓年菜更安心，政府已提早為民眾把關食材源頭與市售品質，降低買到違規食品的風險。",
       "sourceName": "食品藥物管理署",
       "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "fetchedAt": "2026-12-09T06:32:43.775Z"
-    },
-    {
-      "id": "t634764",
-      "title": "別等骨折才發現！看懂骨密度檢測與診斷儀器差異",
-      "summary": "臨床診斷骨質疏鬆多使用雙能量X光吸光式測定儀（DXA）測量腰椎及髖部；而社區常見的足跟超音波（QUS）無輻射且便利，但數值不能直接替代DXA。若超音波篩檢異常，仍需至醫院接受DXA檢查以確診。",
-      "whyItMatters": "瞭解不同骨密度檢測工具的用途與差異，有助於早期發現骨質疏鬆風險，並在篩檢異常時及時尋求專業醫師評估，降低未來骨折發生的機會。",
-      "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634764&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
-      "sourceTier": 1,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "fetchedAt": "2026-12-09T06:32:43.775Z"
+      "publishedAt": "2026-12-08",
+      "fetchedAt": "2026-12-12T11:46:21.188Z"
     }
   ]
 }
