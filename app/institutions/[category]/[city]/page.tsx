@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   return {
     title: `${c}${meta.label}推薦（共 ${count} 家） | 台灣醫療入口`,
     description: `${c}共 ${count} 家${meta.label}，提供機構名稱、地址與電話。資料來自${meta.source}。`,
+    ...(count === 0 ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: canonicalUrl,
     },
