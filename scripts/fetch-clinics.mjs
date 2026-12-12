@@ -8,6 +8,13 @@ function fixLegacyAddress(a) {
   return (a || "").trim().replace(/^桃園縣(.{1,3}?)[市鎮鄉]/, "桃園市$1區");
 }
 
+// 終止合約或歇業日期（CLOSESHOP）早於今天（台灣時間）者，視為已終止特約或歇業，不列入
+const TODAY_TW = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10).replace(/-/g, "");
+function isActive(r) {
+  const d = String(r["CLOSESHOP"] || "").trim();
+  return !/^\d{8}$/.test(d) || d >= TODAY_TW;
+}
+
 const fetchOpts = () => ({
   headers: {
     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -53,7 +60,7 @@ async function main() {
       break;
     }
 
-    const mapped = records.map((r) => ({
+    const mapped = records.filter(isActive).map((r) => ({
       name: r["HOSP_NAME"] || "",
       type: r["HOSP_CODE_CNAME"] || "",
       address: fixLegacyAddress(r["ADDRESS"]),
