@@ -29,7 +29,9 @@ async function fetchPageOnce(offset) {
   const url = `${API_BASE}?limit=${PAGE_SIZE}&offset=${offset}`;
   const res = await fetch(url, fetchOpts());
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return await res.json();
+  let body = await res.json();
+  if (typeof body === "string") body = JSON.parse(body);
+  return body;
 }
 
 async function main() {
@@ -42,7 +44,7 @@ async function main() {
     const data = await fetchPage(offset);
     const records = data.result?.records || (Array.isArray(data) ? data : []);
     if (records.length === 0) {
-      if (offset === 0) throw new Error("first page returned 0 records; response keys: " + Object.keys(data || {}).join(","));
+      if (offset === 0) throw new Error("first page returned 0 records; typeof=" + typeof data + ", preview=" + String(JSON.stringify(data)).slice(0, 150));
       break;
     }
 
