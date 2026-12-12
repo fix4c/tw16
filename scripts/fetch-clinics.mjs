@@ -3,9 +3,31 @@ import fs from "fs";
 const API_BASE = "https://info.nhi.gov.tw/api/iode0010/v1/rest/datastore/A21030000I-D21004-009";
 const PAGE_SIZE = 1000;
 
+const fetchOpts = () => ({
+  headers: {
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    accept: "application/json",
+  },
+  signal: AbortSignal.timeout(60000),
+});
+
 async function fetchPage(offset) {
+  const MAX = 6;
+  for (let attempt = 1; attempt <= MAX; attempt++) {
+    try {
+      return await fetchPageOnce(offset);
+    } catch (e) {
+      if (attempt === MAX) throw e;
+      const wait = attempt * 5000;
+      console.log(`  offset ${offset} 失敗 (${(e.cause && e.cause.code) || e.message})，${wait / 1000} 秒後重試 (${attempt}/${MAX})`);
+      await new Promise((r) => setTimeout(r, wait));
+    }
+  }
+}
+
+async function fetchPageOnce(offset) {
   const url = `${API_BASE}?limit=${PAGE_SIZE}&offset=${offset}`;
-  const res = await fetch(url);
+  const res = await fetch(url, fetchOpts());
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return await res.json();
 }

@@ -20,6 +20,22 @@ jobs:
 
       - run: npm ci
 
+      - name: NHI connectivity diagnostics
+        continue-on-error: true
+        run: |
+          URL='https://info.nhi.gov.tw/api/iode0010/v1/rest/datastore/A21030000I-D21004-009?limit=1&offset=0'
+          echo "== egress IP =="
+          curl -sS -m 20 https://api.ipify.org || true
+          echo
+          echo "== 1. curl default =="
+          curl -sS -m 30 -o /dev/null -w 'http=%{http_code}\n' "$URL" || echo "FAILED"
+          echo "== 2. curl browser UA =="
+          curl -sS -m 30 -o /dev/null -w 'http=%{http_code}\n' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36' -H 'Accept: application/json' "$URL" || echo "FAILED"
+          echo "== 3. curl ipv4 + http1.1 =="
+          curl -sS -4 --http1.1 -m 30 -o /dev/null -w 'http=%{http_code}\n' "$URL" || echo "FAILED"
+          echo "== 4. node fetch with UA =="
+          node -e "fetch(process.argv[1],{headers:{'user-agent':'Mozilla/5.0','accept':'application/json'},signal:AbortSignal.timeout(30000)}).then(r=>console.log('http='+r.status)).catch(e=>console.log('FAILED',(e.cause&&e.cause.code)||e.message))" "$URL"
+
       - name: 抓取並改寫醫療資訊
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
