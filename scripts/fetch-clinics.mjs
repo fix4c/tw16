@@ -3,6 +3,11 @@ import fs from "fs";
 const API_BASE = "https://info.nhi.gov.tw/api/iode0010/v1/rest/datastore/A21030000I-D21004-009";
 const PAGE_SIZE = 1000;
 
+// 2014 年升格前的舊地址：桃園縣XX市/鎮/鄉 -> 桃園市XX區
+function fixLegacyAddress(a) {
+  return (a || "").trim().replace(/^桃園縣(.{1,3}?)[市鎮鄉]/, "桃園市$1區");
+}
+
 const fetchOpts = () => ({
   headers: {
     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -51,7 +56,7 @@ async function main() {
     const mapped = records.map((r) => ({
       name: r["HOSP_NAME"] || "",
       type: r["HOSP_CODE_CNAME"] || "",
-      address: r["ADDRESS"] || "",
+      address: fixLegacyAddress(r["ADDRESS"]),
       phone: r["TEL"] || "",
       specialty: (r["FUNCTYPE_CNAME"] || "") + " " + (r["HOSP_CODE_CNAME"] || ""), // 👈 把機構類型也加進科別裡
     }));
