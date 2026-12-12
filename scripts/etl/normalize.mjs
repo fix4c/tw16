@@ -63,7 +63,7 @@ const LEGACY_PREFIX = [
 ];
 export function fixLegacyCounty(address) {
   if (!address) return address;
-  const a = address.trim();
+  const a = address.trim().replace(/\u5DFF/g, "市");
   for (const [oldName, newName] of LEGACY_PREFIX) {
     if (a.startsWith(oldName)) return newName + a.slice(oldName.length);
   }

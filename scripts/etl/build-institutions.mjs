@@ -27,7 +27,7 @@ const ADAPTERS = {
       return {
         name: r["機構名稱"] || r["名稱"] || r["單位名稱"] || r["title"],
         address: r["地址全址"] || r["地址"] || r["長照地址"] || r["address"],
-        phone: r["機構電話"] || r["電話"] || r["telephone"],
+        phone: r["機構電話"] || r["電話"] || r["聯絡電話"] || r["telephone"],
         _rawCity: r["縣市"] || r["特約縣市"] || r["縣市別"] || "",
         _extra: {
           code: r["機構代碼"] || r["機構代碼 "] || r["編號"],
@@ -164,13 +164,13 @@ const ADAPTERS = {
       }
 
       return {
-        name: r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"],
+        name: r["動物醫院名稱"] || r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"],
         address,
         phone: r["電話"] || r["機構電話"] || r["Phone"],
         _rawCity: cityHint,
         _extra: {
           license: r["開業證號"] || r["字號"] || r["執照類別"],
-          vet: r["負責獸醫"],
+          vet: r["負責獸醫"] || r["負責人"],
           services: r["業務類別"],
         },
         _dedupeKey: r["開業證號"] || r["字號"] || null,
@@ -184,8 +184,8 @@ const ADAPTERS = {
       for (const k of Object.keys(row)) r[k.trim()] = row[k];
       return {
         name: r["機構名稱"] || r["托嬰中心名稱"] || r["中心名稱"] || r["title"],
-        address: r["地址"] || r["機構地址"] || r["address"],
-        phone: r["電話"] || r["機構電話"] || r["localcallservice"],
+        address: r["地址"] || r["機構地址"] || r["住址"] || r["address"],
+        phone: r["電話"] || r["機構電話"] || r["電話01"] || r["localcallservice"],
         _rawCity: r["縣市"] || r["county"] || "",
         _extra: {
           type: r["機構類型"] || r["屬性"],
@@ -225,8 +225,8 @@ const ADAPTERS = {
       const r = {};
       for (const k of Object.keys(row)) r[k.trim()] = row[k];
       return {
-        name: r["固定捐血點名稱"] || r["名稱"] || r["地點"],
-        address: r["地址"],
+        name: r["固定捐血點名稱"] || r["捐血室名稱"] || r["名稱"] || r["地點"],
+        address: r["地址"] || r["設站地址"],
         phone: r["電話"],
         _rawCity: r["縣市"] || "",
         _extra: { hours: r["作業時間"] },
