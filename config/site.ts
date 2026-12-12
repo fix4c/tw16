@@ -23,3 +23,26 @@ export const TOOL_LINKS = [
   { href: "/tools/symptoms", label: "🔍 症狀查科別" },
   { href: "/tools/assistant", label: "🧭 醫療小幫手" },
 ];
+// 分組導航（Header 使用）。只有一個連結的群組，桌面版會直接顯示為一般連結。
+export const NAV_GROUPS = [
+  {
+    label: "找醫療",
+    links: [
+      { href: "/hospitals", label: "醫院掛號" },
+      { href: "/clinics", label: "院所查詢" },
+      { href: "/institutions", label: "機構總覽" },
+      { href: "/rankings", label: "口碑排行" },
+    ],
+  },
+  {
+    label: "健康工具",
+    links: [
+      { href: "/tools/symptoms", label: "症狀查科別" },
+      { href: "/tools/bmi", label: "BMI計算" },
+    ],
+  },
+  {
+    label: "知識",
+    links: [{ href: "/guides", label: "就醫指南" }],
+  },
+];
