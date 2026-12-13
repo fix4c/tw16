@@ -55,6 +55,10 @@ export default function RootLayout({
   return (
     <html lang="zh-TW">
       <head>
+        <meta
+        name="google-adsense-account"
+        content="ca-pub-5550313361262542"
+        />
         {/* Google Translate 初始化回調（必須先於 element.js 執行） */}
         <script
           dangerouslySetInnerHTML={{
