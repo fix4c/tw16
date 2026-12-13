@@ -5,7 +5,3 @@ https://:project.pages.dev/*
 # 靜態資源長緩存
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
-
-# 👇 Early Hints：提前告訴瀏覽器加載關鍵字體與樣式
-/*
-  Link: </_next/static/css/app/layout.css>; rel=preload; as=style
