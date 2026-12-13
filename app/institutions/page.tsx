@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Header } from "../components/Header";
-import { CATEGORIES } from "@/lib/institutions/categories";
+import { getSiteStats } from "@/lib/site-stats";
 import { institutionsIndexJsonLd } from "@/lib/institutions/seo";
 
 export const metadata: Metadata = {
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 };
 
 export default function InstitutionsIndexPage() {
+  const stats = getSiteStats();
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
       <script
@@ -28,7 +29,7 @@ export default function InstitutionsIndexPage() {
           依類別瀏覽全台各縣市機構資料，資料來自政府開放平台。
         </p>
         <div className="grid md:grid-cols-2 gap-4">
-          {CATEGORIES.map((c) => (
+          {stats.categories.map((c) => (
             <Link
               key={c.slug}
               href={`/institutions/${c.slug}`}
@@ -37,7 +38,7 @@ export default function InstitutionsIndexPage() {
               <div className="text-3xl mb-2">{c.icon}</div>
               <h2 className="font-serif text-xl font-bold text-slate-900">{c.label}</h2>
               <p className="text-sm text-slate-600 mt-1">{c.description}</p>
-              <p className="text-xs text-slate-400 mt-3">來源：{c.source}</p>
+              <p className="text-xs text-slate-400 mt-3">{c.count.toLocaleString("zh-TW")} 筆・涵蓋 {c.cities}/22 縣市・來源：{c.source}</p>
             </Link>
           ))}
         </div>

@@ -5,6 +5,7 @@ import { Header } from "./components/Header";
 import { DynamicHealthDashboard } from "./components/DynamicHealthDashboard";
 import { PersonalizedBadge } from "@/components/news/PersonalizedBadge";
 import NewsLink from "@/components/news/NewsLink";
+import { getSiteStats } from "@/lib/site-stats";
 
 const data = rawData as HeadlineFeed;
 
@@ -74,6 +75,7 @@ function EntryIcon({ type }: { type: "hospital" | "clinic" | "news" }) {
 }
 
 export default function HomePage() {
+  const stats = getSiteStats();
   return (
     <main className="min-h-screen flex flex-col">
       <Header />
@@ -125,6 +127,34 @@ export default function HomePage() {
             <p className="text-sm text-slate-500 leading-relaxed mb-5">彙整疾管署與食藥署最新公告，掌握與你相關的健康資訊。</p>
             <span className="mt-auto text-sm font-semibold text-indigo-600 flex items-center gap-1 group-hover:gap-2 transition-all">查看 <span>→</span></span>
           </Link>
+        </div>
+      </section>
+
+      {/* 依類別找機構 */}
+      <section className="max-w-5xl mx-auto px-6 pb-12 w-full">
+        <div className="flex items-end justify-between flex-wrap gap-2 mb-2">
+          <h3 className="font-serif text-xl font-bold text-slate-900">依類別找機構</h3>
+          <Link href="/institutions" className="text-sm font-semibold text-teal-600 hover:text-teal-800 transition-colors">
+            查看全部 →
+          </Link>
+        </div>
+        <p className="text-sm text-slate-500 mb-5">
+          收錄 {stats.clinics.toLocaleString("zh-TW")} 家健保特約院所，以及 {stats.categories.length} 類機構資料。資料來自政府開放平台，各縣市涵蓋程度不一。
+        </p>
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
+          {stats.categories.map((c) => (
+            <Link
+              key={c.slug}
+              href={`/institutions/${c.slug}`}
+              className="group bg-white border border-slate-200 rounded-2xl p-4 hover:border-teal-300 hover:shadow-md transition-all flex flex-col items-center text-center"
+            >
+              <span className="text-2xl mb-2 group-hover:scale-110 transition-transform">{c.icon}</span>
+              <span className="font-bold text-slate-900 text-sm">{c.label}</span>
+              <span className="text-xs text-slate-500 mt-1">
+                {c.count.toLocaleString("zh-TW")} 筆・{c.cities} 縣市
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 
