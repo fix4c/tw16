@@ -10,21 +10,35 @@ export async function generateStaticParams() {
   return CATEGORIES.map((c) => ({ category: c.slug }));
 }
 
+function countByCity(list: { city: string }[]) {
+  const counts = new Map<string, number>();
+  list.forEach((i) => counts.set(i.city, (counts.get(i.city) ?? 0) + 1));
+  return counts;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
   const { category } = await params;
   const meta = CATEGORY_MAP.get(category);
   if (!meta) return { title: "未找到類別 | 台灣醫療入口" };
   const all = loadCategory(category);
   const count = all.length;
+  const cities = countByCity(all).size;
+  const full = cities >= CITIES.length;
+  const title = full
+    ? `全台${meta.label}一覽（共 ${count} 筆） | 台灣醫療入口`
+    : `${meta.label}一覽（共 ${count} 筆，涵蓋 ${cities} 縣市） | 台灣醫療入口`;
+  const description = full
+    ? `${meta.description}。全台共 ${count} 筆，依 22 縣市瀏覽，提供機構名稱、地址與電話。`
+    : `${meta.description}。目前收錄 ${count} 筆，涵蓋 ${cities} 個縣市，提供機構名稱、地址與電話。`;
   return {
-    title: `全台${meta.label}一覽（共 ${count} 筆） | 台灣醫療入口`,
-    description: `${meta.description}。全台共 ${count} 筆，依 22 縣市瀏覽，提供機構名稱、地址與電話。`,
+    title,
+    description,
     alternates: {
       canonical: `https://tw16.net/institutions/${category}`,
     },
     openGraph: {
-      title: `全台${meta.label}一覽 | 台灣醫療入口`,
-      description: `${meta.description}。全台共 ${count} 筆`,
+      title: full ? `全台${meta.label}一覽 | 台灣醫療入口` : `${meta.label}一覽 | 台灣醫療入口`,
+      description,
       url: `https://tw16.net/institutions/${category}`,
       type: "website",
     },
@@ -47,8 +61,12 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   }
 
   const list = loadCategory(category);
-  const cityCount = new Map<string, number>();
-  list.forEach((i) => cityCount.set(i.city, (cityCount.get(i.city) ?? 0) + 1));
+  const counts = countByCity(list);
+  const withData = CITIES.filter((c) => (counts.get(c) ?? 0) > 0).sort(
+    (a, b) => (counts.get(b) ?? 0) - (counts.get(a) ?? 0)
+  );
+  const withoutData = CITIES.filter((c) => (counts.get(c) ?? 0) === 0);
+  const partial = withData.length > 0 && withData.length < CITIES.length;
 
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
@@ -71,40 +89,53 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           <h1 className="font-serif text-3xl md:text-4xl font-bold text-slate-900">{meta.label}</h1>
         </div>
         <p className="text-slate-600 mb-2">{meta.description}</p>
-        <p className="text-sm text-slate-400 mb-8">共收錄 {list.length} 筆，來源：{meta.source}</p>
-
-        <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-8">
-          <p className="text-sm font-bold text-slate-500 mb-3">📍 依縣市瀏覽</p>
-          <div className="flex flex-wrap gap-2">
-            {CITIES.map((city) => {
-              const n = cityCount.get(city) ?? 0;
-              return (
-                <Link
-                  key={city}
-                  href={`/institutions/${category}/${encodeURIComponent(city)}`}
-                  className="px-3 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-lg text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
-                >
-                  {city}
-                  {n > 0 && <span className="ml-1 text-xs text-slate-400">({n})</span>}
-                </Link>
-              );
-            })}
-          </div>
+        <div className="mb-8">
+          <p className="text-sm text-slate-400">
+            共收錄 {list.length.toLocaleString("zh-TW")} 筆・涵蓋 {withData.length}/{CITIES.length} 縣市・來源：{meta.source}
+          </p>
+          {partial && (
+            <p className="text-sm text-amber-700 mt-1">
+              目前資料涵蓋 {withData.length} 個縣市，其餘縣市的資料正在陸續補充中。
+            </p>
+          )}
         </div>
 
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
-            此類別尚未匯入資料。請先執行 ETL 將 CSV 匯入 <code className="mx-1 px-1.5 py-0.5 bg-white rounded text-xs">data/institutions/{category}.json</code>。
+            此類別的資料整理中，之後會陸續開放，歡迎稍後再回來。
           </div>
         ) : (
-          <div className="grid md:grid-cols-2 gap-4">
-            {list.slice(0, 100).map((i, idx) => (
-              <article key={idx} className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
-                <h3 className="font-serif text-lg font-bold text-slate-900">{i.name}</h3>
-                <p className="text-sm text-slate-600 mt-2">{i.address}</p>
-                <p className="text-sm text-slate-500 mt-1">電話：{i.phone || "—"}</p>
-              </article>
-            ))}
+          <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+            <p className="text-sm font-bold text-slate-500 mb-4">📍 依縣市瀏覽（依資料筆數排序）</p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+              {withData.map((city) => (
+                <Link
+                  key={city}
+                  href={`/institutions/${category}/${encodeURIComponent(city)}`}
+                  className="group bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 hover:border-teal-400 hover:bg-white transition-colors"
+                >
+                  <span className="block font-bold text-slate-900 group-hover:text-teal-700">{city}</span>
+                  <span className="block text-xs text-slate-500 mt-0.5">
+                    {(counts.get(city) ?? 0).toLocaleString("zh-TW")} 筆
+                  </span>
+                </Link>
+              ))}
+            </div>
+            {withoutData.length > 0 && (
+              <div className="mt-6 pt-5 border-t border-slate-100">
+                <p className="text-xs font-bold text-slate-400 mb-2">尚無資料的縣市</p>
+                <div className="flex flex-wrap gap-2">
+                  {withoutData.map((city) => (
+                    <span
+                      key={city}
+                      className="px-3 py-1 text-xs text-slate-400 bg-slate-50 border border-slate-100 rounded-lg"
+                    >
+                      {city}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
       </section>
