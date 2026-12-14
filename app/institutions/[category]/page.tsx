@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import { Header } from "../../components/Header";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
-import { loadCategory } from "@/lib/institutions/loader";
+import { loadCategory, filterByCity } from "@/lib/institutions/loader";
+import { districtCounts } from "@/lib/institutions/districts";
 import { categoryJsonLd } from "@/lib/institutions/seo";
 
 export async function generateStaticParams() {
@@ -104,20 +105,47 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           </div>
         ) : (
           <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
-            <p className="text-sm font-bold text-slate-500 mb-4">📍 依縣市瀏覽（由北而南、由西而東）</p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-              {withData.map((city) => (
-                <Link
-                  key={city}
-                  href={`/institutions/${category}/${encodeURIComponent(city)}`}
-                  className="group bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 hover:border-teal-400 hover:bg-white transition-colors"
-                >
-                  <span className="block font-bold text-slate-900 group-hover:text-teal-700">{city}</span>
-                  <span className="block text-xs text-slate-500 mt-0.5">
-                    {(counts.get(city) ?? 0).toLocaleString("zh-TW")} 筆
-                  </span>
-                </Link>
-              ))}
+            <p className="text-sm font-bold text-slate-500 mb-1">📍 依縣市瀏覽（由北而南、由西而東）</p>
+            <p className="text-xs text-slate-400 mb-4">點縣市看全部，或展開「行政區」直接選擇鄉鎮市區。</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 items-start">
+              {withData.map((city) => {
+                const districts = districtCounts(filterByCity(list, city));
+                return (
+                  <div
+                    key={city}
+                    className="bg-slate-50 border border-slate-200 rounded-xl hover:border-teal-400 transition-colors"
+                  >
+                    <Link
+                      href={`/institutions/${category}/${encodeURIComponent(city)}`}
+                      className="group block px-4 py-3"
+                    >
+                      <span className="block font-bold text-slate-900 group-hover:text-teal-700">{city}</span>
+                      <span className="block text-xs text-slate-500 mt-0.5">
+                        {(counts.get(city) ?? 0).toLocaleString("zh-TW")} 筆
+                      </span>
+                    </Link>
+                    {districts.length > 0 && (
+                      <details className="border-t border-slate-200 px-4 py-2">
+                        <summary className="cursor-pointer text-xs font-bold text-slate-500 hover:text-teal-700">
+                          行政區（{districts.length}）
+                        </summary>
+                        <div className="flex flex-wrap gap-1.5 mt-2 pb-1">
+                          {districts.map(([d, n]) => (
+                            <Link
+                              key={d}
+                              href={`/institutions/${category}/${encodeURIComponent(city)}/${encodeURIComponent(d)}`}
+                              className="px-2 py-1 text-xs rounded-md border bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
+                            >
+                              {d}
+                              <span className="ml-1 text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </details>
+                    )}
+                  </div>
+                );
+              })}
             </div>
             {withoutData.length > 0 && (
               <div className="mt-6 pt-5 border-t border-slate-100">
