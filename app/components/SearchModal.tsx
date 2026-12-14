@@ -3,9 +3,6 @@
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import Fuse from "fuse.js";
-import rawClinics from "@/data/clinics.json";
-import rawHospitals from "@/data/hospitals.json";
-import rawSymptoms from "@/data/symptoms.json";
 
 const guides = [
   { title: "全台醫院掛號指南", desc: "網路掛號、現場號、各大醫院系統差異", url: "/guides/registration-guide" },
@@ -35,62 +32,78 @@ export function SearchModal({ isOpen, onClose }: { isOpen: boolean; onClose: () 
   const [selectedIndex, setSelectedIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const [fuse, setFuse] = useState<Fuse<SearchItem> | null>(null);
+  const loadingRef = useRef(false);
 
   useEffect(() => {
-    if (isOpen && !fuse) {
-      const allItems: SearchItem[] = [];
+    if (isOpen && !fuse && !loadingRef.current) {
+      loadingRef.current = true;
+      (async () => {
+        // 搜尋資料只在第一次打開搜尋視窗時才下載，避免每個頁面都載入整份診所資料
+        const [clinicsMod, hospitalsMod, symptomsMod] = await Promise.all([
+          import("@/data/clinics.json"),
+          import("@/data/hospitals.json"),
+          import("@/data/symptoms.json"),
+        ]);
+        const rawClinics = clinicsMod.default;
+        const rawHospitals = hospitalsMod.default;
+        const rawSymptoms = symptomsMod.default;
 
-      // 醫院 (正規化名稱)
-      rawHospitals.hospitals.forEach((h) => {
-        allItems.push({
-          title: normalizeName(h.name),
-          subtitle: `${normalizeName(h.region)} | ${h.level}`,
-          url: "/hospitals",
-          type: "醫院",
-        });
-      });
+        const allItems: SearchItem[] = [];
 
-      // 診所 (正規化名稱與科別)
-      rawClinics.clinics.slice(0, 2000).forEach((c) => {
-        const countyMatch = c.address.match(/^(.{2,3}[市縣])/);
-        const county = countyMatch ? normalizeName(countyMatch[1]) : "其他";
-        allItems.push({
-          title: normalizeName(c.name),
-          subtitle: `${county} | ${c.specialty || c.type}`,
-          url: `/clinics/${encodeURIComponent(county)}`,
-          type: "診所",
-        });
-      });
-
-      // 指南
-      guides.forEach((g) => {
-        allItems.push({
-          title: g.title,
-          subtitle: g.desc,
-          url: g.url,
-          type: "指南",
-        });
-      });
-
-      // 症狀
-      rawSymptoms.categories.forEach((cat) => {
-        cat.symptoms.forEach((sym) => {
+        // 醫院 (正規化名稱)
+        rawHospitals.hospitals.forEach((h) => {
           allItems.push({
-            title: sym.name,
-            subtitle: cat.name,
-            url: "/tools/symptoms",
-            type: "症狀",
+            title: normalizeName(h.name),
+            subtitle: `${normalizeName(h.region)} | ${h.level}`,
+            url: "/hospitals",
+            type: "醫院",
           });
         });
-      });
 
-      setFuse(
-        new Fuse(allItems, {
-          keys: ["title", "subtitle"],
-          threshold: 0.3,
-          includeScore: true,
-        })
-      );
+        // 診所 (正規化名稱與科別)
+        rawClinics.clinics.slice(0, 2000).forEach((c) => {
+          const countyMatch = c.address.match(/^(.{2,3}[市縣])/);
+          const county = countyMatch ? normalizeName(countyMatch[1]) : "其他";
+          allItems.push({
+            title: normalizeName(c.name),
+            subtitle: `${county} | ${c.specialty || c.type}`,
+            url: `/clinics/${encodeURIComponent(county)}`,
+            type: "診所",
+          });
+        });
+
+        // 指南
+        guides.forEach((g) => {
+          allItems.push({
+            title: g.title,
+            subtitle: g.desc,
+            url: g.url,
+            type: "指南",
+          });
+        });
+
+        // 症狀
+        rawSymptoms.categories.forEach((cat) => {
+          cat.symptoms.forEach((sym) => {
+            allItems.push({
+              title: sym.name,
+              subtitle: cat.name,
+              url: "/tools/symptoms",
+              type: "症狀",
+            });
+          });
+        });
+
+        setFuse(
+          new Fuse(allItems, {
+            keys: ["title", "subtitle"],
+            threshold: 0.3,
+            includeScore: true,
+          })
+        );
+      })().catch(() => {
+        loadingRef.current = false;
+      });
     }
   }, [isOpen, fuse]);
 
@@ -100,7 +113,7 @@ export function SearchModal({ isOpen, onClose }: { isOpen: boolean; onClose: () 
       setSelectedIndex(0);
       return;
     }
-    // 👇 搜尋前將輸入正規化，讓輸入「台大」也能找到「臺大」
+    // 搜尋前將輸入正規化，讓輸入「台大」也能找到「臺大」
     const normalizedQuery = query.replace(/台/g, "臺");
     const searchResults = fuse.search(normalizedQuery).slice(0, 8).map((r) => r.item);
     setResults(searchResults);
@@ -140,7 +153,7 @@ export function SearchModal({ isOpen, onClose }: { isOpen: boolean; onClose: () 
   return (
     <div className="fixed inset-0 z-[100] flex items-start justify-center pt-20 md:pt-32 bg-slate-900/40 backdrop-blur-sm px-4">
       <div className="bg-white rounded-3xl shadow-2xl w-full max-w-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
-        
+
         <div className="relative border-b border-slate-100">
           <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-slate-400">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
@@ -165,7 +178,7 @@ export function SearchModal({ isOpen, onClose }: { isOpen: boolean; onClose: () 
             </div>
           ) : results.length === 0 ? (
             <div className="text-center py-12 text-slate-400 text-sm">
-              找不到與「{query}」相關的結果
+              {fuse ? <>找不到與「{query}」相關的結果</> : "資料載入中…"}
             </div>
           ) : (
             <ul className="space-y-1">
