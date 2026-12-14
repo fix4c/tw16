@@ -166,11 +166,11 @@ const ADAPTERS = {
       return {
         name: r["動物醫院名稱"] || r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"] || r["診療機構名稱"] || r["name"],
         address,
-        phone: r["電話"] || r["機構電話"] || r["Phone"] || r["tel"],
+        phone: ((p) => { const d = String(p || "").replace(/\D/g, ""); return d.length === 8 && !d.startsWith("0") && String(address || "").startsWith("新北市") ? "02" + d : p; })(r["電話"] || r["機構電話"] || r["Phone"] || r["tel"]),
         _rawCity: cityHint,
         _extra: {
-          license: r["開業證號"] || r["字號"] || r["執照類別"],
-          vet: r["負責獸醫"] || r["負責人"],
+          license: r["開業證號"] || r["字號"] || r["執照類別"] || r["animal_hospital_license"],
+          vet: r["負責獸醫"] || r["負責人"] || r["administrator"],
           services: r["業務類別"],
         },
         _dedupeKey: r["開業證號"] || r["字號"] || null,
