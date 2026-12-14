@@ -150,7 +150,7 @@ const ADAPTERS = {
       }
 
       // 4. 构建地址
-      let address = r["地址"] || r["機構地址"] || r["Address"] || r["地址-街路門牌"];
+      let address = r["地址"] || r["機構地址"] || r["Address"] || r["地址-街路門牌"] || r["address"];
       if (!address) {
         const village = r["Village"] || "";
         const street = r["StreetDoorPlate"] || "";
@@ -164,9 +164,9 @@ const ADAPTERS = {
       }
 
       return {
-        name: r["動物醫院名稱"] || r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"],
+        name: r["動物醫院名稱"] || r["醫院名稱"] || r["機構名稱"] || r["名稱"] || r["Name"] || r["診療機構名稱"] || r["name"],
         address,
-        phone: r["電話"] || r["機構電話"] || r["Phone"],
+        phone: r["電話"] || r["機構電話"] || r["Phone"] || r["tel"],
         _rawCity: cityHint,
         _extra: {
           license: r["開業證號"] || r["字號"] || r["執照類別"],
