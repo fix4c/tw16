@@ -5,6 +5,7 @@ import { Header } from "../../../components/Header";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
+import { districtCounts } from "@/lib/institutions/districts";
 import { categoryCityJsonLd } from "@/lib/institutions/seo";
 
 const PAGE_LIMIT = 200;
@@ -54,6 +55,7 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
   const list = filterByCity(loadCategory(category), cityName);
   const visible = list.slice(0, PAGE_LIMIT);
   const hasMore = list.length > PAGE_LIMIT;
+  const districts = districtCounts(list);
 
   return (
     <main className="min-h-screen flex flex-col bg-slate-50">
@@ -81,14 +83,14 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
         </p>
         <p className="text-sm text-slate-400 mb-8">
           {hasMore ? (
-            <>資料量較大，建議使用<a href="/" className="text-teal-600 hover:underline mx-1">全站搜尋</a>或切換到其他縣市精確查找。</>
+            <>資料量較大，請由下方「行政區」選擇鄉鎮市區，查看該區完整名單。</>
           ) : (
             <>資料由開放平台同步，如發現錯誤請<a href="/disclaimer" className="text-teal-600 hover:underline mx-1">回報</a>。</>
           )}
         </p>
 
-        <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
-          <p className="text-sm font-bold text-slate-500 mb-3">📍 切換縣市</p>
+        <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-4">
+          <p className="text-sm font-bold text-slate-500 mb-3">📍 切換縣市（由北而南、由西而東）</p>
           <div className="flex flex-wrap gap-2">
             {CITIES.map((c) => (
               <Link
@@ -105,6 +107,24 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
             ))}
           </div>
         </div>
+
+        {districts.length > 0 && (
+          <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
+            <p className="text-sm font-bold text-slate-500 mb-3">🏘️ 選擇行政區（鄉鎮市區）</p>
+            <div className="flex flex-wrap gap-2">
+              {districts.map(([d, n]) => (
+                <Link
+                  key={d}
+                  href={`/institutions/${category}/${encodeURIComponent(cityName)}/${encodeURIComponent(d)}`}
+                  className="px-3 py-1.5 text-sm rounded-lg border bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
+                >
+                  {d}
+                  <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
@@ -126,7 +146,7 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
             </div>
             {hasMore ? (
               <div className="text-center text-sm text-slate-400 mt-8">
-                還有 {list.length - PAGE_LIMIT} 筆未顯示，請使用 <a href="/" className="text-teal-600 underline">全站搜尋</a> 精確查找。
+                還有 {list.length - PAGE_LIMIT} 筆未顯示，請由上方選擇行政區查看完整名單。
               </div>
             ) : null}
           </>

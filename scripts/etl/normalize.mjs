@@ -32,7 +32,10 @@ export function parseDistrict(address, city) {
   if (!address || !city) return undefined;
   const rest = address.slice(city.length);
   const m = rest.match(/^(.{1,5}?[區鄉鎮市])/);
-  return m ? m[1] : undefined;
+  if (!m) return undefined;
+  let d = m[1];
+  if (d.endsWith("市") && rest[d.length] === "區") d += "區";
+  return d;
 }
 
 /** 台湾电话格式化：(02)2501-3862 / 04-2231-1234 / 0912-345-678 */
@@ -44,7 +47,7 @@ export function formatPhone(raw) {
     return `${digits.slice(0, 4)}-${digits.slice(4, 7)}-${digits.slice(7)}`;
   }
   if (digits.startsWith("0") && digits.length >= 9) {
-    const areaLen = digits[1] === "2" || digits[1] === "4" || digits[1] === "3" ? 2 : 3;
+    const areaLen = getAreaLen(digits);
     const area = digits.slice(0, areaLen);
     const rest = digits.slice(areaLen);
     const mid = rest.length > 4 ? rest.slice(0, rest.length - 4) : rest;
@@ -68,4 +71,11 @@ export function fixLegacyCounty(address) {
     if (a.startsWith(oldName)) return newName + a.slice(oldName.length);
   }
   return a;
+}
+
+/** 區碼長度：多數 2 碼；037/049/082/089 為 3 碼；0826/0836 為 4 碼 */
+function getAreaLen(d) {
+  if (/^0(826|836)/.test(d)) return 4;
+  if (/^0(37|49|82|89)/.test(d)) return 3;
+  return 2;
 }

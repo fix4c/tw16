@@ -9,6 +9,7 @@ import {
 import { CATEGORIES } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory } from "@/lib/institutions/loader";
+import { resolveDistrict } from "@/lib/institutions/districts";
 
 export const dynamic = "force-static";
 
@@ -127,5 +128,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  return [...staticUrls, ...dynamicUrls, ...institutionUrls]
+  const districtUrls: MetadataRoute.Sitemap = [];
+  for (const cat of CATEGORIES) {
+    const seen = new Set<string>();
+    for (const i of loadCategory(cat.slug)) {
+      const d = resolveDistrict(i);
+      if (!d || !(CITIES as readonly string[]).includes(i.city)) continue;
+      const key = i.city + "|" + d;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      districtUrls.push({
+        url: baseUrl + "/institutions/" + cat.slug + "/" + encodeURIComponent(i.city) + "/" + encodeURIComponent(d),
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: 0.5,
+      });
+    }
+  }
+
+  return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls]
 }

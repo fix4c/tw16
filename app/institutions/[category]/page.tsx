@@ -62,9 +62,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   const list = loadCategory(category);
   const counts = countByCity(list);
-  const withData = CITIES.filter((c) => (counts.get(c) ?? 0) > 0).sort(
-    (a, b) => (counts.get(b) ?? 0) - (counts.get(a) ?? 0)
-  );
+  const withData = CITIES.filter((c) => (counts.get(c) ?? 0) > 0);
   const withoutData = CITIES.filter((c) => (counts.get(c) ?? 0) === 0);
   const partial = withData.length > 0 && withData.length < CITIES.length;
 
@@ -106,7 +104,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           </div>
         ) : (
           <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
-            <p className="text-sm font-bold text-slate-500 mb-4">📍 依縣市瀏覽（依資料筆數排序）</p>
+            <p className="text-sm font-bold text-slate-500 mb-4">📍 依縣市瀏覽（由北而南、由西而東）</p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
               {withData.map((city) => (
                 <Link
