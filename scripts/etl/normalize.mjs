@@ -67,6 +67,8 @@ const LEGACY_PREFIX = [
 export function fixLegacyCounty(address) {
   if (!address) return address;
   const a = address.trim().replace(/\u5DFF/g, "市");
+  // 地址漏寫「市」字：嘉義西區…、嘉義東區… -> 嘉義市西區…、嘉義市東區…
+  if (/^嘉義(東區|西區)/.test(a)) return "嘉義市" + a.slice(2);
   for (const [oldName, newName] of LEGACY_PREFIX) {
     if (a.startsWith(oldName)) return newName + a.slice(oldName.length);
   }

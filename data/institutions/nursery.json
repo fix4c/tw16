@@ -1,6 +1,6 @@
 {
   "category": "nursery",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "count": 336,
   "institutions": [
     {
@@ -96,7 +96,7 @@
     {
       "name": "財團法人中華民國佛教慈濟慈善事業基金會附設嘉義縣私立大林大愛托嬰中心",
       "address": "嘉義縣大林鎮平林里下潭底81號",
-      "phone": "(052)648000-8461",
+      "phone": "(05)2648000-8461",
       "city": "嘉義縣",
       "district": "大林鎮",
       "extra": {
@@ -106,7 +106,7 @@
     {
       "name": "長庚醫療財團法人附設嘉義縣私立長庚托嬰中心",
       "address": "嘉義縣朴子市仁和里1鄰嘉朴路西段6之11號一樓",
-      "phone": "(053)621000-7255",
+      "phone": "(05)3621000-7255",
       "city": "嘉義縣",
       "district": "朴子市",
       "extra": {
@@ -1065,7 +1065,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "32"
+        "capacity": "32",
+        "actual": "32",
+        "eval": "109-甲"
       }
     },
     {
@@ -1075,7 +1077,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "27",
+        "eval": "111-乙"
       }
     },
     {
@@ -1085,7 +1089,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "28",
+        "eval": "111-乙"
       }
     },
     {
@@ -1095,7 +1101,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "111-優"
       }
     },
     {
@@ -1105,7 +1113,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "27"
+        "capacity": "27",
+        "actual": "27",
+        "eval": "111-優"
       }
     },
     {
@@ -1115,7 +1125,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "33"
+        "capacity": "33",
+        "actual": "33",
+        "eval": "110-甲"
       }
     },
     {
@@ -1125,7 +1137,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "111-乙"
       }
     },
     {
@@ -1135,7 +1149,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "18",
+        "eval": ""
       }
     },
     {
@@ -1145,7 +1161,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "12",
+        "eval": ""
       }
     },
     {
@@ -1155,7 +1173,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -1165,7 +1185,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "35",
+        "eval": "109-甲"
       }
     },
     {
@@ -1175,7 +1197,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-甲"
       }
     },
     {
@@ -1185,7 +1209,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "109-乙"
       }
     },
     {
@@ -1195,7 +1221,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "32",
+        "eval": "111-甲"
       }
     },
     {
@@ -1205,7 +1233,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "111-乙"
       }
     },
     {
@@ -1215,7 +1245,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "39"
+        "capacity": "39",
+        "actual": "39",
+        "eval": ""
       }
     },
     {
@@ -1225,7 +1257,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "111-優"
       }
     },
     {
@@ -1235,7 +1269,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": ""
       }
     },
     {
@@ -1245,7 +1281,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -1255,7 +1293,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -1265,7 +1305,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1275,7 +1317,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "19",
+        "eval": "110-甲"
       }
     },
     {
@@ -1285,7 +1329,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "30",
+        "eval": "111-乙"
       }
     },
     {
@@ -1295,7 +1341,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "18",
+        "eval": "109-乙"
       }
     },
     {
@@ -1305,7 +1353,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "18"
+        "capacity": "18",
+        "actual": "18",
+        "eval": "111-乙"
       }
     },
     {
@@ -1315,7 +1365,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "19"
+        "capacity": "19",
+        "actual": "19",
+        "eval": "110-乙"
       }
     },
     {
@@ -1325,7 +1377,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "21"
+        "capacity": "21",
+        "actual": "20",
+        "eval": "111-乙"
       }
     },
     {
@@ -1335,7 +1389,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "18"
+        "capacity": "18",
+        "actual": "18",
+        "eval": "111-乙"
       }
     },
     {
@@ -1345,7 +1401,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "17",
+        "eval": "111-甲"
       }
     },
     {
@@ -1355,7 +1413,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "110-乙"
       }
     },
     {
@@ -1365,7 +1425,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "110-甲"
       }
     },
     {
@@ -1375,7 +1437,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "26"
+        "capacity": "26",
+        "actual": "26",
+        "eval": "111-甲"
       }
     },
     {
@@ -1385,7 +1449,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "63"
+        "capacity": "63",
+        "actual": "54",
+        "eval": ""
       }
     },
     {
@@ -1395,7 +1461,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "23"
+        "capacity": "23",
+        "actual": "21",
+        "eval": ""
       }
     },
     {
@@ -1405,7 +1473,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "38"
+        "capacity": "38",
+        "actual": "14",
+        "eval": ""
       }
     },
     {
@@ -1415,7 +1485,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "39"
+        "capacity": "39",
+        "actual": "5",
+        "eval": ""
       }
     },
     {
@@ -1425,7 +1497,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "20",
+        "eval": ""
       }
     },
     {
@@ -1435,7 +1509,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "111-優"
       }
     },
     {
@@ -1445,7 +1521,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-優"
       }
     },
     {
@@ -1455,7 +1533,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -1465,7 +1545,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1475,7 +1557,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1485,7 +1569,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -1495,7 +1581,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "23"
+        "capacity": "23",
+        "actual": "22",
+        "eval": "110-乙"
       }
     },
     {
@@ -1505,7 +1593,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "32"
+        "capacity": "32",
+        "actual": "32",
+        "eval": "109-甲"
       }
     },
     {
@@ -1515,7 +1605,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "27",
+        "eval": "109-乙"
       }
     },
     {
@@ -1525,7 +1617,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "110-甲"
       }
     },
     {
@@ -1535,7 +1629,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "111-甲"
       }
     },
     {
@@ -1545,7 +1641,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "2",
+        "eval": "111-乙"
       }
     },
     {
@@ -1555,7 +1653,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "111-甲"
       }
     },
     {
@@ -1565,7 +1665,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "36"
+        "capacity": "36",
+        "actual": "21",
+        "eval": "109-乙"
       }
     },
     {
@@ -1575,7 +1677,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "14",
+        "eval": "110-乙"
       }
     },
     {
@@ -1585,7 +1689,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "26"
+        "capacity": "26",
+        "actual": "26",
+        "eval": "110-甲"
       }
     },
     {
@@ -1595,7 +1701,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "32"
+        "capacity": "32",
+        "actual": "29",
+        "eval": "111-甲"
       }
     },
     {
@@ -1605,7 +1713,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "23",
+        "eval": "111-甲"
       }
     },
     {
@@ -1615,7 +1725,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "60"
+        "capacity": "60",
+        "actual": "28",
+        "eval": ""
       }
     },
     {
@@ -1625,7 +1737,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "25",
+        "eval": ""
       }
     },
     {
@@ -1635,7 +1749,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "26"
+        "capacity": "26",
+        "actual": "8",
+        "eval": ""
       }
     },
     {
@@ -1645,7 +1761,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -1655,7 +1773,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "109-甲"
       }
     },
     {
@@ -1665,7 +1785,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-優"
       }
     },
     {
@@ -1675,7 +1797,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": ""
       }
     },
     {
@@ -1685,7 +1809,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "28",
+        "eval": "110-甲"
       }
     },
     {
@@ -1695,7 +1821,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "28",
+        "eval": "111-優"
       }
     },
     {
@@ -1705,7 +1833,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "33"
+        "capacity": "33",
+        "actual": "33",
+        "eval": "109-甲"
       }
     },
     {
@@ -1715,7 +1845,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "19",
+        "eval": "111-甲"
       }
     },
     {
@@ -1725,7 +1857,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "35",
+        "eval": "110-乙"
       }
     },
     {
@@ -1735,7 +1869,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "28",
+        "eval": "111-甲"
       }
     },
     {
@@ -1745,7 +1881,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "25",
+        "eval": "111-甲"
       }
     },
     {
@@ -1755,7 +1893,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "39"
+        "capacity": "39",
+        "actual": "39",
+        "eval": "111-甲"
       }
     },
     {
@@ -1765,7 +1905,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "39",
+        "eval": "109-甲"
       }
     },
     {
@@ -1775,7 +1917,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "24",
+        "eval": ""
       }
     },
     {
@@ -1785,7 +1929,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "25",
+        "eval": ""
       }
     },
     {
@@ -1795,7 +1941,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -1805,7 +1953,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -1815,7 +1965,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -1825,7 +1977,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-優"
       }
     },
     {
@@ -1835,7 +1989,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -1845,7 +2001,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "21"
+        "capacity": "21",
+        "actual": "20",
+        "eval": "111-甲"
       }
     },
     {
@@ -1855,7 +2013,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "109-甲"
       }
     },
     {
@@ -1865,7 +2025,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "19"
+        "capacity": "19",
+        "actual": "19",
+        "eval": "111-甲"
       }
     },
     {
@@ -1875,7 +2037,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "111-甲"
       }
     },
     {
@@ -1885,7 +2049,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "28",
+        "eval": "111-甲"
       }
     },
     {
@@ -1895,7 +2061,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "24",
+        "eval": ""
       }
     },
     {
@@ -1905,7 +2073,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "110-優"
       }
     },
     {
@@ -1915,7 +2085,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "111-優"
       }
     },
     {
@@ -1925,7 +2097,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1935,7 +2109,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-乙"
       }
     },
     {
@@ -1945,7 +2121,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1955,7 +2133,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -1965,7 +2145,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -1975,7 +2157,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -1985,7 +2169,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "110-優"
       }
     },
     {
@@ -1995,7 +2181,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-優"
       }
     },
     {
@@ -2005,7 +2193,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "24",
+        "eval": "111-乙"
       }
     },
     {
@@ -2015,7 +2205,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "19",
+        "eval": "110-乙"
       }
     },
     {
@@ -2025,7 +2217,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "111-乙"
       }
     },
     {
@@ -2035,7 +2229,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "23",
+        "eval": "110-乙"
       }
     },
     {
@@ -2045,7 +2241,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "27",
+        "eval": "110-乙"
       }
     },
     {
@@ -2055,7 +2253,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "111-乙"
       }
     },
     {
@@ -2065,7 +2265,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-甲"
       }
     },
     {
@@ -2075,7 +2277,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -2085,7 +2289,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-乙"
       }
     },
     {
@@ -2095,7 +2301,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -2105,7 +2313,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "109-優"
       }
     },
     {
@@ -2115,7 +2325,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "24",
+        "eval": "109-甲"
       }
     },
     {
@@ -2125,7 +2337,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "111-優"
       }
     },
     {
@@ -2135,7 +2349,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "29",
+        "eval": "111-乙"
       }
     },
     {
@@ -2145,7 +2361,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "18",
+        "eval": "111-甲"
       }
     },
     {
@@ -2155,7 +2373,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "31"
+        "capacity": "31",
+        "actual": "30",
+        "eval": "111-優"
       }
     },
     {
@@ -2165,7 +2385,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "30",
+        "eval": "109-乙"
       }
     },
     {
@@ -2175,7 +2397,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "23"
+        "capacity": "23",
+        "actual": "21",
+        "eval": "110-優"
       }
     },
     {
@@ -2185,7 +2409,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "110-甲"
       }
     },
     {
@@ -2195,7 +2421,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "24",
+        "eval": "110-甲"
       }
     },
     {
@@ -2205,7 +2433,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "27"
+        "capacity": "27",
+        "actual": "24",
+        "eval": "110-甲"
       }
     },
     {
@@ -2215,7 +2445,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "33"
+        "capacity": "33",
+        "actual": "31",
+        "eval": "111-甲"
       }
     },
     {
@@ -2225,7 +2457,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "29",
+        "eval": "111-優"
       }
     },
     {
@@ -2235,7 +2469,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "38",
+        "eval": "111-優"
       }
     },
     {
@@ -2245,7 +2481,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "79"
+        "capacity": "79",
+        "actual": "77",
+        "eval": "110-甲"
       }
     },
     {
@@ -2255,7 +2493,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "23"
+        "capacity": "23",
+        "actual": "23",
+        "eval": "111-甲"
       }
     },
     {
@@ -2265,7 +2505,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "29",
+        "eval": ""
       }
     },
     {
@@ -2275,7 +2517,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "30",
+        "eval": ""
       }
     },
     {
@@ -2285,7 +2529,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "24",
+        "eval": ""
       }
     },
     {
@@ -2295,7 +2541,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "34",
+        "eval": ""
       }
     },
     {
@@ -2305,7 +2553,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "19"
+        "capacity": "19",
+        "actual": "19",
+        "eval": ""
       }
     },
     {
@@ -2315,7 +2565,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "110-優"
       }
     },
     {
@@ -2325,7 +2577,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-甲"
       }
     },
     {
@@ -2335,7 +2589,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2345,7 +2601,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2355,7 +2613,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2365,7 +2625,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2375,7 +2637,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2385,7 +2649,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-優"
       }
     },
     {
@@ -2395,7 +2661,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -2405,7 +2673,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "23",
+        "eval": "110-甲"
       }
     },
     {
@@ -2415,7 +2685,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "34",
+        "eval": "111-乙"
       }
     },
     {
@@ -2425,7 +2697,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "34"
+        "capacity": "34",
+        "actual": "34",
+        "eval": "111-甲"
       }
     },
     {
@@ -2435,7 +2709,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "17",
+        "eval": "109-甲"
       }
     },
     {
@@ -2445,7 +2721,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "22",
+        "eval": "109-優"
       }
     },
     {
@@ -2455,7 +2733,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "19",
+        "eval": "111-甲"
       }
     },
     {
@@ -2465,7 +2745,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "38"
+        "capacity": "38",
+        "actual": "35",
+        "eval": "110-優"
       }
     },
     {
@@ -2475,7 +2757,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "19",
+        "eval": "111-甲"
       }
     },
     {
@@ -2485,7 +2769,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "22"
+        "capacity": "22",
+        "actual": "20",
+        "eval": "111-甲"
       }
     },
     {
@@ -2495,7 +2781,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "49"
+        "capacity": "49",
+        "actual": "30",
+        "eval": "110-甲"
       }
     },
     {
@@ -2505,7 +2793,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "63"
+        "capacity": "63",
+        "actual": "49",
+        "eval": "110-甲"
       }
     },
     {
@@ -2515,7 +2805,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "39"
+        "capacity": "39",
+        "actual": "25",
+        "eval": ""
       }
     },
     {
@@ -2525,7 +2817,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -2535,7 +2829,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "108-甲"
       }
     },
     {
@@ -2545,7 +2841,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": ""
       }
     },
     {
@@ -2555,7 +2853,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2565,7 +2865,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -2575,7 +2877,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -2585,7 +2889,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-優"
       }
     },
     {
@@ -2595,7 +2901,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": ""
       }
     },
     {
@@ -2605,7 +2913,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "30",
+        "eval": "110-乙"
       }
     },
     {
@@ -2615,7 +2925,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "20"
+        "capacity": "20",
+        "actual": "20",
+        "eval": "110-甲"
       }
     },
     {
@@ -2625,7 +2937,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "25",
+        "eval": "111-甲"
       }
     },
     {
@@ -2635,7 +2949,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "58"
+        "capacity": "58",
+        "actual": "57",
+        "eval": "111-甲"
       }
     },
     {
@@ -2645,7 +2961,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "18"
+        "capacity": "18",
+        "actual": "15",
+        "eval": "109-乙"
       }
     },
     {
@@ -2655,7 +2973,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "110-甲"
       }
     },
     {
@@ -2665,7 +2985,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "36",
+        "eval": "111-甲"
       }
     },
     {
@@ -2675,7 +2997,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "33"
+        "capacity": "33",
+        "actual": "33",
+        "eval": "111-甲"
       }
     },
     {
@@ -2685,7 +3009,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "160"
+        "capacity": "160",
+        "actual": "35",
+        "eval": "111-乙"
       }
     },
     {
@@ -2695,7 +3021,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "33"
+        "capacity": "33",
+        "actual": "33",
+        "eval": "111-甲"
       }
     },
     {
@@ -2705,7 +3033,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "38",
+        "eval": "110-乙"
       }
     },
     {
@@ -2715,7 +3045,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "29"
+        "capacity": "29",
+        "actual": "28",
+        "eval": "110-乙"
       }
     },
     {
@@ -2725,7 +3057,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "38"
+        "capacity": "38",
+        "actual": "24",
+        "eval": ""
       }
     },
     {
@@ -2735,7 +3069,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "69"
+        "capacity": "69",
+        "actual": "57",
+        "eval": ""
       }
     },
     {
@@ -2745,7 +3081,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "23"
+        "capacity": "23",
+        "actual": "11",
+        "eval": ""
       }
     },
     {
@@ -2755,7 +3093,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "46"
+        "capacity": "46",
+        "actual": "5",
+        "eval": ""
       }
     },
     {
@@ -2765,7 +3105,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "110-優"
       }
     },
     {
@@ -2775,7 +3117,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "108-優"
       }
     },
     {
@@ -2785,7 +3129,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -2795,7 +3141,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": ""
       }
     },
     {
@@ -2805,7 +3153,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2815,7 +3165,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -2825,7 +3177,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -2835,7 +3189,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -2845,7 +3201,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-優"
       }
     },
     {
@@ -2855,7 +3213,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2865,7 +3225,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "25"
+        "capacity": "25",
+        "actual": "8",
+        "eval": "109-乙"
       }
     },
     {
@@ -2875,7 +3237,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "110-甲"
       }
     },
     {
@@ -2885,7 +3249,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "35"
+        "capacity": "35",
+        "actual": "28",
+        "eval": "110-甲"
       }
     },
     {
@@ -2895,7 +3261,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "35",
+        "eval": ""
       }
     },
     {
@@ -2905,7 +3273,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "32"
+        "capacity": "32",
+        "actual": "32",
+        "eval": ""
       }
     },
     {
@@ -2915,7 +3285,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-優"
       }
     },
     {
@@ -2925,7 +3297,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -2935,7 +3309,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "110-優"
       }
     },
     {
@@ -2945,7 +3321,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "111-優"
       }
     },
     {
@@ -2955,7 +3333,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": ""
       }
     },
     {
@@ -2965,7 +3345,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "50"
+        "capacity": "50",
+        "actual": "50",
+        "eval": "111-甲"
       }
     },
     {
@@ -2975,7 +3357,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "32"
+        "capacity": "32",
+        "actual": "31",
+        "eval": "111-甲"
       }
     },
     {
@@ -2985,7 +3369,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "24"
+        "capacity": "24",
+        "actual": "22",
+        "eval": "111-乙"
       }
     },
     {
@@ -2995,7 +3381,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "26",
+        "eval": "110-乙"
       }
     },
     {
@@ -3005,7 +3393,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "19"
+        "capacity": "19",
+        "actual": "19",
+        "eval": "110-甲"
       }
     },
     {
@@ -3015,7 +3405,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-甲"
       }
     },
     {
@@ -3025,7 +3417,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "28"
+        "capacity": "28",
+        "actual": "28",
+        "eval": "110-乙"
       }
     },
     {
@@ -3035,7 +3429,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "48"
+        "capacity": "48",
+        "actual": "45",
+        "eval": "110-甲"
       }
     },
     {
@@ -3045,7 +3441,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "28",
+        "eval": "111-甲"
       }
     },
     {
@@ -3055,7 +3453,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "37",
+        "eval": ""
       }
     },
     {
@@ -3065,7 +3465,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "26"
+        "capacity": "26",
+        "actual": "25",
+        "eval": ""
       }
     },
     {
@@ -3075,7 +3477,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "30"
+        "capacity": "30",
+        "actual": "25",
+        "eval": ""
       }
     },
     {
@@ -3085,7 +3489,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "110-優"
       }
     },
     {
@@ -3095,7 +3501,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "45"
+        "capacity": "45",
+        "actual": "45",
+        "eval": "111-優"
       }
     },
     {
@@ -3105,7 +3513,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "40"
+        "capacity": "40",
+        "actual": "40",
+        "eval": "109-甲"
       }
     },
     {
@@ -3115,7 +3525,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3125,7 +3537,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3135,7 +3549,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3145,7 +3561,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-優"
       }
     },
     {
@@ -3155,7 +3573,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3165,7 +3585,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3175,7 +3597,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     },
     {
@@ -3185,7 +3609,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -3195,7 +3621,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "109-甲"
       }
     },
     {
@@ -3205,7 +3633,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "capacity": "12"
+        "capacity": "12",
+        "actual": "12",
+        "eval": "111-甲"
       }
     }
   ]

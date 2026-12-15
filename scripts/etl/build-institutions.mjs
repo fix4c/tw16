@@ -2,12 +2,57 @@ import fs from "node:fs";
 import path from "node:path";
 import { readCsvAuto } from "./read-csv.mjs";
 import { parseCity, parseDistrict, formatPhone, fixLegacyCounty } from "./normalize.mjs";
+import { hoursExtra } from "./hours.mjs";
 
 const ROOT = process.cwd();
 const RAW_DIR = path.join(ROOT, "raw");
 const OUT_DIR = path.join(ROOT, "data", "institutions");
 const PREVIEW_DIR = path.join(OUT_DIR, "_preview");
 const DRY_RUN = process.argv.includes("--dry-run");
+
+// 台灣時區今天（YYYYMMDD）：用於過濾已歇業的機構
+const TODAY_TW = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10).replace(/-/g, "");
+
+// 健保署看診時段對照表（由 fetch-clinics.mjs 生成），只在 build 時讀，不進前端
+let HOURS = {};
+try {
+  HOURS = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "clinic-hours.json"), "utf8")).hours || {};
+} catch { /* 沒有這個檔就不查 */ }
+const HOURS_COUNT = HOURS ? Object.keys(HOURS).length : 0;
+
+// 依「機構名稱|縣市」建反向索引，只用於「同縣市同名唯一」的 fallback
+const HOURS_BY_CITY_NAME = new Map();
+for (const k of Object.keys(HOURS)) {
+  const i = k.indexOf("|");
+  if (i < 0) continue;
+  const name = k.slice(0, i);
+  const addr = k.slice(i + 1);
+  const cm = addr.match(/^(.{2,3}[市縣])/);
+  if (!cm) continue;
+  const city = cm[1].replace(/台/g, "臺");
+  const ck = name + "|" + city;
+  const arr = HOURS_BY_CITY_NAME.get(ck) || [];
+  arr.push(k);
+  HOURS_BY_CITY_NAME.set(ck, arr);
+}
+
+function findHours(name, fixedAddr, city) {
+  if (!name || !fixedAddr) return null;
+  const exact = HOURS[name + "|" + fixedAddr];
+  if (exact) return exact;
+  if (!city) return null;
+  const arr = HOURS_BY_CITY_NAME.get(name + "|" + city.replace(/台/g, "臺"));
+  if (arr && arr.length === 1) return HOURS[arr[0]];
+  return null;
+}
+
+function hoursIfFound(name, address, rawCity) {
+  if (!address || HOURS_COUNT === 0) return {};
+  const fixedAddr = fixLegacyCounty(address);
+  const city = parseCity(fixedAddr) || parseCity(rawCity);
+  const h = findHours(name, fixedAddr, city);
+  return h ? { hours: h } : {};
+}
 
 const ADAPTERS = {
   pharmacy: {
@@ -16,8 +61,13 @@ const ADAPTERS = {
       address: row["地址"] || row["地址全址"],
       phone: row["電話"],
       _rawCity: row["縣市別"] || "",
-      _extra: { code: row["醫事機構代碼"] },
+      _extra: { code: row["醫事機構代碼"], ...hoursExtra(row["固定看診時段"]) },
     }),
+    _filter: (r) => {
+      const d = (r["終止合約或歇業日期"] || "").trim();
+      if (!/^\d{8}$/.test(d)) return true;
+      return d >= TODAY_TW;
+    },
   },
 
   "long-term-care": {
@@ -32,6 +82,8 @@ const ADAPTERS = {
         _extra: {
           code: r["機構代碼"] || r["機構代碼 "] || r["編號"],
           type: r["機構種類"] || r["類別"] || r["屬性"],
+          target: r["收容對象"],
+          beds: r["核定總床位數量"],
         },
         _dedupeKey: r["機構代碼"] || r["機構代碼 "] || r["編號"] || null,
       };
@@ -42,14 +94,22 @@ const ADAPTERS = {
     map: (row) => {
       const r = {};
       for (const k of Object.keys(row)) r[k.trim()] = row[k];
+      const _name = r["院所名稱"] || r["機構名稱"] || r["醫事機構名稱"];
+      const _addr = r["地址"] || r["機構地址"];
+      const _city = r["縣市"] || r["縣市別"] || "";
+      // 給藥/衛教原始值為 "V" 或空字串，轉為 "1"/""
+      const v1 = (v) => (String(v || "").trim().toUpperCase() === "V" ? "1" : "");
       return {
-        name: r["院所名稱"] || r["機構名稱"] || r["醫事機構名稱"],
-        address: r["地址"] || r["機構地址"],
+        name: _name,
+        address: _addr,
         phone: r["電話"] || r["機構電話"] || r["市話"],
-        _rawCity: r["縣市"] || r["縣市別"] || "",
+        _rawCity: _city,
         _extra: {
           type: r["醫事機構類別"] || r["機構層級"] || r["層級"],
           code: r["院所代碼"] || r["醫事機構代碼"],
+          medication: v1(r["給藥"]),
+          education: v1(r["衛教"]),
+          ...hoursIfFound(_name, _addr, _city),
         },
         _dedupeKey: r["院所代碼"] || r["醫事機構代碼"] || null,
       };
@@ -84,6 +144,11 @@ const ADAPTERS = {
       _extra: {
         code: row["機構代碼"] || row["機構代碼 "],
         type: row["機構類別"] || row["機構類型"] || row["類型"] || row["類別"],
+        beds: row["一般護理之家-開放床數"],
+        eval: row["評鑑結果"],
+        valid: row["合格效期"],
+        lat: row["WGS84緯度"],
+        lng: row["WGS84經度"],
       },
       _dedupeKey: row["機構代碼"] || row["機構代碼 "] || null,
     }),
@@ -103,6 +168,11 @@ const ADAPTERS = {
       _extra: {
         code: row["機構代碼"] || row["機構代碼 "],
         type: row["機構類別"] || row["機構類型"] || row["類型"] || row["類別"],
+        beds: row["產後護理床-開放床數"],
+        eval: row["評鑑結果"],
+        valid: row["合格效期"],
+        lat: row["WGS84緯度"],
+        lng: row["WGS84經度"],
       },
       _dedupeKey: row["機構代碼"] || row["機構代碼 "] || null,
     }),
@@ -172,6 +242,8 @@ const ADAPTERS = {
           license: r["開業證號"] || r["字號"] || r["執照類別"] || r["animal_hospital_license"],
           vet: r["負責獸醫"] || r["負責人"] || r["administrator"],
           services: r["業務類別"],
+          hours: r["營業時間"],
+          note: r["備註"],
         },
         _dedupeKey: r["開業證號"] || r["字號"] || null,
       };
@@ -190,6 +262,8 @@ const ADAPTERS = {
         _extra: {
           type: r["機構類型"] || r["屬性"],
           capacity: r["核定收托人數"] || r["可收托人數"] || r["person"] || r["收托人數"],
+          actual: r["實際收托人數"],
+          eval: r["評鑑結果"],
         },
         _dedupeKey: r["機構名稱"] || r["title"] || null,
       };
@@ -209,12 +283,14 @@ const ADAPTERS = {
       if (!address && r["StreetDoorPlate"]) {
         address = r["StreetDoorPlate"];
       }
+      const _name = r["機構名稱"] || r["單位名稱"] || r["衛生所名稱"];
+      const _city = r["市"] || r["縣市"] || "";
       return {
-        name: r["機構名稱"] || r["單位名稱"] || r["衛生所名稱"],
+        name: _name,
         address,
         phone: r["電話"] || r["機構電話"],
-        _rawCity: r["市"] || r["縣市"] || "",
-        _extra: { code: r["醫事機構代碼"] || r["機構代碼"] },
+        _rawCity: _city,
+        _extra: { code: r["醫事機構代碼"] || r["機構代碼"], ...hoursIfFound(_name, address, _city) },
         _dedupeKey: r["醫事機構代碼"] || r["機構名稱"] || r["單位名稱"] || null,
       };
     },

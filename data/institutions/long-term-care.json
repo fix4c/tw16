@@ -1,6 +1,6 @@
 {
   "category": "long-term-care",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "count": 90,
   "institutions": [
     {
@@ -26,7 +26,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "46"
       }
     },
     {
@@ -36,7 +38,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護、長照",
+        "beds": "31"
       }
     },
     {
@@ -46,7 +50,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "39"
       }
     },
     {
@@ -56,7 +62,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "39"
       }
     },
     {
@@ -66,7 +74,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "20"
       }
     },
     {
@@ -76,7 +86,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -86,7 +98,9 @@
       "city": "臺北市",
       "district": "士林區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "長照",
+        "beds": "39"
       }
     },
     {
@@ -96,7 +110,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "40"
       }
     },
     {
@@ -106,7 +122,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -116,7 +134,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "47"
       }
     },
     {
@@ -126,7 +146,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -136,7 +158,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "28"
       }
     },
     {
@@ -146,7 +170,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -156,7 +182,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "30"
       }
     },
     {
@@ -166,7 +194,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "31"
       }
     },
     {
@@ -176,7 +206,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -186,7 +218,9 @@
       "city": "臺北市",
       "district": "大同區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -196,7 +230,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "48"
       }
     },
     {
@@ -206,7 +242,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "39"
       }
     },
     {
@@ -216,7 +254,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護、長照",
+        "beds": "47"
       }
     },
     {
@@ -226,7 +266,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "43"
       }
     },
     {
@@ -236,7 +278,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "30"
       }
     },
     {
@@ -246,7 +290,9 @@
       "city": "臺北市",
       "district": "大安區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "15"
       }
     },
     {
@@ -256,7 +302,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "27"
       }
     },
     {
@@ -266,7 +314,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "37"
       }
     },
     {
@@ -276,7 +326,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -286,7 +338,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "39"
       }
     },
     {
@@ -296,7 +350,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "37"
       }
     },
     {
@@ -306,7 +362,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "48"
       }
     },
     {
@@ -316,7 +374,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "42"
       }
     },
     {
@@ -326,7 +386,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -336,7 +398,9 @@
       "city": "臺北市",
       "district": "中山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -346,7 +410,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "31"
       }
     },
     {
@@ -356,7 +422,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "41"
       }
     },
     {
@@ -366,7 +434,9 @@
       "city": "臺北市",
       "district": "中正區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "34"
       }
     },
     {
@@ -376,7 +446,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "46"
       }
     },
     {
@@ -386,7 +458,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護、長照",
+        "beds": "37"
       }
     },
     {
@@ -396,7 +470,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "18"
       }
     },
     {
@@ -406,7 +482,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "33"
       }
     },
     {
@@ -416,7 +494,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "46"
       }
     },
     {
@@ -426,7 +506,9 @@
       "city": "臺北市",
       "district": "內湖區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "31"
       }
     },
     {
@@ -436,7 +518,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "41"
       }
     },
     {
@@ -446,7 +530,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "22"
       }
     },
     {
@@ -456,7 +542,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "48"
       }
     },
     {
@@ -466,7 +554,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -476,7 +566,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "47"
       }
     },
     {
@@ -486,7 +578,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "45"
       }
     },
     {
@@ -496,7 +590,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "38"
       }
     },
     {
@@ -506,7 +602,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "48"
       }
     },
     {
@@ -516,7 +614,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "43"
       }
     },
     {
@@ -526,7 +626,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "30"
       }
     },
     {
@@ -536,7 +638,9 @@
       "city": "臺北市",
       "district": "文山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "48"
       }
     },
     {
@@ -546,7 +650,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "26"
       }
     },
     {
@@ -556,7 +662,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "18"
       }
     },
     {
@@ -566,7 +674,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "45"
       }
     },
     {
@@ -576,7 +686,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "36"
       }
     },
     {
@@ -586,7 +698,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -596,7 +710,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "31"
       }
     },
     {
@@ -606,7 +722,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "46"
       }
     },
     {
@@ -616,7 +734,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "24"
       }
     },
     {
@@ -626,7 +746,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -636,7 +758,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "34"
       }
     },
     {
@@ -646,7 +770,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "34"
       }
     },
     {
@@ -656,7 +782,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "17"
       }
     },
     {
@@ -666,7 +794,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "41"
       }
     },
     {
@@ -676,7 +806,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "27"
       }
     },
     {
@@ -686,7 +818,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "18"
       }
     },
     {
@@ -696,7 +830,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "26"
       }
     },
     {
@@ -706,7 +842,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "23"
       }
     },
     {
@@ -716,7 +854,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "42"
       }
     },
     {
@@ -726,7 +866,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -736,7 +878,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "42"
       }
     },
     {
@@ -746,7 +890,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "36"
       }
     },
     {
@@ -756,7 +902,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "88"
       }
     },
     {
@@ -766,7 +914,9 @@
       "city": "臺北市",
       "district": "北投區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "41"
       }
     },
     {
@@ -776,7 +926,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "24"
       }
     },
     {
@@ -786,7 +938,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "24"
       }
     },
     {
@@ -796,7 +950,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "34"
       }
     },
     {
@@ -806,7 +962,9 @@
       "city": "臺北市",
       "district": "松山區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "49"
       }
     },
     {
@@ -816,7 +974,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "28"
       }
     },
     {
@@ -826,7 +986,9 @@
       "city": "臺北市",
       "district": "信義區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "29"
       }
     },
     {
@@ -836,7 +998,9 @@
       "city": "臺北市",
       "district": "南港區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "20"
       }
     },
     {
@@ -846,7 +1010,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "30"
       }
     },
     {
@@ -856,7 +1022,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "失智",
+        "beds": "62"
       }
     },
     {
@@ -866,7 +1034,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "31"
       }
     },
     {
@@ -876,7 +1046,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "26"
       }
     },
     {
@@ -886,7 +1058,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "238"
       }
     },
     {
@@ -896,7 +1070,9 @@
       "city": "臺北市",
       "district": "萬華區",
       "extra": {
-        "type": "私立"
+        "type": "私立",
+        "target": "養護",
+        "beds": "47"
       }
     }
   ]

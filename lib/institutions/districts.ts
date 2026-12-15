@@ -41,3 +41,13 @@ export function districtCounts(list: Institution[]): [string, number][] {
   }
   return [...m.entries()].sort((a, b) => a[0].localeCompare(b[0], "zh-Hant-TW"));
 }
+
+/**
+ * 判斷某個行政區是否應該有獨立頁面。
+ * - 一般類別：≥3 筆才有獨立頁（避免薄頁）
+ * - 衛生所（health-center）：≥1 筆就保留（每區通常只有 1-2 間，若套用 ≥3 會全部消失）
+ */
+export function shouldHaveDistrictPage(category: string, count: number): boolean {
+  if (category === "health-center") return count >= 1;
+  return count >= 3;
+}
