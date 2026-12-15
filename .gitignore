@@ -53,3 +53,22 @@ next-env.d.ts
 # ETL ????
 data/institutions/_preview/
 
+
+/raw/blood-donation/*
+!/raw/blood-donation/taichung.csv
+!/raw/blood-donation/tainan.csv
+/raw/nursery/*
+!/raw/nursery/hsinchu-county.csv
+!/raw/nursery/chiayi-city.csv
+!/raw/nursery/chiayi-county.csv
+!/raw/nursery/tainan.csv
+
+!/raw/blood-donation/
+/raw/blood-donation/*
+!/raw/blood-donation/taichung.csv
+!/raw/blood-donation/tainan.csv
+!/raw/nursery/
+/raw/nursery/*
+!/raw/nursery/hsinchu-county.csv
+!/raw/nursery/chiayi-city.csv
+!/raw/nursery/chiayi-county.csv
