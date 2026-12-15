@@ -45,10 +45,10 @@ next-env.d.ts
 
 .wrangler/
 
-# ­ì©l¤U? CSV¡]Ê^?¤j¡A¤£¤J?¡^
-/raw/
-
-
+# ï¿½ï¿½lï¿½U? CSVï¿½]ï¿½^?ï¿½jï¿½Aï¿½ï¿½ï¿½J?ï¿½^
+/raw/*
+!/raw/animal-hospital/
+!/raw/animal-hospital/moa-vet-new.csv
 # ETL ????
 data/institutions/_preview/
 
