@@ -1,7 +1,7 @@
 {
   "category": "nursery",
-  "updatedAt": "2026-12-15T14:45:06.454Z",
-  "count": 447,
+  "updatedAt": "2026-12-15T14:57:14.653Z",
+  "count": 576,
   "institutions": [
     {
       "name": "嘉義縣大林社區公共托育家園",
@@ -5076,6 +5076,1683 @@
         "type": "公辦民營",
         "lng": "120.433409",
         "lat": "23.48422"
+      }
+    },
+    {
+      "name": "幼寶托嬰中心",
+      "address": "臺南市中西區南寧街22號1樓",
+      "phone": "(06)2148835",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "capacity": "18",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "朝䒩托嬰中心",
+      "address": "臺南市中西區民族路三段253號1-2樓",
+      "phone": "(06)2267287",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "capacity": "21",
+        "quasiPublic": "是",
+        "monthlyFee": "16000",
+        "registrationFee": "13800"
+      }
+    },
+    {
+      "name": "皇家寶貝托嬰中心",
+      "address": "臺南市北區大興街517號1-2樓",
+      "phone": "(06)3505950",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "16500",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "東東托嬰中心",
+      "address": "臺南市北區南園街109巷5號1-3樓",
+      "phone": "(06)2743016",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "17",
+        "quasiPublic": "否",
+        "monthlyFee": "16800",
+        "registrationFee": "9000"
+      }
+    },
+    {
+      "name": "小天使托嬰中心",
+      "address": "臺南市北區文成二街212巷21弄2號1-3樓",
+      "phone": "(06)2835295",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "47",
+        "quasiPublic": "是",
+        "monthlyFee": "未滿1歲17,766滿1歲至未滿3歲16,433",
+        "registrationFee": "未滿1歲5,000滿1歲至未滿3歲13,000"
+      }
+    },
+    {
+      "name": "向日葵托嬰中心",
+      "address": "臺南市北區大豐里1鄰武聖路6號",
+      "phone": "(06)3582623",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "16000",
+        "registrationFee": "16800"
+      }
+    },
+    {
+      "name": "德妮新湖美托嬰中心",
+      "address": "臺南市北區賢北街38號1樓",
+      "phone": "(06)2597796",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "66",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "寶貝家庭托嬰中心",
+      "address": "臺南市北區南園街127巷50之1號",
+      "phone": "(06)2002719",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "58",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "桂田國際托嬰中心",
+      "address": "臺南市北區育德一街330號2-3樓",
+      "phone": "(06)2828001",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "57",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "朵芮咪托嬰中心",
+      "address": "臺南市北區北成路481巷50號1-2樓",
+      "phone": "(06)3589802",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "28",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "成醫托嬰中心",
+      "address": "臺南市北區東豐路166號1樓",
+      "phone": "(06)2095110",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "60",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "好好美育文元托嬰中心",
+      "address": "臺南市北區海安路三段818號1-2樓",
+      "phone": "(06)2516611",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "JingBaby托嬰中心",
+      "address": "臺南市北區大和路252號1-3樓",
+      "phone": "(06)3585509",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "29",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "靜寶貝托嬰中心",
+      "address": "臺南市北區大和路252號1-3樓",
+      "phone": "(06)3585509",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "112.08.29歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "同心愛兒托嬰中心",
+      "address": "臺南市北區海安路三段176號1-2樓",
+      "phone": "(06)3587379",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "32",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "東東寶貝托嬰中心",
+      "address": "臺南市北區林森路三段197號1-2樓",
+      "phone": "(06)2743016",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "112.06.30歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "喬丹貝比托嬰中心",
+      "address": "臺南市安平區育平四街67、69號1-2樓",
+      "phone": "(06)2996633",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "15900",
+        "registrationFee": "9000"
+      }
+    },
+    {
+      "name": "喬登貝比托嬰中心",
+      "address": "臺南市安平區育平路203號1-2樓",
+      "phone": "(06)2990003",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "17300",
+        "registrationFee": "9000"
+      }
+    },
+    {
+      "name": "德妮培安托嬰中心",
+      "address": "臺南市安平區怡平里21鄰怡平路390號1樓",
+      "phone": "(06)2990559",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "興儀托嬰中心",
+      "address": "臺南市安平區育平八街128號1-2樓",
+      "phone": "(06)2933166",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "26",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立樂芙托嬰中心",
+      "address": "臺南市安平區健康路三段342號1-2樓",
+      "phone": "(06)2982220",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "諾笙托嬰中心",
+      "address": "臺南市安平區育平九街43號1-2樓",
+      "phone": "(06)2999325",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "60",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立愛樂芙托嬰中心",
+      "address": "臺南市安平區光州五街116號1-2樓",
+      "phone": "(06)2981214",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "26",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "Q寶托嬰中心",
+      "address": "臺南市安平區府平路267巷3號1-2樓",
+      "phone": "(06)2972511",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "19",
+        "quasiPublic": "否",
+        "monthlyFee": "16800",
+        "registrationFee": "9000"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立樂芙慶平自然托嬰中心",
+      "address": "臺南市安平區慶平路195號1-2樓(含1樓夾層)",
+      "phone": "(06)2999862",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "59",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "子兒好好托嬰中心",
+      "address": "臺南市安平區育平五街38號1-2樓",
+      "phone": "(06)2999499",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "49",
+        "quasiPublic": "是",
+        "monthlyFee": "15000",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "家禾托嬰中心",
+      "address": "臺南市安平區慶平路372號1-2樓",
+      "phone": "(06)2993131",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "capacity": "113.08.30歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "心貝托嬰中心",
+      "address": "臺南市東區德光里22鄰崇學路59巷7、9號1樓",
+      "phone": "(06)3351491",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "37",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "福祿貝爾托嬰中心",
+      "address": "臺南市東區裕興街77號1-3樓",
+      "phone": "(06)3314293",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "18760",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "夏綠蒂國際托嬰中心",
+      "address": "臺南市東區龍山街57號1-3樓",
+      "phone": "(06)2895388",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "63",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "夏洛蒂國際托嬰中心",
+      "address": "臺南市東區崇善路642號1-3樓",
+      "phone": "(06)2890883",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "64",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "夏樂蒂國際親子美育托嬰中心",
+      "address": "臺南市東區崇善路646號1-2樓",
+      "phone": "(06)2890883",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "33",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "德妮勁寶兒托嬰中心",
+      "address": "臺南市東區崇信里21鄰中華東路3段44巷41號1-2樓",
+      "phone": "(06)2686821",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "荷本國際托嬰中心",
+      "address": "臺南市東區東區裕英街101之1號1-2樓",
+      "phone": "(06)3316367",
+      "city": "臺南市",
+      "district": "東區東區",
+      "extra": {
+        "capacity": "33",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "維多利亞國際托嬰中心",
+      "address": "臺南市東區崇明路300號1-2樓",
+      "phone": "(06)2600609",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "愛麗兒托嬰中心",
+      "address": "臺南市東區東寧路562號2樓、2樓-1",
+      "phone": "(06)2006156",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "43",
+        "quasiPublic": "是",
+        "monthlyFee": "16650",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "康泥爾托嬰中心",
+      "address": "臺南市東區崇善九街60號2樓",
+      "phone": "(06)2675009",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "17",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "才子托嬰中心",
+      "address": "臺南市東區文化二街70號1-2樓",
+      "phone": "(06)2680144",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "46",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "夏莉蒂國際蒙特梭利托嬰中心",
+      "address": "臺南市東區東智街77號1-2樓",
+      "phone": "(06)2890183",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "94",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "新生托嬰中心",
+      "address": "臺南市東區崇善九街43號1-2樓",
+      "phone": "(06)2898717",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "44",
+        "quasiPublic": "否",
+        "monthlyFee": "14000",
+        "registrationFee": "21000"
+      }
+    },
+    {
+      "name": "熊奶奶國際托嬰中心",
+      "address": "臺南市東區榮譽街95號2-3樓",
+      "phone": "(06)2908872",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "72",
+        "quasiPublic": "是",
+        "monthlyFee": "15300",
+        "registrationFee": "21000"
+      }
+    },
+    {
+      "name": "美國國際蒙特梭利托嬰中心",
+      "address": "臺南市東區崇學路203巷9號1-2樓(含夾層)",
+      "phone": "(06)2891588",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "67",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "蓓森托嬰中心",
+      "address": "臺南市東區裕孝三街8號1樓",
+      "phone": "(06)3310860",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "58",
+        "quasiPublic": "是",
+        "monthlyFee": "14500",
+        "registrationFee": "25800"
+      }
+    },
+    {
+      "name": "子子托嬰中心",
+      "address": "臺南市東區崇善十六街111巷37號1-3樓",
+      "phone": "(06)2906000",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "80",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "法王子托嬰中心",
+      "address": "臺南市安南區頂安街339巷28號1-3樓",
+      "phone": "(06)2562288",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "100",
+        "quasiPublic": "是",
+        "monthlyFee": "14300",
+        "registrationFee": "27000"
+      }
+    },
+    {
+      "name": "扭來扭去托嬰中心",
+      "address": "臺南市安南區頂安街486號1-2樓",
+      "phone": "(06)2567827",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "33",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "森怪獸托嬰中心",
+      "address": "臺南市安南區功安二街25號1-2樓",
+      "phone": "(06)2478815",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "咕嘰咕嘰托嬰中心",
+      "address": "臺南市安南區仁安路196號1-2樓",
+      "phone": "(06)2458723",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "32",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "愛兒寶托嬰中心",
+      "address": "臺南市安南區頂安街218號1-2樓",
+      "phone": "(06)3567347",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "璽寶托嬰中心",
+      "address": "臺南市安南區同安路322巷38號1-2樓",
+      "phone": "(06)2477217",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "17",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "好好美育托嬰中心",
+      "address": "臺南市安南區樂活十二街102號1-2樓",
+      "phone": "(06)3585660",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "36",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "朝露托嬰中心",
+      "address": "臺南市安南區安中路三段153巷36號1樓",
+      "phone": "(06)2470642",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "60",
+        "quasiPublic": "是",
+        "monthlyFee": "15000",
+        "registrationFee": "16200"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立樂芙永續托嬰中心",
+      "address": "臺南市安南區永續十街86號1-2樓",
+      "phone": "(06)3582252",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "24",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立愛樂芙永續托嬰中心",
+      "address": "臺南市安南區永續十街88號1-2樓",
+      "phone": "(06)3588714",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "24",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "小獅子雨果托嬰中心",
+      "address": "臺南市安南區同安路225巷218號1-2樓",
+      "phone": "(06)2474500",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "16000"
+      }
+    },
+    {
+      "name": "花兒種子托嬰中心",
+      "address": "臺南市安南區館安路65號1-2樓",
+      "phone": "(06)3961213",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "35",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "邦比諾音樂藝術托嬰中心",
+      "address": "臺南市安南區安通一街43號1樓",
+      "phone": "(06)2550115",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "60",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "小豆芽托嬰中心",
+      "address": "臺南市安南區宜居一街262號1-2樓",
+      "phone": "(06)3586630",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "44",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "探索托嬰中心",
+      "address": "臺南市安南區宜居一街47號1-2樓",
+      "phone": "(06)3587028",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "24",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "心鑫托嬰中心",
+      "address": "臺南市安南區本原街三段234巷106弄72號",
+      "phone": "(06)2473195",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "capacity": "29",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "快樂托嬰中心",
+      "address": "臺南市南區金華路2段147巷56號1-3樓",
+      "phone": "(06)2637941",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "40",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "俏蘋果國際音樂托嬰中心",
+      "address": "臺南市南區金華路一段460巷1號1-2樓",
+      "phone": "(06)2646789",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "朵朵園國際托嬰中心",
+      "address": "臺南市南區福吉三街2號1-3樓",
+      "phone": "(06)2200708",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "77",
+        "quasiPublic": "否",
+        "monthlyFee": "15300",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "小卡羅國際托嬰中心",
+      "address": "臺南市南區萬年五街40巷20號1樓",
+      "phone": "(06)2623686",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "49",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "愛薇樂國際藝術托嬰中心",
+      "address": "臺南市南區夏林路154號1-3樓",
+      "phone": "(06)2637588",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "艾力克托嬰中心",
+      "address": "臺南市新營區進修街8-1號",
+      "phone": "(06)6569886",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "capacity": "40",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "綵童新營托嬰中心",
+      "address": "臺南市新營區中正路6之25號1-2樓",
+      "phone": "(06)6358858",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "capacity": "111",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "樂芙文教事業股份有限公司附設臺南市私立樂芙新營自然托嬰中心",
+      "address": "臺南市新營區府西路22巷50號1-2樓",
+      "phone": "(06)6321619",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "capacity": "77",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "主恩托嬰中心",
+      "address": "臺南市新營區新進路256號1-3樓",
+      "phone": "(06)6375028",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "capacity": "29",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "綠茵托嬰中心",
+      "address": "臺南市新營區新進路256號",
+      "phone": "(06)6375028",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "capacity": "112.10.05歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "勁寶兒唯馨托嬰中心",
+      "address": "臺南市佳里區安西里光明街41號",
+      "phone": "(06)7227375",
+      "city": "臺南市",
+      "district": "佳里區",
+      "extra": {
+        "capacity": "47",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "凱恩國際托嬰中心",
+      "address": "臺南市佳里區中山路430號(2-3樓)",
+      "phone": "(06)7217755",
+      "city": "臺南市",
+      "district": "佳里區",
+      "extra": {
+        "capacity": "68",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "巧翊托嬰中心",
+      "address": "臺南市佳里區延平路462號1-3樓",
+      "phone": "(06)7237680",
+      "city": "臺南市",
+      "district": "佳里區",
+      "extra": {
+        "capacity": "57",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "彤妡托嬰中心",
+      "address": "臺南市佳里區延平路462號1-3樓",
+      "phone": "(06)7237680",
+      "city": "臺南市",
+      "district": "佳里區",
+      "extra": {
+        "capacity": "113.07.02歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "喬治亞托嬰中心",
+      "address": "臺南市麻豆區新生南路758號1-2樓",
+      "phone": "(06)5716333",
+      "city": "臺南市",
+      "district": "麻豆區",
+      "extra": {
+        "capacity": "23",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "邦尼托嬰中心",
+      "address": "臺南市麻豆區興中路150號",
+      "phone": "(06)5712288",
+      "city": "臺南市",
+      "district": "麻豆區",
+      "extra": {
+        "capacity": "69",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "妙妙托嬰中心",
+      "address": "臺南市將軍區西華里西華65之42號",
+      "phone": "(06)7945482",
+      "city": "臺南市",
+      "district": "將軍區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "16600",
+        "registrationFee": "9600"
+      }
+    },
+    {
+      "name": "吉姆托嬰中心",
+      "address": "臺南市新化區東榮里中興路755-1號",
+      "phone": "(06)5903913",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "15000",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "平安托嬰中心",
+      "address": "臺南市新化區和平街131之5號1-3樓",
+      "phone": "(06)5909871",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "14700",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "銘幼托嬰中心",
+      "address": "臺南市新化區中正路542巷9號",
+      "phone": "(06)5985216",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "capacity": "65",
+        "quasiPublic": "是",
+        "monthlyFee": "14500",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "小鹿托嬰中心",
+      "address": "臺南市新化區中正路1209號1樓",
+      "phone": "(06)5981556",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "capacity": "26",
+        "quasiPublic": "是",
+        "monthlyFee": "14500",
+        "registrationFee": "25800"
+      }
+    },
+    {
+      "name": "咕嚕嚕托嬰中心",
+      "address": "臺南市新化區頂山腳53-405號1-2樓",
+      "phone": "(06)5907507",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "晶晶托嬰中心",
+      "address": "臺南市善化區永福路39號",
+      "phone": "(06)5810729",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "56",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "童樂園國際托嬰中心",
+      "address": "臺南市善化區復興街48巷2之5號1-2樓",
+      "phone": "(06)5810910",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "29",
+        "quasiPublic": "否",
+        "monthlyFee": "28000",
+        "registrationFee": "24000"
+      }
+    },
+    {
+      "name": "貝恩托嬰中心",
+      "address": "臺南市善化區興安街151號1樓(含1樓夾層)",
+      "phone": "(06)5856049",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "45",
+        "quasiPublic": "否",
+        "monthlyFee": "15000",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "蓓樂托嬰中心",
+      "address": "臺南市善化區善新大道135號1樓",
+      "phone": "(06)5850742",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "70",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "小桔兒托嬰中心",
+      "address": "臺南市善化區民生路265號1-3樓",
+      "phone": "(06)5836848",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "80",
+        "quasiPublic": "否",
+        "monthlyFee": "15000",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "貝格爾南科托嬰中心",
+      "address": "臺南市善化區西拉雅大道412號",
+      "phone": "(06)5837883",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "83",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "陽光寶貝托嬰中心",
+      "address": "臺南市善化區目加溜灣大道501號1樓",
+      "phone": "(06)5834587",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "語彤托嬰中心",
+      "address": "臺南市善化區陽光大道181號1-2樓",
+      "phone": "(06)5839584",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "否",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "波比托嬰中心",
+      "address": "臺南市善化區陽光大道181號1-2樓",
+      "phone": "(06)5839584",
+      "city": "臺南市",
+      "district": "善化區",
+      "extra": {
+        "capacity": "113/8/31歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "安祺兒托嬰中心",
+      "address": "臺南市仁德區德善路270號",
+      "phone": "(06)2497660",
+      "city": "臺南市",
+      "district": "仁德區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "17300",
+        "registrationFee": "9000"
+      }
+    },
+    {
+      "name": "樂融托嬰中心",
+      "address": "臺南市仁德區民安路二段153號1-2樓",
+      "phone": "(06)2496459",
+      "city": "臺南市",
+      "district": "仁德區",
+      "extra": {
+        "capacity": "23",
+        "quasiPublic": "否",
+        "monthlyFee": "20000",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "明日之星國際托嬰中心",
+      "address": "臺南市仁德區中正路二段817號1-2樓",
+      "phone": "(06)2700290",
+      "city": "臺南市",
+      "district": "仁德區",
+      "extra": {
+        "capacity": "65",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "Baby托嬰中心",
+      "address": "臺南市歸仁區中正南路一段637巷2號1-2樓含夾層",
+      "phone": "(06)3300139",
+      "city": "臺南市",
+      "district": "歸仁區",
+      "extra": {
+        "capacity": "60",
+        "quasiPublic": "是",
+        "monthlyFee": "15090",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "愛馜爾托嬰中心",
+      "address": "臺南市歸仁區文化街三段167號1-3樓",
+      "phone": "(06)2396829",
+      "city": "臺南市",
+      "district": "歸仁區",
+      "extra": {
+        "capacity": "51",
+        "quasiPublic": "是",
+        "monthlyFee": "18000",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "安心幼兒托嬰中心",
+      "address": "臺南市六甲區光復街76巷2號1-2樓",
+      "phone": "(06)6994517",
+      "city": "臺南市",
+      "district": "六甲區",
+      "extra": {
+        "capacity": "33",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "諾貝爾托嬰中心",
+      "address": "臺南市學甲區中華路二段285號1-2樓",
+      "phone": "(06)7835511",
+      "city": "臺南市",
+      "district": "學甲區",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "幼幼世界托嬰中心",
+      "address": "臺南市永康區永華路32巷23號",
+      "phone": "(06)2737977",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "14500",
+        "registrationFee": "13000"
+      }
+    },
+    {
+      "name": "蓮馨托嬰中心",
+      "address": "臺南市永康區自強路正強里15鄰188巷99號",
+      "phone": "(06)2013389",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "14",
+        "quasiPublic": "否",
+        "monthlyFee": "13800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "慈恩托嬰中心",
+      "address": "臺南市永康區中華西街122巷49號",
+      "phone": "(06)3012918",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "18",
+        "quasiPublic": "是",
+        "monthlyFee": "16300",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "勁寶兒晨光托嬰中心",
+      "address": "臺南市永康區東橋八街9號",
+      "phone": "(06)3039598",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "15",
+        "quasiPublic": "否",
+        "monthlyFee": "16000",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "威爾森文教事業股份有限公司附設臺南市私立愛瑞汀托嬰中心",
+      "address": "臺南市永康區大橋一街73巷8號",
+      "phone": "(06)3035600",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "42",
+        "quasiPublic": "否",
+        "monthlyFee": "15000",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "凱葳托嬰中心",
+      "address": "臺南市永康區永大路三段426號1-3樓",
+      "phone": "(06)2012345",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "17100",
+        "registrationFee": "10200"
+      }
+    },
+    {
+      "name": "思恩托嬰中心",
+      "address": "臺南市永康區龍安街270號1-2樓",
+      "phone": "(06)2036002",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "18",
+        "quasiPublic": "是",
+        "monthlyFee": "16800",
+        "registrationFee": "12000"
+      }
+    },
+    {
+      "name": "永健托嬰中心",
+      "address": "臺南市永康區龍埔街102號1樓",
+      "phone": "(06)2015503",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "23",
+        "quasiPublic": "否",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "橙林托嬰中心",
+      "address": "臺南市永康區永勝街207號1-2樓",
+      "phone": "(06)2020129",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "25",
+        "quasiPublic": "是",
+        "monthlyFee": "16000",
+        "registrationFee": "16800"
+      }
+    },
+    {
+      "name": "一心托嬰中心",
+      "address": "臺南市永康區龍橋街93巷9之1號1-2樓",
+      "phone": "(06)2321285",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "否",
+        "monthlyFee": "15800",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "小浣熊托嬰中心",
+      "address": "臺南市永康區東橋五路126號1樓",
+      "phone": "(06)3025501",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "37",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "小巴洛可蒙特梭利托嬰中心",
+      "address": "臺南市永康區永平街759巷3號",
+      "phone": "(06)2013600",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "50",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "威爾森文教事業股份有限公司附設臺南市私立威爾森托嬰中心",
+      "address": "臺南市永康區東橋一路280號1-2樓",
+      "phone": "(06)3023368",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "樂牧恩國際托嬰中心",
+      "address": "臺南市永康區中華路703巷53號1-3樓",
+      "phone": "(06)3012918",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "71",
+        "quasiPublic": "否",
+        "monthlyFee": "40000",
+        "registrationFee": "50000"
+      }
+    },
+    {
+      "name": "嬌生托嬰中心",
+      "address": "臺南市永康區大橋一街73巷60號",
+      "phone": "(06)2044578",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "否",
+        "monthlyFee": "15000",
+        "registrationFee": "15000"
+      }
+    },
+    {
+      "name": "胖嘟嘟托嬰中心",
+      "address": "臺南市永康區中華二路340巷19號1-2樓",
+      "phone": "(06)2080328",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "39",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "小樹點托嬰中心",
+      "address": "臺南市永康區勝華街98巷20號1樓、22號1樓",
+      "phone": "(06)3121765",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "40",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "樂幼幼托嬰中心",
+      "address": "臺南市永康區八德街87巷19號1-2樓",
+      "phone": "(06)2315589",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "29",
+        "quasiPublic": "是",
+        "monthlyFee": "27000",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "維多利亞東橋托嬰中心",
+      "address": "臺南市永康區東橋十街2號1-2樓",
+      "phone": "(06)3023126",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "43",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
+      }
+    },
+    {
+      "name": "愛貝托嬰中心",
+      "address": "臺南市永康區永華路351號1-2樓",
+      "phone": "(06)2310255",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "40",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "邱比特托嬰中心",
+      "address": "臺南市永康區永華路485號2-3樓",
+      "phone": "(06)2026869",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "112.01.09歇業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "帝寶托嬰中心",
+      "address": "臺南市永康區大同街409號1-3樓",
+      "phone": "(06)2051528",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "capacity": "113.06.15停業",
+        "quasiPublic": "",
+        "monthlyFee": "",
+        "registrationFee": ""
+      }
+    },
+    {
+      "name": "小熊托嬰中心",
+      "address": "臺南市新市區大順三路125號2樓C210室、C211室、C212室",
+      "phone": "(06)5051288",
+      "city": "臺南市",
+      "district": "新市區",
+      "extra": {
+        "capacity": "40",
+        "quasiPublic": "是",
+        "monthlyFee": "14500",
+        "registrationFee": "25800"
+      }
+    },
+    {
+      "name": "仁愛托嬰中心",
+      "address": "臺南市新市區中山路138之2號1-2樓",
+      "phone": "(06)2757777",
+      "city": "臺南市",
+      "district": "新市區",
+      "extra": {
+        "capacity": "22",
+        "quasiPublic": "是",
+        "monthlyFee": "15800",
+        "registrationFee": "18000"
+      }
+    },
+    {
+      "name": "綵童托嬰中心",
+      "address": "臺南市新市區華美街61巷38號1-2樓",
+      "phone": "(06)5897823",
+      "city": "臺南市",
+      "district": "新市區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "克洛伊托嬰中心",
+      "address": "臺南市新市區新市里10鄰中正路321之2號、321之3號(2樓)",
+      "phone": "(06)5890505",
+      "city": "臺南市",
+      "district": "新市區新市",
+      "extra": {
+        "capacity": "47",
+        "quasiPublic": "否",
+        "monthlyFee": "16600",
+        "registrationFee": "10200"
+      }
+    },
+    {
+      "name": "綵妮托嬰中心",
+      "address": "臺南市新市區信義街65之26號1-3樓",
+      "phone": "(06)5890285",
+      "city": "臺南市",
+      "district": "新市區",
+      "extra": {
+        "capacity": "41",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "日日托嬰中心",
+      "address": "臺南市西港區新興街15巷5之13號1-2樓",
+      "phone": "(06)7960600",
+      "city": "臺南市",
+      "district": "西港區",
+      "extra": {
+        "capacity": "51",
+        "quasiPublic": "是",
+        "monthlyFee": "18800",
+        "registrationFee": "0"
+      }
+    },
+    {
+      "name": "凱菲國際托嬰中心",
+      "address": "臺南市西港區慶安里28鄰中山路85之2號1-2樓",
+      "phone": "(06)7957575",
+      "city": "臺南市",
+      "district": "西港區",
+      "extra": {
+        "capacity": "30",
+        "quasiPublic": "是",
+        "monthlyFee": "17100",
+        "registrationFee": "10200"
+      }
+    },
+    {
+      "name": "樂澄托嬰中心",
+      "address": "臺南市安定區港口253之100號1-2樓",
+      "phone": "(06)5935168",
+      "city": "臺南市",
+      "district": "安定區",
+      "extra": {
+        "capacity": "20",
+        "quasiPublic": "是",
+        "monthlyFee": "16500",
+        "registrationFee": "13800"
+      }
+    },
+    {
+      "name": "嬰悅托嬰中心",
+      "address": "臺南市安定區安定287號1-2樓",
+      "phone": "(06)5976732",
+      "city": "臺南市",
+      "district": "安定區",
+      "extra": {
+        "capacity": "56",
+        "quasiPublic": "是",
+        "monthlyFee": "15500",
+        "registrationFee": "19800"
       }
     }
   ]
