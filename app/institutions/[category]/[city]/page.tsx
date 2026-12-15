@@ -6,7 +6,7 @@ import { PagedGrid } from "@/app/components/PagedGrid";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
-import { districtCounts } from "@/lib/institutions/districts";
+import { districtCounts, shouldHaveDistrictPage } from "@/lib/institutions/districts";
 import { categoryCityJsonLd } from "@/lib/institutions/seo";
 
 export async function generateStaticParams() {
@@ -103,17 +103,33 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
         {districts.length > 0 && (
           <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
             <p className="text-sm font-bold text-slate-500 mb-3">📁 行政區（快速篩選）</p>
+            <p className="text-xs text-slate-400 mb-3">可點的行政區有獨立頁面；灰色的行政區筆數少，機構已列於下方完整列表。</p>
             <div className="flex flex-wrap gap-2">
-              {districts.map(([d, n]) => (
-                <Link
-                  key={d}
-                  href={"/institutions/" + category + "/" + encodeURIComponent(cityName) + "/" + encodeURIComponent(d)}
-                  className="px-3 py-1.5 text-sm rounded-lg border bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
-                >
-                  {d}
-                  <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
-                </Link>
-              ))}
+              {districts.map(([d, n]) => {
+                const hasPage = shouldHaveDistrictPage(category, n);
+                if (!hasPage) {
+                  return (
+                    <span
+                      key={d}
+                      className="px-3 py-1.5 text-sm rounded-lg border bg-slate-50 border-slate-100 text-slate-400"
+                      title="此區機構請見下方列表"
+                    >
+                      {d}
+                      <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                    </span>
+                  );
+                }
+                return (
+                  <Link
+                    key={d}
+                    href={"/institutions/" + category + "/" + encodeURIComponent(cityName) + "/" + encodeURIComponent(d)}
+                    className="px-3 py-1.5 text-sm rounded-lg border bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
+                  >
+                    {d}
+                    <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                  </Link>
+                );
+              })}
             </div>
           </div>
         )}

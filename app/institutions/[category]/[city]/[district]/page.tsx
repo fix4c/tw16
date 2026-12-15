@@ -6,7 +6,7 @@ import { PagedGrid } from "@/app/components/PagedGrid";
 import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
-import { resolveDistrict, filterByDistrict, districtCounts } from "@/lib/institutions/districts";
+import { resolveDistrict, filterByDistrict, districtCounts, shouldHaveDistrictPage } from "@/lib/institutions/districts";
 import { categoryCityJsonLd } from "@/lib/institutions/seo";
 
 type P = { category: string; city: string; district: string };
@@ -14,15 +14,19 @@ type P = { category: string; city: string; district: string };
 export async function generateStaticParams() {
   const out: P[] = [];
   for (const cat of CATEGORIES) {
-    const seen = new Set<string>();
-    for (const i of loadCategory(cat.slug)) {
+    const list = loadCategory(cat.slug);
+    const counts = new Map<string, number>();
+    for (const i of list) {
       if (!(CITIES as readonly string[]).includes(i.city)) continue;
       const d = resolveDistrict(i);
       if (!d) continue;
       const key = i.city + "|" + d;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      out.push({ category: cat.slug, city: i.city, district: d });
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    for (const [key, count] of counts) {
+      if (!shouldHaveDistrictPage(cat.slug, count)) continue;
+      const sep = key.indexOf("|");
+      out.push({ category: cat.slug, city: key.slice(0, sep), district: key.slice(sep + 1) });
     }
   }
   return out;

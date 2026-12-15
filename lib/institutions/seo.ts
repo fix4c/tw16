@@ -37,6 +37,12 @@ function institutionToJsonLd(i: Institution, categorySlug: string) {
     address: addr,
   };
   if (i.phone) item.telephone = i.phone;
+  // 營業時間：只對「文字格式」的 hours 加 openingHours；
+  // 21 字元 bits（看診/休診二值）沒有具體時間，不放進 JSON-LD（會不合法）。
+  const hours = (i.extra as Record<string, string> | undefined)?.hours;
+  if (hours && !/^[01]{21}$/.test(hours)) {
+    item.openingHours = hours;
+  }
   return item;
 }
 
