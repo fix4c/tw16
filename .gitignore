@@ -48,6 +48,7 @@ next-env.d.ts
 # ��l�U? CSV�]�^?�j�A���J?�^
 /raw/*
 !/raw/animal-hospital/
+/raw/animal-hospital/*
 !/raw/animal-hospital/moa-vet-new.csv
 # ETL ????
 data/institutions/_preview/
