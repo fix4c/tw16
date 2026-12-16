@@ -1,7 +1,7 @@
 {
   "category": "blood-donation",
-  "updatedAt": "2026-12-15T14:45:06.443Z",
-  "count": 27,
+  "updatedAt": "2026-12-16T14:14:39.996Z",
+  "count": 26,
   "institutions": [
     {
       "name": "關渡捐血室",
@@ -122,17 +122,6 @@
       "district": "桃園區",
       "extra": {
         "hours": "08:00-16:00"
-      }
-    },
-    {
-      "name": "",
-      "address": "",
-      "phone": "",
-      "city": "",
-      "district": "",
-      "extra": {
-        "hours": "",
-        "note": ""
       }
     },
     {
