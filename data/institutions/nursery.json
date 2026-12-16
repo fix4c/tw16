@@ -1,7 +1,7 @@
 {
   "category": "nursery",
-  "updatedAt": "2026-12-15T14:57:14.653Z",
-  "count": 576,
+  "updatedAt": "2026-12-16T14:14:40.011Z",
+  "count": 575,
   "institutions": [
     {
       "name": "嘉義縣大林社區公共托育家園",
@@ -3636,16 +3636,6 @@
         "capacity": "12",
         "actual": "12",
         "eval": "111-甲"
-      }
-    },
-    {
-      "name": "",
-      "address": "",
-      "phone": "",
-      "city": "",
-      "district": "",
-      "extra": {
-        "capacity": ""
       }
     },
     {
