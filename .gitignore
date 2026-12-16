@@ -72,3 +72,7 @@ data/institutions/_preview/
 !/raw/nursery/hsinchu-county.csv
 !/raw/nursery/chiayi-city.csv
 !/raw/nursery/chiayi-county.csv
+
+!/raw/pharmacy/
+/raw/pharmacy/*
+!/raw/pharmacy/pharmacy-35_2.csv
