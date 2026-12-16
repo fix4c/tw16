@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-14T09:55:20.391Z",
+  "lastUpdated": "2026-12-16T09:45:49.433Z",
   "headlines": [
     {
-      "id": "BQQpLHWTQB_13rCLMndqIw",
-      "title": "疾管署澄清國內無未知新病毒 冬季多重呼吸道病毒同時流行",
-      "summary": "針對網路謠傳出現未知新病毒，疾病管制署澄清實驗室監測顯示國內並無新病毒，目前為流感病毒以A型H1N1為主、腺病毒及新冠等多種常見病原體同時流行。世界衛生組織評估國際關注的PJ.2.1變異株對全球公衛風險仍低，且國內尚未出現本土病例。",
-      "whyItMatters": "民眾切勿聽信或轉傳網路不實謠言，冬季出入人潮擁擠場所請落實勤洗手與配戴口罩，若出現呼吸道症狀應儘速就醫並多加休息。",
+      "id": "7t54VluuhAlJqFJ-da9PUQ",
+      "title": "明年初起 65歲以上長者全面開放接種公費加強型流感疫苗",
+      "summary": "疾病管制署宣佈，自明年1月5日起放寬公費加強型流感疫苗資格，擴大至全國所有65歲以上未接種本季流感疫苗之長者。加強型疫苗抗原含量較高或添加佐劑，能誘發更強免疫反應，提供較持久的重症保護效果。",
+      "whyItMatters": "家中若有65歲以上長輩尚未接種流感疫苗，可把握機會前往合約院所免費接種，有效提升防護力並降低冬季重症風險。",
       "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/BQQpLHWTQB_13rCLMndqIw?typeId=9",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
       "sourceTier": 1,
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "fetchedAt": "2026-12-14T09:55:01.510Z"
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "fetchedAt": "2026-12-16T09:44:47.963Z"
     },
     {
       "id": "t634803",
-      "title": "迎春節年貨採買 食藥署啟動專案強化邊境與市售食品稽查",
-      "summary": "因應農曆春節將至，食品藥物管理署與地方政府衛生局啟動春節複合式專案，針對瓜子、香菇等年節常見食品及餐飲業加強抽驗。專案採取邊境查驗與國內稽查雙軌機制，若發現不合格產品將直接於邊境阻絕，確保民眾飲食安全。",
-      "whyItMatters": "春節前夕採購年貨或年菜時，國人可選擇標示完整且信譽良好之商家，政府已加強源頭控管與抽驗，保障民眾歡喜過年。",
+      "title": "食藥署啟動春節專案 從邊境到餐桌嚴格把關年節食安",
+      "summary": "因應農曆春節將至，食品藥物管理署攜手地方衛生局啟動春節複合式專案，針對香菇、瓜子等熱門年節食品進行邊境邊查與國內稽查。專案全面覆蓋製造業、販售業及餐飲業，強化抽驗強度以防止違規產品流入市面。",
+      "whyItMatters": "民眾在採買年貨與準備團圓年菜時能更安心，衛生單位已提早於各管道加強抽驗，保障春節飲食安全。",
       "sourceName": "食品藥物管理署",
       "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "fetchedAt": "2026-12-14T09:55:01.510Z"
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "fetchedAt": "2026-12-16T09:44:47.963Z"
     },
     {
       "id": "t634764",
-      "title": "別等骨折才發現！食藥署解析DXA與超音波骨密度檢測差異",
-      "summary": "臨床診斷骨質疏鬆症主要以雙能量X光吸光式測定儀（DXA）測量腰椎及髖部數值為標準；而足跟超音波儀（QUS）則因無輻射且方便，常用於初步篩檢。食藥署提醒超音波結果無法直接替代DXA數據，若篩檢異常仍需進一步接受DXA評估。",
-      "whyItMatters": "有骨質疏鬆風險或高齡族群應了解不同檢測工具的差異，建議與專業醫師討論選擇合適的檢查，以及早預防骨折風險。",
+      "title": "評估骨質疏鬆別看錯 專家解析雙能量X光與足跟超音波差異",
+      "summary": "食藥署提醒民眾，臨床診斷骨質疏鬆主要以雙能量X光吸光式測定儀（DXA）測量腰椎與髖部骨密度。足跟超音波儀（QUS）無輻射且便於社區篩檢，但其結果不可直接替代DXA數值，若超音波篩檢異常仍應由醫師安排DXA進一步診斷。",
+      "whyItMatters": "若在社區活動接受超音波骨密度檢查顯示異常，切勿驚慌或自自行用藥，應前往醫院接受精確的DXA檢查以取得專業評估。",
       "sourceName": "食品藥物管理署",
       "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634764&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "fetchedAt": "2026-12-14T09:55:01.510Z"
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "fetchedAt": "2026-12-16T09:44:47.963Z"
     }
   ]
 }
