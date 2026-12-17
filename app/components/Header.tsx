@@ -16,7 +16,7 @@ export function Header() {
         <div className="max-w-5xl mx-auto px-4 md:px-6 py-2 md:py-3 flex flex-col md:flex-row md:items-center justify-between gap-2">
 
           {/* 第一層：Logo + 右側按鈕 */}
-          <div className="flex items-center justify-between w-full md:w-auto">
+          <div className="flex items-center justify-between w-full">
             {/* Logo */}
             <Link href="/" className="group flex items-center gap-2 md:gap-3 transition-transform hover:scale-[1.02] min-w-0">
               <img
