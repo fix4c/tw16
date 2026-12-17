@@ -661,3 +661,56 @@ v1.0 (2026-12-17)
   - 待驗證：雲端建置是否成功清理
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【22】v3.3 補充：RSC 清理確認成功
+----------------------------------------------------------------
+【最終效果】
+  Cloudflare Pages 建置輸出：
+    清理前：17,240 個檔案
+    清理後： 2,910 個檔案
+    釋放額度：約 14,330 個檔案
+    剩餘額度：約 17,090 / 20,000
+
+【部署日誌關鍵行】
+  > tw16@0.1.0 postbuild
+  > node scripts/prune-rsc-txt.js
+  已移除 14330 個 RSC payload .txt（失敗 0 個），保留 2 個非 RSC .txt。
+  ✨ Success! Uploaded 2868 files (42 already uploaded) (47.43 sec)
+
+【線上驗證結果】
+  ・所有 RSC .txt URL（含中文路徑）已不再回 200
+  ・ads.txt → 200（內容正確）
+  ・robots.txt → 200
+  ・首頁 → 200
+  ・sitemap.xml → 200
+
+【已解決的技術問題】
+  1. Cloudflare Pages 預設建置命令為 npx next build，不觸發 npm
+     lifecycle hook，postbuild 不會被執行。
+     解決：Dashboard → Settings → Build command 改為
+     npm run build。
+  2. 即使 Build command 是 npm run build，postbuild 在部分
+     Cloudflare 建置環境仍未觸發。
+     解決：把清理腳本合併到 build script（package.json
+     "build": "next build && node scripts/prune-rsc-txt.js"，
+     移除 postbuild）。
+     結果：commit d05e18c 推送後，後續部署確實觸發了清理。
+
+【PowerShell 5.1 陷阱補充】
+  Invoke-WebRequest 遇到非 2xx 回應時，有時
+  $_.Exception.Response.StatusCode 為 null，導致狀態碼輸出為空。
+  建議用 curl.exe 驗證 HTTP 狀態碼：
+    curl.exe -s -o NUL -w "%{http_code}" URL
+
+【next/link 相容性（待實測後填寫）】
+  待補：瀏覽器實測 next/link 導航結果（soft nav fallback
+  到 hard nav 屬可接受）。
+
+變更記錄 v3.3 (2026-12-17)
+  - 確認 RSC 清理已生效（17,240 → 2,910）
+  - 記錄中文路徑 .txt 狀態
+  - 記錄 PowerShell 5.1 狀態碼輸出陷阱
+  - 記錄最終部署 commit d05e18c 及後續 35e8c63
+
+----------------------------------------------------------------
