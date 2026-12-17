@@ -714,3 +714,33 @@ v1.0 (2026-12-17)
   - 記錄最終部署 commit d05e18c 及後續 35e8c63
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【23】v3.4 補充：about.txt 200 的釐清與 next/link 驗證
+----------------------------------------------------------------
+【about.txt 200 的性質】
+  ・Content-Length: 32（原始為 140 KB）
+  ・Body 為 "1:\"$Sreact.fragment\""，是 RSC payload 最小 stub
+  ・cf-cache-status: DYNAMIC（不是 CDN 快取）
+  ・about.txt?v=123 → 404（加 query 就 404）
+  ・guides.txt 同 URL → 404（不是 universal fallback）
+  ・部署上傳數 2,910（不含 about.txt）
+  ・_headers / _redirects / _routes.json 無相關規則
+
+【結論】
+  about.txt 的 200 是 Cloudflare Pages 內部生成的 RSC stub，
+  不是靜態檔案、不佔用 20,000 檔案額度、不影響 SEO（有
+  x-robots-tag: noindex）。不影響功能。
+
+【next/link 相容性實測結果（待填）】
+  ・觀察到的現象：[待填]
+  ・Network 是否有 .txt 404：[待填]
+  ・頁面是否能正常切換：[待填]
+  ・是否屬 hard nav fallback：[待填]
+
+變更記錄 v3.4 (2026-12-17)
+  - 釐清 about.txt 200 為 Cloudflare 內部 stub
+  - 確認不影響檔案額度與 SEO
+  - next/link 實測（待填）
+
+----------------------------------------------------------------
