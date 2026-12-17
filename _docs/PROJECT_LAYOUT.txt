@@ -1,0 +1,595 @@
+﻿================================================================
+TW16.NET 整站佈局與架構交接文件
+================================================================
+文件版本 ：v2.0（排查後完整版）
+建立日期 ：2026-12-17
+維護者   ：tw16.net 維護團隊
+GitHub   ：https://github.com/fix4c/tw16
+正式網域 ：https://tw16.net
+本機路徑 ：C:\Users\Administrator\projects\tw16
+用途     ：供未來與 AI 助手 / 團隊成員快速掌握全站佈局。
+          任何架構變更前，先讀本文件。變更後請更新本文件。
+
+----------------------------------------------------------------
+【0】核心瓶頸警告（必須先讀）
+----------------------------------------------------------------
+Cloudflare Pages 免費版上限：20,000 個檔案
+（涵蓋整個 out/ 目錄下所有檔案，含 HTML、_next chunk、
+ public 資源、JSON、圖片等）
+
+目前實測：
+  ・out/ 檔案總數：16,096
+  ・剩餘額度     ：3,904（僅約 19.5%）
+  ・.next/ 內部檔案：19,358（僅本地建置用，不上傳，
+                        但可反映頁面複雜度）
+
+核心結論：
+  1. 任何「新增大量頁面」的規劃都必須先評估剩餘 3,904 額度。
+  2. 使用者口頭上的「新增 10 類機構」事實上在資料層與路由層
+     大多已存在（見 §11）。真正的待辦事項是「盤點 +
+     修正 + 優化」，而非「從零新增」。
+  3. 建議優先動作：
+     (A) 全面分析 out/ 檔案構成（哪些類型、哪些路徑佔最多）
+     (B) 檢查醫療器材資料（22.9 MB JSON）是否被 embed 到多個
+         HTML，若已 embed，需評估拆分或改用 fetch
+     (C) 新類別一律優先採「單頁集成」而非「縣市多頁展開」
+
+----------------------------------------------------------------
+【1】專案元資料
+----------------------------------------------------------------
+專案名稱    ：tw16
+專案路徑    ：C:\Users\Administrator\projects\tw16
+GitHub 倉庫 ：https://github.com/fix4c/tw16
+正式網域    ：https://tw16.net
+部署方式    ：push 到 GitHub main → Cloudflare Pages 自動建置部署
+本機開發埠  ：3100（npm run dev）
+主要語言    ：繁體中文（zh-Hant）
+Node 版本   ：v26.13.1
+npm 版本    ：11.20.0
+
+----------------------------------------------------------------
+【2】技術棧
+----------------------------------------------------------------
+[前端框架]
+  Next.js 16.4.6（App Router）
+  output: 'export'（純靜態導出至 out/）
+  experimental: { inlineCss: true }
+  turbopack: { root: process.cwd() }
+
+[UI 層]
+  React 19.3.0 / React-DOM 19.3.0
+  Tailwind CSS 4.3.3
+  @tailwindcss/postcss 4.3.3
+  @tailwindcss/turbopack 4.3.3
+
+[型別與工具]
+  TypeScript 5
+  ESLint 9 + eslint-config-next 16.4.6
+
+[相依套件]
+  fuse.js ^7.5.0               全站搜尋
+  js-opencc ^1.4.5             簡繁轉換
+  linkedom ^0.18.15            輕量 DOM（爬取用）
+  @mozilla/readability ^0.6.0  文章正文擷取
+  rss-parser ^3.13.0           RSS 解析（新聞抓取）
+  turndown ^7.2.5              HTML→Markdown
+  openai ^7.56.0               OpenAI 相容 API（AI 功能）
+
+[部署與平台]
+  Wrangler ^4.168.0（devDependency）
+  Cloudflare Pages（靜態 + Functions）
+  Cloudflare D1（SQLite）
+  Cloudflare Turnstile（防刷）
+
+[本機環境檔（內容不列出）]
+  .env / .env.local / .dev.vars
+  ※ 已列入 .gitignore，勿提交
+
+----------------------------------------------------------------
+【3】目錄結構總覽
+----------------------------------------------------------------
+根目錄（排除 node_modules / .next / .git / out 後）：
+  .github/            GitHub Actions 工作流程（新聞抓取排程等）
+  .wrangler/          Wrangler 本地快取（勿提交）
+  app/                Next.js App Router
+  components/         （根層級元件；與 app/components/ 之
+                      關係與差異需確認，見 §14）
+  config/             站台設定
+  content/            靜態內容
+  data/               機構資料與 JSON（核心資料層）
+  functions/          Cloudflare Pages Functions（API）
+  lib/                共用工具函式
+  migrations/         D1 資料庫遷移
+  public/             靜態資源（favicon 等）
+  raw/                原始 CSV 資料（多數不進 out/）
+  scripts/            資料處理與建置輔助腳本
+  _docs/              本文件所在目錄（不影響建置）
+
+根目錄檔案：
+  .dev.vars                  本地環境變數（勿提交）
+  .env / .env.local          環境變數（勿提交）
+  .gitignore
+  AGENTS.md
+  eslint.config.mjs
+  fetch-animal-incoming.mjs  動物醫院資料抓取腳本
+  merge-symptoms.js          症狀資料合併腳本
+  next.config.ts             Next.js 設定（見 §5）
+  package.json / package-lock.json
+  postcss.config.mjs
+  README.md
+  schema.sql                 D1 schema 摘要（見 §8）
+  tsconfig.json / tsconfig.tsbuildinfo
+  wrangler.toml              Cloudflare 設定（見 §6）
+  _routes.json               路由覆寫（60 bytes，需排查內容）
+
+----------------------------------------------------------------
+【4】路由地圖（app/ 目錄）
+----------------------------------------------------------------
+靜態頁面：
+  /                                             首頁
+  /about
+  /disclaimer
+  /privacy
+  /hospitals                                    醫院
+  /rankings                                     排行榜
+  /institutions                                 機構總覽
+  /institutions/[category]                      機構類別（靜態生成）
+  /institutions/[category]/[city]               類別 + 縣市
+  /institutions/[category]/[city]/[district]    類別 + 縣市 + 區
+  /clinics                                      診所總覽
+  /clinics/[slug]                               診所詳情（1500+）
+  /guides                                       指南總覽
+  /guides/[slug]                                指南動態頁
+  /guides/blood-test-guide
+  /guides/cross-strait-guide
+  /guides/health-checkup-guide
+  /guides/hypertension-guide
+  /guides/new-resident-guide
+  /guides/nhi-card-guide
+  /guides/registration-guide
+
+工具頁：
+  /tools/assistant         AI 分診助手（Gemini）
+  /tools/bmi               BMI 計算
+  /tools/health-tracker    健康追蹤
+  /tools/symptoms          症狀導航
+  /tools/water             飲水計算
+
+特殊檔案：
+  app/globals.css
+  app/layout.tsx
+  app/not-found.tsx
+  app/page.tsx
+  app/robots.ts
+  app/sitemap.ts
+
+⚠ institutions 路由已支援三層靜態生成
+  [category]/[city]/[district]，
+  是 out/ 檔案數 16,096 的主要來源之一。
+
+----------------------------------------------------------------
+【5】Next.js 設定（next.config.ts）
+----------------------------------------------------------------
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  output: 'export',
+  experimental: {
+    inlineCss: true,
+  },
+  turbopack: {
+    root: process.cwd(),
+  },
+};
+
+export default nextConfig;
+
+關鍵影響：
+  ・output: 'export'  → 全部頁面於建置時預先生成靜態 HTML
+  ・inlineCss: true    → CSS 內聯，減少獨立請求但 HTML 變大
+  ・無 rewrites / redirects / images 設定
+
+----------------------------------------------------------------
+【6】Cloudflare 設定（wrangler.toml）
+----------------------------------------------------------------
+name = "tw16"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./out"
+
+[[d1_databases]]
+binding = "TW16_REVIEWS"
+database_name = "tw16_reviews"
+database_id = "90a71d88-5fff-4f85-ae07-7db697326b71"
+preview_database_id = "90a71d88-5fff-4f85-ae07-7db697326b71"
+
+重要事項：
+  ・輸出目錄 = ./out
+  ・D1 綁定名稱 TW16_REVIEWS（Functions 中 env.TW16_REVIEWS 存取）
+  ・nodejs_compat 開啟（部分 Node.js API 在 Workers 可用）
+  ・_routes.json（60 bytes）需排查內容以了解請求分流
+
+----------------------------------------------------------------
+【7】Pages Functions API 清單（functions/api/）
+----------------------------------------------------------------
+  functions/api/ai-triage.js      AI 分診（Gemini）
+  functions/api/fetch-article.js  文章擷取
+  functions/api/img.js            圖片代理
+  functions/api/rankings.js       排行榜 API
+  functions/api/reviews/[id].js   評論（動態 ID）
+  functions/api/_lib/ai-budget.js    AI 用量預算
+  functions/api/_lib/ai-fallback.js  AI 降級備援
+
+⚠ 需確認 _routes.json 是否將非 /api/* 路徑排除在 Functions
+  之外，以避免靜態資源請求誤觸 Functions。
+
+----------------------------------------------------------------
+【8】D1 資料庫結構
+----------------------------------------------------------------
+資料庫名稱：tw16_reviews
+資料庫 ID  ：90a71d88-5fff-4f85-ae07-7db697326b71
+綁定名稱  ：TW16_REVIEWS
+
+Schema 檔案：
+  schema.sql                        381 bytes
+  migrations/0001_init.sql
+  migrations/0002_ai_usage.sql
+
+⚠ 需讀取三檔內容以了解：
+  ・reviews 表結構與索引
+  ・ai_usage 表結構（用量預算用）
+  ・是否有其他資料表
+
+----------------------------------------------------------------
+【9】資料檔清單（data/institutions/ 與 data/）
+----------------------------------------------------------------
+正式版 JSON（data/institutions/）：
+  animal-hospital.json     706.0 KB   動物醫院
+  blood-donation.json       11.4 KB   捐血地點
+  health-center.json       112.9 KB   衛生所
+  home-nursing.json        321.3 KB   居家護理
+  long-term-care.json     6523.8 KB   長照機構（6.5 MB）
+  medical-device.json    22929.8 KB   醫療器材（22.9 MB ⚠極大）
+  medical-lab.json          72.8 KB   醫事檢驗所
+  mental-rehab.json        108.3 KB   精神復健機構
+  nursery.json             707.5 KB   托嬰中心
+  nursing-home.json        226.7 KB   護理之家
+  pharmacy.json           3822.9 KB   藥局（3.8 MB）
+  postpartum-care.json     110.5 KB   產後護理之家
+  smoking-cessation.json   940.6 KB   戒菸機構
+
+預覽版（data/institutions/_preview/）：
+  與正式版大致對應，共 10 檔
+  ⚠ medical-device.json 在 _preview 亦為 22.1 MB
+
+其他資料（data/）：
+  clinic-hours.json        2088.6 KB  診所看診時間
+  clinics.json             5084.5 KB  診所資料（5 MB）
+  dept-codes.csv              0.8 KB  科別代碼
+  headlines.json              2.5 KB  頭條新聞
+  health-checkup-items.json   0.5 KB  健檢項目
+  hospitals.json             24.8 KB  醫院
+  symptoms.json             136.0 KB  症狀（合併版）
+  symptoms-part1.json        74.3 KB
+  symptoms-part2.json        51.0 KB
+
+⚠ medical-device.json 22.9 MB 已非常接近 Cloudflare Pages
+  單檔上限 25 MiB。若此檔被任何 HTML 內嵌，將產生大量體積。
+  排查時必須確認 out/ 中是否有 >1 MB 的 HTML。
+
+----------------------------------------------------------------
+【10】原始資料與管線（raw/ 目錄）
+----------------------------------------------------------------
+raw/ 保存原始 CSV，不直接進入 out/。
+
+子目錄：
+  raw/animal-hospital/      動物醫院 CSV（農業部動保司）
+  raw/blood-donation/       捐血地點 CSV（血液基金會）
+  raw/health-center/        衛生所 CSV
+    └── _source/clinics-all.csv  15.8 MB（診所彙整原始檔）
+  raw/long-term-care/       長照機構 CSV
+  raw/medical-device/       醫療器材 CSV（17.6 MB）
+  raw/medical-tech/         醫事檢驗、精神復健、健保特約 CSV
+  raw/nursery/              托嬰中心 CSV（各縣市社會局）
+    └── nationwide/         全國版
+  raw/nursing-home/         護理之家 CSV
+  raw/pharmacy/             藥局 CSV（食藥署）
+  raw/postpartum-care/      產後護理之家 CSV
+  raw/smoking-cessation/    戒菸機構 CSV
+  raw/_auto/                discovered-csvs.json
+  raw/_incoming/            新下載原始檔
+
+【資料管線示意】
+  1. 排程 / 手動下載 CSV → raw/<category>/
+  2. 腳本轉換 CSV → data/institutions/<category>.json
+  3. npm run build → 產出 out/ 靜態頁面
+  4. git push → Cloudflare Pages 自動部署
+
+⚠ 需排查 .github/workflows/ 以了解：
+  ・每日新聞抓取排程
+  ・機構資料更新頻率
+  ・是否由 GitHub Actions 觸發建置
+
+----------------------------------------------------------------
+【11】10 類新增項目現況（關鍵發現）
+----------------------------------------------------------------
+使用者口頭要求「新增 10 類項目」，但排查顯示：
+
+★ 下列 10 類在 data/institutions/ 已有 JSON：
+  1. 各地衛生所         → health-center.json（已存在）
+  2. 藥局               → pharmacy.json（已存在）
+  3. 長照機構           → long-term-care.json（已存在）
+  4. 動物醫院           → animal-hospital.json（已存在）
+  5. 護理之家           → nursing-home.json（已存在）
+  6. 產後護理之家       → postpartum-care.json（已存在）
+  7. 托嬰中心           → nursery.json（已存在）
+  8. 捐血地點           → blood-donation.json（已存在）
+  9. 戒菸機構           → smoking-cessation.json（已存在）
+ 10. 醫療器材登記在案   → medical-device.json（已存在）
+
+★ 額外已存在（未列於本次需求）：
+  ・居家護理             → home-nursing.json
+  ・醫事檢驗所           → medical-lab.json
+  ・精神復健機構         → mental-rehab.json
+
+★ 路由已存在（全部使用 generateStaticParams）：
+  ・app/institutions/[category]/page.tsx
+  ・app/institutions/[category]/[city]/page.tsx
+  ・app/institutions/[category]/[city]/[district]/page.tsx
+
+【關鍵問題與待辦】
+  使用者以為這 10 類「尚未新增」，但事實是資料與路由大多已就緒。
+  真正的待辦事項是：
+   ① 確認這 10 類是否都已被 generateStaticParams 收錄
+      （即頁面已在 out/ 中生成）
+   ② 若已生成，確認 UI、SEO metadata、內部連結、sitemap 是否完整
+   ③ 若未生成，找出原因（配置排除？資料格式差異？）
+   ④ 在剩餘 3,904 額度下決定呈現方式（集成 vs 多頁）
+   ⑤ 醫療器材特別處理：22.9 MB 資料絕不可 embed 到多個 HTML
+
+  ⚠ 絕不可在未確認「這 10 類是否已展開為頁面」之前，
+    貿然新增頁面，否則會瞬間超出 20,000 上限。
+
+----------------------------------------------------------------
+【12】元件清單
+----------------------------------------------------------------
+app/components/：
+  AdUnit.tsx                廣告單元
+  ArticleReader.tsx         文章閱讀器
+  BackToTop.tsx             回頂按鈕
+  DynamicHealthDashboard.tsx 動態健康看板
+  Header.tsx                頁首
+  HealthDashboard.tsx       健康看板
+  HoursGrid.tsx             看診時間格狀顯示
+  InstitutionCard.tsx       機構卡片
+  LanguageSwitcher.tsx      語言切換
+  PagedGrid.tsx             分頁格狀
+  SearchModal.tsx           搜尋彈窗
+  ShareButtons.tsx          分享按鈕
+  ToolNav.tsx               工具導覽
+
+⚠ 根目錄亦有 components/。需確認：
+  ・與 app/components/ 的關係
+  ・是否為重複或殘留
+
+----------------------------------------------------------------
+【13】Cloudflare 資源與限制
+----------------------------------------------------------------
+[Cloudflare Pages 免費版]
+  ・每專案檔案上限：20,000 個檔案
+  ・單檔最大：25 MiB
+  ・每月建置次數：500
+  ・靜態請求：無限（不限流量）
+  ・Functions 請求：每日 100,000 次
+  ・Functions CPU：每次請求 10 ms
+
+[Cloudflare D1 免費版]
+  ・每日讀取：5,000,000 列
+  ・每日寫入：100,000 列
+  ・儲存：5 GB
+
+[檔案計算方式]
+  整個 pages_build_output_dir（./out）下所有檔案皆計入 20,000。
+  包含 HTML、_next/static 下的 JS/CSS chunk、public 資產、
+  JSON、圖片、字型等。
+
+----------------------------------------------------------------
+【14】待排查項目（下次溝通前完成）
+----------------------------------------------------------------
+【優先 1】檔案數詳細分解
+  Get-ChildItem out -Recurse -File |
+    Group-Object { $_.Extension } |
+    Sort-Object Count -Descending |
+    Select-Object Name, Count | Format-Table -AutoSize
+
+  Get-ChildItem out -Recurse -File |
+    Group-Object {
+      ($_.FullName -replace [regex]::Escape((Resolve-Path out).Path), '') `
+        -replace '\\[^\\]+$',''
+    } |
+    Sort-Object Count -Descending | Select-Object -First 20 Count, Name |
+    Format-Table -AutoSize
+
+【優先 2】institutions 路由實際展開狀況
+  Get-ChildItem out/institutions -Directory |
+    ForEach-Object {
+      [PSCustomObject]@{
+        Category = $_.Name
+        Cities   = (Get-ChildItem $_.FullName -Directory -ErrorAction SilentlyContinue).Count
+      }
+    } | Format-Table -AutoSize
+
+  (Get-ChildItem out/institutions -Recurse -Filter "index.html").Count
+
+【優先 3】醫療器材資料是否被 embed 至 HTML
+  Get-ChildItem out -Recurse -Filter "*.html" |
+    Where-Object { $_.Length -gt 500KB } |
+    Sort-Object Length -Descending | Select-Object -First 20 FullName,
+      @{N='SizeMB';E={[math]::Round($_.Length/1MB,2)}} |
+    Format-Table -AutoSize
+
+【優先 4】D1 schema 完整內容
+  "===== schema.sql ====="; Get-Content schema.sql
+  "===== 0001_init.sql ====="; Get-Content migrations\0001_init.sql
+  "===== 0002_ai_usage.sql ====="; Get-Content migrations\0002_ai_usage.sql
+
+【優先 5】_routes.json 內容
+  Get-Content _routes.json
+
+【優先 6】GitHub Actions 工作流程
+  Get-ChildItem .github -Recurse -Include *.yml,*.yaml |
+    ForEach-Object { "===== $($_.FullName) ====="; Get-Content $_.FullName }
+
+【優先 7】institutions 頁面資料載入方式
+  Get-Content app\institutions\page.tsx
+  Get-Content "app\institutions\[category]\page.tsx"
+  Get-Content "app\institutions\[category]\[city]\page.tsx"
+  Get-Content "app\institutions\[category]\[city]\[district]\page.tsx"
+
+【優先 8】sitemap.ts 與 robots.ts
+  Get-Content app\sitemap.ts
+  Get-Content app\robots.ts
+
+【優先 9】根 components/ 與 app/components/ 差異
+  "app/components/:"; Get-ChildItem app\components | Select-Object -ExpandProperty Name
+  "components/:";     Get-ChildItem components -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Name
+
+【優先 10】scripts/ 目錄內容
+  Get-ChildItem scripts -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Name
+
+----------------------------------------------------------------
+【15】常用操作指令
+----------------------------------------------------------------
+進入專案        ：cd C:\Users\Administrator\projects\tw16
+本地開發        ：npm run dev          （http://localhost:3100）
+建置            ：npm run build        （輸出到 out/）
+建置後計數      ：(Get-ChildItem out -Recurse -File).Count
+Lint            ：npm run lint
+推送 GitHub     ：git add -A; git commit -m "訊息"; git push
+查看 Git 狀態   ：git status --short
+查看最近提交    ：git log --oneline -15
+查看遠端        ：git remote -v
+D1 查詢         ：npx wrangler d1 execute tw16_reviews --command "SELECT ..."
+觀察部署狀態    ：Cloudflare Dashboard → Pages → tw16 → Deployments
+
+----------------------------------------------------------------
+【16】架構變更守則（必讀）
+----------------------------------------------------------------
+1. 變更前先讀 §0（核心瓶頸）與 §14（待排查）。
+2. 不清楚先排查、後規劃，避免「修好 A 弄壞 B」。
+3. 【硬約束】檔案上限 20,000，剩餘 3,904。任何新頁面先估算
+   會增加多少檔案（含 _next/static chunk）。
+4. 【資料策略】大量資料優先走：
+   ・建置時靜態化（預先生成 JSON/HTML）
+   ・前端 fetch + 單頁渲染
+   而非即時查詢 D1 / Functions。
+5. 【禁止 embed】勿將大型 JSON 內嵌到 HTML。medical-device.json
+   為 22.9 MB，若 embed 至多個 HTML 會災難性膨脹。
+6. 【Wrangler】勿擅自修改 wrangler.toml 中的 database_id 或
+   D1 binding，會導致 Functions 找不到資料庫。
+7. 【環境檔】.env / .env.local / .dev.vars 勿洩漏內容。
+8. 【D1】修改 schema 前先備份；migrations 依序執行。
+9. 【部署流程】本地先 npm run build → 確認 out/ 檔案數未超限
+   → git push → Cloudflare 自動部署。
+10. 【變更後】更新 §17 變更記錄，並同步 §14 待排查狀態。
+
+----------------------------------------------------------------
+【17】變更記錄
+----------------------------------------------------------------
+v2.0 (2026-12-17)
+  - 完成第 1 輪排查（package.json / next.config.ts /
+    wrangler.toml / 目錄結構 / out 檔案數 / data JSON 清單）
+  - 發現關鍵瓶頸：out/ 已佔 16,096 檔案（剩餘 3,904）
+  - 發現 10 類機構資料已存在於 data/institutions/
+  - 發現 institutions 路由已支援 [category]/[city]/[district]
+  - 補齊 §7 Functions API 清單
+  - 補齊 §8 D1 綁定資訊
+  - 補齊 §9 資料檔清單（含大小）
+  - 補齊 §10 原始資料與管線
+  - 新增 §11 10 類新增項目現況（關鍵發現）
+  - 新增 §14 待排查項目（10 項具體 PowerShell 指令）
+
+v1.0 (2026-12-17)
+  - 建立初始框架（排查前）
+
+================================================================
+文件結束
+================================================================
+
+----------------------------------------------------------------
+【18】v3.0 補充：RSC Payload .txt 檔案與額度治理
+----------------------------------------------------------------
+【背景】
+  排查發現 out/ 檔案中 .txt 佔 83%（13,377 個），來源為
+  Next.js 16 App Router 在 output: 'export' 模式下為每個預渲染
+  路由自動生成的 RSC Payload：
+    ・__next._full.txt
+    ・__next._index.txt
+    ・__next._tree.txt
+    ・<對應路徑>.txt（如 about.html 對應 about.txt）
+
+【解決方案（已實施）】
+  建置後由 postbuild 腳本掃描並刪除 RSC payload .txt，保留靜態
+  資產（robots.txt / ads.txt / humans.txt / security.txt /
+  llms.txt / .well-known/*）。
+
+  檔案位置：scripts/prune-rsc-txt.js
+  package.json scripts.postbuild：
+    "postbuild": "node scripts/prune-rsc-txt.js"
+
+【判斷邏輯（重要）】
+  不可用「副檔名 .txt」直接當作 RSC payload 判斷，否則會誤刪
+  ads.txt 等靜態資產。改以「內容特徵」判斷：
+    ・包含 "$Sreact.fragment" 字串 → RSC payload
+    ・開頭為數字冒號（如 "1:" "2:" "3:"）→ RSC payload
+    ・檔名在白名單 → 保留
+    ・路徑包含 .well-known/ → 保留
+
+【效果】
+  ・清理前：out/ 檔案總數 16,096（.txt 13,377）
+  ・清理後：out/ 檔案總數 2,912（.txt 僅剩 ads.txt + robots.txt）
+  ・釋放額度：約 13,184 個檔案
+  ・距離 20,000 上限：約 17,088 個檔案
+
+【PowerShell 5.1 陷阱（未來必避）】
+  Remove-Item -ErrorAction SilentlyContinue 會吞掉錯誤，
+  搭配 $removed++ 會造成「假成功」訊息。檔案操作建議一律用
+  Node.js fs 模組（fs.unlinkSync / fs.rmSync）。
+
+【部署資訊】
+  ・commit fe7ba88: "chore: add postbuild prune script to remove
+    RSC payload .txt files"
+  ・Cloudflare Pages 自動部署（push main → 自動建置）
+
+【部署前檢查清單】
+  [x] out/ads.txt 存在且內容為 58 bytes
+  [x] out/robots.txt 存在
+  [x] 檔案總數 < 20,000（2,912）
+  [ ] 本地 npx serve out 測試首頁與主要連結（next/link）
+  [x] git status 只包含預期變更
+  [x] 已移除 package.json.bak
+  [x] git push → Cloudflare Pages 自動部署
+  [ ] 部署後驗證 https://tw16.net/ads.txt
+  [ ] 部署後驗證 https://tw16.net/ 主要頁面與 next/link
+
+【後續擴充計畫（清理完成後）】
+  釋放 17,088 個檔案額度後，可進行「10 類機構」擴充。
+  但須注意：§11 顯示這 10 類資料與路由**已存在於專案中**，
+  真正待辦是：
+    ① 確認 10 類都已正確展開為靜態頁（已確認：2,069 個
+       district 頁 + 284 個 city 頁 + 13 個 category 頁）
+    ② 檢查 sitemap、內部連結、SEO metadata 是否完整
+    ③ 在釋放額度後重新評估「縣市多頁 vs 單頁集成」的取捨
+    ④ medical-device 特別處理（資料 22.9 MB，避免 embed 到
+       多個 HTML）
+
+變更記錄 v3.0 (2026-12-17)
+  - 發現 .txt 為 RSC payload（占 83%）
+  - 建立 postbuild 清理腳本（Node.js 版，含內容特徵判斷）
+  - 記錄 PowerShell 5.1 假成功 bug
+  - 完成額度治理：16,096 → 2,912（釋放 13,184 個檔案）
+  - 已 push 至 GitHub（commit fe7ba88）
+
+================================================================
+文件結束（v3.0）
+================================================================
