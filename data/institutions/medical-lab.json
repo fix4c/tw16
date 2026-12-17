@@ -1,0 +1,2698 @@
+{
+  "category": "medical-lab",
+  "updatedAt": "2026-12-17T05:12:22.095Z",
+  "count": 207,
+  "institutions": [
+    {
+      "name": "啟新醫事檢驗所",
+      "address": "臺北市中山區建國北路３段４２號４樓",
+      "phone": "02-25070723",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "9401100051",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19951117"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "臺北市中山區建國北路２段７４號",
+      "phone": "2-25020470",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "9401100097",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19970425"
+      }
+    },
+    {
+      "name": "全康醫事檢驗所",
+      "address": "臺北市內湖區內湖路２段３６３號",
+      "phone": "02-27949819",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "9401110208",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19980820"
+      }
+    },
+    {
+      "name": "雙連醫事檢驗所",
+      "address": "臺北市北投區石牌路１段７１巷３弄８號",
+      "phone": "02-28222496",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "9401160020",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19951117"
+      }
+    },
+    {
+      "name": "和平醫事檢驗所",
+      "address": "臺北市信義區基隆路２段２０１號４樓",
+      "phone": "02-27382092",
+      "city": "臺北市",
+      "district": "信義區",
+      "extra": {
+        "code": "9401171452",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20061019"
+      }
+    },
+    {
+      "name": "中台醫事檢驗所",
+      "address": "基隆市中正區義一路５０號",
+      "phone": "02-24247229",
+      "city": "基隆市",
+      "district": "中正區",
+      "extra": {
+        "code": "9411010019",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19951117"
+      }
+    },
+    {
+      "name": "中一醫事檢驗所",
+      "address": "新北市板橋區館前西路６號９樓之１",
+      "phone": "02-29610989",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "9431011996",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20020416"
+      }
+    },
+    {
+      "name": "百科醫事檢驗所",
+      "address": "新北市永和區永貞路９２號",
+      "phone": "02-22331425",
+      "city": "新北市",
+      "district": "永和區",
+      "extra": {
+        "code": "9431031498",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20020101"
+      }
+    },
+    {
+      "name": "良明醫事檢驗所",
+      "address": "新北市中和區員山路１５０－２６號",
+      "phone": "02-22224608",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "9431040031",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19951117"
+      }
+    },
+    {
+      "name": "廣仁醫事檢驗所",
+      "address": "新北市中和區南山路６５號",
+      "phone": "02-22400232",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "9431041501",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20030828"
+      }
+    },
+    {
+      "name": "新店北新醫事檢驗所",
+      "address": "新北市新店區中興路１段１９１號１樓",
+      "phone": "02-29170364",
+      "city": "新北市",
+      "district": "新店區",
+      "extra": {
+        "code": "9431051203",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20030829"
+      }
+    },
+    {
+      "name": "和興醫事檢驗所",
+      "address": "新北市新莊區富國路１３８號",
+      "phone": "02-82012283",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "9431061558",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20030401"
+      }
+    },
+    {
+      "name": "台美醫事檢驗所",
+      "address": "新北市新莊區五工五路２１號４樓",
+      "phone": "02-22988218",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "9431061656",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20100202"
+      }
+    },
+    {
+      "name": "陽明醫事檢驗所",
+      "address": "新北市三峽區長泰街１００號",
+      "phone": "02-26711491",
+      "city": "新北市",
+      "district": "三峽區",
+      "extra": {
+        "code": "9431090022",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19970925"
+      }
+    },
+    {
+      "name": "聯正醫事檢驗所",
+      "address": "新北市土城區中央路２段１３號１樓",
+      "phone": "02-22681939",
+      "city": "新北市",
+      "district": "土城區",
+      "extra": {
+        "code": "9431131162",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20170904"
+      }
+    },
+    {
+      "name": "正大醫事檢驗所",
+      "address": "宜蘭縣宜蘭市聖後街１８０號",
+      "phone": "03-9323747",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "9434010142",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20010101"
+      }
+    },
+    {
+      "name": "勝安醫事檢驗所",
+      "address": "宜蘭縣宜蘭市自強路１０７號１樓",
+      "phone": "03-9313418",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "9434011489",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20020318"
+      }
+    },
+    {
+      "name": "國際醫事檢驗所",
+      "address": "宜蘭縣羅東鎮光榮路３４２－２號",
+      "phone": "03-9603039",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "9434020184",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "19970204"
+      }
+    },
+    {
+      "name": "立人醫事檢驗所",
+      "address": "臺北市松山區敦化北路１５３之２號（實際營業：２樓）",
+      "phone": "02-25639353",
+      "city": "臺北市",
+      "district": "松山區",
+      "extra": {
+        "code": "JY01010089",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20200427"
+      }
+    },
+    {
+      "name": "民生醫事檢驗所",
+      "address": "臺北市松山區民生東路５段２１８號１樓",
+      "phone": "02-27698340",
+      "city": "臺北市",
+      "district": "松山區",
+      "extra": {
+        "code": "JY01010098",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20241028"
+      }
+    },
+    {
+      "name": "泳棋醫事檢驗所",
+      "address": "臺北市松山區八德路４段２４５巷３２弄８０號（１樓）",
+      "phone": "02-0975017117",
+      "city": "臺北市",
+      "district": "松山區",
+      "extra": {
+        "code": "JY01010105",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20251215"
+      }
+    },
+    {
+      "name": "艾所醫事檢驗所",
+      "address": "臺北市大安區和平東路２段４２號６樓",
+      "phone": "02-23688292",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "JY01020058",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20121219"
+      }
+    },
+    {
+      "name": "大安聯合醫事檢驗所",
+      "address": "臺北市大安區復興南路2段151巷21號、33號1樓、2樓、3樓、地下1層",
+      "phone": "02-27049977",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "JY01020147",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20181226"
+      }
+    },
+    {
+      "name": "健安聯醫事檢驗所",
+      "address": "臺北市大安區敦化南路１段２３３巷５９號５樓",
+      "phone": "02-27728196",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "JY01020174",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20210531"
+      }
+    },
+    {
+      "name": "高端醫事檢驗所",
+      "address": "臺北市大安區復興南路２段３６３號５樓",
+      "phone": "02-23770911",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "JY01020209",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20220418"
+      }
+    },
+    {
+      "name": "長春醫事檢驗所",
+      "address": "臺北市中山區錦州街２０號６樓之２",
+      "phone": "02-25815027",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "JY01100079",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20140515"
+      }
+    },
+    {
+      "name": "麗寶醫事檢驗所",
+      "address": "臺北市中山區建國北路２段１３５號７樓、１３７號７樓",
+      "phone": "02-25031392",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "JY01100122",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20210623"
+      }
+    },
+    {
+      "name": "亞杏醫事檢驗所",
+      "address": "臺北市內湖區瑞光路１８８巷４８號８樓",
+      "phone": "02-87510763",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "JY01110075",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20190702"
+      }
+    },
+    {
+      "name": "益揚醫事檢驗所",
+      "address": "臺北市內湖區瑞光路8號6樓之2",
+      "phone": "02-27904473",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "JY01110217",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20220222"
+      }
+    },
+    {
+      "name": "杏聯醫事檢驗所",
+      "address": "臺北市中正區汀洲路２段３８號地下（１層）",
+      "phone": "02-23661010",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "JY01180059",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20160922"
+      }
+    },
+    {
+      "name": "慧智醫事檢驗所",
+      "address": "臺北市中正區懷寧街７８號３樓、７８號３樓之１",
+      "phone": "02-23616388",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "JY01180077",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20240402"
+      }
+    },
+    {
+      "name": "慧智基因醫事檢驗所",
+      "address": "臺北市中正區寶慶路２７號（實際營業地址：６樓、８樓）",
+      "phone": "02-23826615",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "JY01180086",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20260304"
+      }
+    },
+    {
+      "name": "慧智基因臨床醫事檢驗所",
+      "address": "臺北市中正區寶慶路２７號（５、７樓）",
+      "phone": "02-23826615",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "JY01180102",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20251124"
+      }
+    },
+    {
+      "name": "吉祥醫事檢驗所",
+      "address": "臺北市萬華區莒光路２２５、２２７號",
+      "phone": "02-23063696",
+      "city": "臺北市",
+      "district": "萬華區",
+      "extra": {
+        "code": "JY01190028",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20090801"
+      }
+    },
+    {
+      "name": "詠捷醫事檢驗所",
+      "address": "臺北市萬華區柳州街１３號１樓",
+      "phone": "02-88092882",
+      "city": "臺北市",
+      "district": "萬華區",
+      "extra": {
+        "code": "JY01190082",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20240709"
+      }
+    },
+    {
+      "name": "台灣生醫醫事檢驗所",
+      "address": "臺北市文山區景文街４６之１號５樓",
+      "phone": "02-29357995",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "JY01200029",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20260320"
+      }
+    },
+    {
+      "name": "普城醫事檢驗所",
+      "address": "新北市板橋區重慶路８號６樓",
+      "phone": "02-29556330",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "JY31010104",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20190222"
+      }
+    },
+    {
+      "name": "第一醫事檢驗所",
+      "address": "新北市板橋區文化路１段１８８巷５１號３樓",
+      "phone": "02-22586008",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "JY31010159",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20220929"
+      }
+    },
+    {
+      "name": "加州醫事檢驗所",
+      "address": "新北市板橋區三民路二段２０４之８號１樓",
+      "phone": "02-89541515",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "JY31010195",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20260415"
+      }
+    },
+    {
+      "name": "健詮醫事檢驗所",
+      "address": "新北市三重區光復路２段８０號１０樓、１０樓之１、１０樓之２",
+      "phone": "02-29991230",
+      "city": "新北市",
+      "district": "三重區",
+      "extra": {
+        "code": "JY31020066",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20210526"
+      }
+    },
+    {
+      "name": "欣奕醫事檢驗所",
+      "address": "新北市永和區中山路１段１７２號８樓及１６８號１１樓",
+      "phone": "02-86603316",
+      "city": "新北市",
+      "district": "永和區",
+      "extra": {
+        "code": "JY31030035",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20120712"
+      }
+    },
+    {
+      "name": "新隆醫事檢驗所",
+      "address": "新北市中和區中山路２段３４８巷８號３樓、８號６樓、１０號６樓",
+      "phone": "02-22453355",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "JY31040040",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20160704"
+      }
+    },
+    {
+      "name": "永緒醫事檢驗所",
+      "address": "新北市中和區景新街１６０巷５弄７號１樓",
+      "phone": "02-22471218",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "JY31040068",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20170630"
+      }
+    },
+    {
+      "name": "台灣優品醫事檢驗所",
+      "address": "新北市中和區建一路１３６號１樓",
+      "phone": "02-22258380",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "JY31040086",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20220621"
+      }
+    },
+    {
+      "name": "亞東醫事檢驗所",
+      "address": "新北市新莊區中安街９號４樓",
+      "phone": "02-29916111",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "JY31060088",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20160601"
+      }
+    },
+    {
+      "name": "合森醫事檢驗所",
+      "address": "新北市新莊區立信三街１２巷１６號１樓及夾層",
+      "phone": "02-85217523",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "JY31060104",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20201105"
+      }
+    },
+    {
+      "name": "鎧越醫事檢驗所",
+      "address": "新北市新莊區思源路１９２巷３８號１樓",
+      "phone": "02-22767676",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "JY31060113",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20230512"
+      }
+    },
+    {
+      "name": "陽光醫事檢驗所",
+      "address": "新北市樹林區中山路一段７２號２樓",
+      "phone": "02-26872688",
+      "city": "新北市",
+      "district": "樹林區",
+      "extra": {
+        "code": "JY31070011",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20240715"
+      }
+    },
+    {
+      "name": "博世醫事檢驗所",
+      "address": "新北市三峽區介壽路三段９１號１樓",
+      "phone": "02-86766688",
+      "city": "新北市",
+      "district": "三峽區",
+      "extra": {
+        "code": "JY31090013",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20240814"
+      }
+    },
+    {
+      "name": "康旭醫事檢驗所",
+      "address": "新北市三峽區國際１街７０號（１樓）",
+      "phone": "02-86725218",
+      "city": "新北市",
+      "district": "三峽區",
+      "extra": {
+        "code": "JY31090022",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20260603"
+      }
+    },
+    {
+      "name": "知愛分子醫事檢驗所",
+      "address": "新北市汐止區新台五路１段９０號１９樓",
+      "phone": "02-26963331",
+      "city": "新北市",
+      "district": "汐止區",
+      "extra": {
+        "code": "JY31110047",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20250206"
+      }
+    },
+    {
+      "name": "桀新醫事檢驗所",
+      "address": "新北市土城區青雲路２５８號１樓",
+      "phone": "02-82622511",
+      "city": "新北市",
+      "district": "土城區",
+      "extra": {
+        "code": "JY31130049",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20200205"
+      }
+    },
+    {
+      "name": "宜禾醫事檢驗所",
+      "address": "宜蘭縣宜蘭市東港路２段３６７號１樓",
+      "phone": "03-9372869",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "JY34010017",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20180317"
+      }
+    },
+    {
+      "name": "鴻揚醫事檢驗所",
+      "address": "宜蘭縣羅東鎮光榮路４９５號５樓之３",
+      "phone": "03-39572260",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "JY34020031",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20240415"
+      }
+    },
+    {
+      "name": "東興醫事檢驗所",
+      "address": "宜蘭縣羅東鎮興東路１０２號１、２樓",
+      "phone": "03-9565605",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "JY34020059",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20250902"
+      }
+    },
+    {
+      "name": "現代醫事檢驗所",
+      "address": "金門縣金城鎮古城里６鄰金門城６８之８號",
+      "phone": "082-320503",
+      "city": "金門縣",
+      "district": "金城鎮",
+      "extra": {
+        "code": "JY90010037",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20211220"
+      }
+    },
+    {
+      "name": "中央醫事檢驗所",
+      "address": "金門縣金城鎮民權路２００號",
+      "phone": "08-2320756",
+      "city": "金門縣",
+      "district": "金城鎮",
+      "extra": {
+        "code": "JY90010046",
+        "group": "1",
+        "contractType": "9",
+        "rawStart": "20220322"
+      }
+    },
+    {
+      "name": "陽明醫事檢驗所附設放射部",
+      "address": "新竹市東區育賢里民族路２４號１樓及地下１樓",
+      "phone": "03-5247375",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "9412010022",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "新世紀醫事檢驗所",
+      "address": "新竹市北區竹光路１４６號",
+      "phone": "035-310345",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "9412040244",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20030401"
+      }
+    },
+    {
+      "name": "劍橋醫事檢驗所",
+      "address": "新竹市北區光華東一街１２號２樓",
+      "phone": "03-5310257",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "9412041269",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20030401"
+      }
+    },
+    {
+      "name": "東方醫事檢驗放射所",
+      "address": "桃園市桃園區永安路３９號",
+      "phone": "03-3332020",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "9432010224",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "劉醫事檢驗所",
+      "address": "桃園市中壢區延平路６５１號",
+      "phone": "03-4220151",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "9432020177",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "亞東醫事檢驗所",
+      "address": "桃園市中壢區裕民街２６號５樓、２６之１號４樓至５樓",
+      "phone": "03-4221741",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "9432021441",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20050803"
+      }
+    },
+    {
+      "name": "新明醫事檢驗所",
+      "address": "桃園市中壢區廣安街１１號",
+      "phone": "03-4221700",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "9432021521",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20110223"
+      }
+    },
+    {
+      "name": "龍譚醫事檢驗所",
+      "address": "桃園市龍潭區東龍路２７４號",
+      "phone": "03-4792580",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "extra": {
+        "code": "9432091087",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20030401"
+      }
+    },
+    {
+      "name": "益新醫事檢驗所",
+      "address": "桃園市龍潭區中正路１９４巷５４號",
+      "phone": "03-4794658",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "extra": {
+        "code": "9432091096",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20010531"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "新竹市東區復興里自由路９５巷１８弄２６號１樓及２樓之２",
+      "phone": "03-5330188",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "JY12010022",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20141105"
+      }
+    },
+    {
+      "name": "中一醫事檢驗所",
+      "address": "新竹市北區興南里西門街１５８號１樓",
+      "phone": "03-5226082",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "JY12040039",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20220616"
+      }
+    },
+    {
+      "name": "安準醫事檢驗所",
+      "address": "新竹市北區演藝路２３號Ｂ１",
+      "phone": "03-5351556",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "JY12040048",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20221110"
+      }
+    },
+    {
+      "name": "台灣優品醫事檢驗所",
+      "address": "桃園市桃園區介壽路２８６號６樓、２８８號６樓",
+      "phone": "03-2183388",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "JY32010046",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20120910"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "桃園市桃園區萬壽路３段１７８號１樓至４樓",
+      "phone": "03-3333580",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "JY32010055",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20140401"
+      }
+    },
+    {
+      "name": "賽亞健康醫事檢驗所",
+      "address": "桃園市桃園區中山路１０２號１樓",
+      "phone": "03-3365833",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "JY32010082",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20171002"
+      }
+    },
+    {
+      "name": "立柏智能醫事檢驗所",
+      "address": "桃園市中壢區龍岡路１段２４０號１樓",
+      "phone": "03-4575517",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "JY32020079",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20220721"
+      }
+    },
+    {
+      "name": "睿康醫事檢驗所",
+      "address": "桃園市中壢區興農路１０４號",
+      "phone": "03-4510030",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "JY32020104",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20250710"
+      }
+    },
+    {
+      "name": "群益醫事檢驗所",
+      "address": "桃園市中壢區環中東路７７２號３樓",
+      "phone": "03-4656566",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "JY32020113",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20251128"
+      }
+    },
+    {
+      "name": "安捷幸福醫事檢驗所",
+      "address": "桃園市中壢區莊敬路１００號２樓",
+      "phone": "03-4350360",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "JY32020131",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20260313"
+      }
+    },
+    {
+      "name": "東泰醫事檢驗所",
+      "address": "桃園市平鎮區新光路４段１４７號１樓",
+      "phone": "03-4393633",
+      "city": "桃園市",
+      "district": "平鎮區",
+      "extra": {
+        "code": "JY32100018",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20230908"
+      }
+    },
+    {
+      "name": "居禮醫事檢驗所",
+      "address": "新竹縣寶山鄉創新一路６號１樓",
+      "phone": "03-5787998",
+      "city": "新竹縣",
+      "district": "寶山鄉",
+      "extra": {
+        "code": "JY33100067",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20201029"
+      }
+    },
+    {
+      "name": "立登醫事檢驗所",
+      "address": "苗栗縣苗栗市國華路９１１號１樓",
+      "phone": "037-360960",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "JY35010020",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20190601"
+      }
+    },
+    {
+      "name": "人醫醫事檢驗所",
+      "address": "苗栗縣頭份市合興里建國路２段１８０號２樓",
+      "phone": "037-670685",
+      "city": "苗栗縣",
+      "district": "頭份市",
+      "extra": {
+        "code": "JY35050024",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20120102"
+      }
+    },
+    {
+      "name": "頭份醫事檢驗所",
+      "address": "苗栗縣頭份市和平里和平路６１、６３號１樓",
+      "phone": "037-663548",
+      "city": "苗栗縣",
+      "district": "頭份市",
+      "extra": {
+        "code": "JY35050033",
+        "group": "2",
+        "contractType": "9",
+        "rawStart": "20230207"
+      }
+    },
+    {
+      "name": "三光醫事檢驗所",
+      "address": "臺中市東區十甲路３４６號１樓",
+      "phone": "04-22152881",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417021347",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20090122"
+      }
+    },
+    {
+      "name": "宏昌醫事檢驗所",
+      "address": "臺中市北區健行路６４０．６４２號１樓",
+      "phone": "04-22057046",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417050062",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20020308"
+      }
+    },
+    {
+      "name": "晰霸醫事檢驗所",
+      "address": "臺中市北區進化路５７８－１號１樓",
+      "phone": "04-22308660",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417050071",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20120820"
+      }
+    },
+    {
+      "name": "來來醫事檢驗所",
+      "address": "臺中市北區太平路１１３號１樓",
+      "phone": "04-22248815",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417050133",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961227"
+      }
+    },
+    {
+      "name": "吉祥醫事檢驗所",
+      "address": "臺中市北區忠明路３９２號．３９２之１號１樓",
+      "phone": "04-22080837",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417050437",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20030401"
+      }
+    },
+    {
+      "name": "長元醫事檢驗所",
+      "address": "臺中市北區中清路１段５２６號１樓",
+      "phone": "04-22954868",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "9417051578",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20030808"
+      }
+    },
+    {
+      "name": "愛鄰醫事檢驗所",
+      "address": "臺中市西屯區漢口路２段１０號",
+      "phone": "04-23131273",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "9417060013",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20000819"
+      }
+    },
+    {
+      "name": "泰安醫事檢驗所",
+      "address": "臺中市西屯區華美西街２段３２９號１樓",
+      "phone": "04-23163929",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "9417060022",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20010403"
+      }
+    },
+    {
+      "name": "國光醫事檢驗所",
+      "address": "臺中市北屯區中清路二段２２０號１樓",
+      "phone": "04-22917596",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "9417080033",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19970120"
+      }
+    },
+    {
+      "name": "全國醫事檢驗所",
+      "address": "臺中市豐原區忠孝街３５號",
+      "phone": "04-25242763",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "9436010051",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19970115"
+      }
+    },
+    {
+      "name": "林醫事檢驗所",
+      "address": "臺中市豐原區中山路４９０號",
+      "phone": "04-25239811",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "9436010088",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961227"
+      }
+    },
+    {
+      "name": "惠泰醫事檢驗所",
+      "address": "臺中市豐原區中興路１０２號",
+      "phone": "04-25205305",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "9436011281",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20090415"
+      }
+    },
+    {
+      "name": "三福醫事檢驗所",
+      "address": "臺中市沙鹿區沙鹿里大同街１１４巷３號",
+      "phone": "04-26627079",
+      "city": "臺中市",
+      "district": "沙鹿區",
+      "extra": {
+        "code": "9436050037",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961231"
+      }
+    },
+    {
+      "name": "長榮醫事檢驗所",
+      "address": "臺中市神岡區豐洲里豐洲路３０５號",
+      "phone": "04-25121168",
+      "city": "臺中市",
+      "district": "神岡區",
+      "extra": {
+        "code": "9436081103",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20060921"
+      }
+    },
+    {
+      "name": "忠華醫事檢驗所",
+      "address": "臺中市大雅區大雅里大榮街８號",
+      "phone": "04-25668989",
+      "city": "臺中市",
+      "district": "大雅區",
+      "extra": {
+        "code": "9436101066",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20020525"
+      }
+    },
+    {
+      "name": "民安醫事檢驗所",
+      "address": "臺中市烏日區烏日里中山路二段２５４號",
+      "phone": "04-23381387",
+      "city": "臺中市",
+      "district": "烏日區",
+      "extra": {
+        "code": "9436150023",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961226"
+      }
+    },
+    {
+      "name": "安信醫事檢驗所",
+      "address": "臺中市烏日區中山路１段４０４號１樓",
+      "phone": "04-23369522",
+      "city": "臺中市",
+      "district": "烏日區",
+      "extra": {
+        "code": "9436151084",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20071130"
+      }
+    },
+    {
+      "name": "康德醫事檢驗所",
+      "address": "臺中市龍井區遊園南路２７２號一樓及二樓",
+      "phone": "04-26318969",
+      "city": "臺中市",
+      "district": "龍井區",
+      "extra": {
+        "code": "9436170025",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961227"
+      }
+    },
+    {
+      "name": "光田醫事檢驗所",
+      "address": "臺中市太平區中興里太平路６０６號",
+      "phone": "04-22795636",
+      "city": "臺中市",
+      "district": "太平區",
+      "extra": {
+        "code": "9436190018",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961226"
+      }
+    },
+    {
+      "name": "保安醫事檢驗所",
+      "address": "臺中市大里區西榮里中興路２段６４５號",
+      "phone": "04-24851116",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "9436200028",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980914"
+      }
+    },
+    {
+      "name": "新中山醫事檢驗所",
+      "address": "彰化縣彰化市永福里光復路４５號",
+      "phone": "04-7232355",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437010037",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980818"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "彰化縣彰化市民生里三民路２１０號",
+      "phone": "04-7223778",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437010064",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980818"
+      }
+    },
+    {
+      "name": "東林醫事檢驗所",
+      "address": "彰化縣彰化市永福里民生路２１８號",
+      "phone": "04-7266436",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437010108",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980821"
+      }
+    },
+    {
+      "name": "惠民醫事檢驗所",
+      "address": "彰化縣彰化市福山里彰南路一段４２５號",
+      "phone": "04-7386241",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437010117",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980818"
+      }
+    },
+    {
+      "name": "大華醫事檢驗所",
+      "address": "彰化縣彰化市崙平南路５３２號１－２樓",
+      "phone": "04-7616801",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437011703",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20010607"
+      }
+    },
+    {
+      "name": "國樺醫事檢驗所",
+      "address": "彰化縣彰化市中正路一段５１６號",
+      "phone": "04-7226663",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "9437011749",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20040707"
+      }
+    },
+    {
+      "name": "東方醫事檢驗所",
+      "address": "彰化縣和美鎮仁安路５號",
+      "phone": "04-7578576",
+      "city": "彰化縣",
+      "district": "和美鎮",
+      "extra": {
+        "code": "9437031143",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20071219"
+      }
+    },
+    {
+      "name": "健康醫事檢驗所",
+      "address": "彰化縣北斗鎮中山路二段３８之２號",
+      "phone": "04-8783060",
+      "city": "彰化縣",
+      "district": "北斗鎮",
+      "extra": {
+        "code": "9437041078",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20050627"
+      }
+    },
+    {
+      "name": "國際醫事檢驗所",
+      "address": "彰化縣員林市和平里中正路５７１號",
+      "phone": "04-8353007",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "9437050013",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980818"
+      }
+    },
+    {
+      "name": "台安醫事檢驗所",
+      "address": "彰化縣員林市黎明里南昌路３７之２號",
+      "phone": "04-8321909",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "9437050077",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980903"
+      }
+    },
+    {
+      "name": "賴醫事檢驗所",
+      "address": "彰化縣員林市三信里中山路２段２２５號",
+      "phone": "04-8329681",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "9437050273",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980821"
+      }
+    },
+    {
+      "name": "健春醫事檢驗所",
+      "address": "彰化縣溪湖鎮湖西里華中街４８號",
+      "phone": "04-8819611",
+      "city": "彰化縣",
+      "district": "溪湖鎮",
+      "extra": {
+        "code": "9437060028",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980929"
+      }
+    },
+    {
+      "name": "英麟醫事檢驗所",
+      "address": "彰化縣秀水鄉福安村彰水路二段４０６號",
+      "phone": "04-7682915",
+      "city": "彰化縣",
+      "district": "秀水鄉",
+      "extra": {
+        "code": "9437120010",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19980827"
+      }
+    },
+    {
+      "name": "承紘醫事檢驗所",
+      "address": "彰化縣花壇鄉中山路２段７８號",
+      "phone": "04-7876139",
+      "city": "彰化縣",
+      "district": "花壇鄉",
+      "extra": {
+        "code": "9437131120",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20020321"
+      }
+    },
+    {
+      "name": "新浦里醫事檢驗所",
+      "address": "南投縣埔里鎮南門里南昌街１９４號",
+      "phone": "049-2982541",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "extra": {
+        "code": "9438020304",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19961227"
+      }
+    },
+    {
+      "name": "復興醫事檢驗所",
+      "address": "南投縣竹山鎮竹山里集山路三段８３１巷１２號",
+      "phone": "049-2648826",
+      "city": "南投縣",
+      "district": "竹山鎮",
+      "extra": {
+        "code": "9438040020",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "19970220"
+      }
+    },
+    {
+      "name": "上佳醫事檢驗所",
+      "address": "臺中市東勢區東關路七段３８２號１樓",
+      "phone": "04-25880129",
+      "city": "臺中市",
+      "district": "東勢區",
+      "extra": {
+        "code": "JY03020010",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20220621"
+      }
+    },
+    {
+      "name": "元順醫事檢驗所",
+      "address": "臺中市潭子區潭興路三段６４號１樓",
+      "phone": "04-25320609",
+      "city": "臺中市",
+      "district": "潭子區",
+      "extra": {
+        "code": "JY03090012",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20160411"
+      }
+    },
+    {
+      "name": "健証醫事檢驗所",
+      "address": "臺中市大里區爽文路７７０號１樓、２樓及７７２號１樓",
+      "phone": "04-24065252",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "JY03200027",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20180309"
+      }
+    },
+    {
+      "name": "台宗醫事檢驗所",
+      "address": "臺中市中區三民路二段５９號１樓",
+      "phone": "04-22223216",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "JY03220010",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20220614"
+      }
+    },
+    {
+      "name": "世醫醫事檢驗所",
+      "address": "臺中市西區館前路５５號２樓之３",
+      "phone": "04-23282697",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "JY03240021",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20140221"
+      }
+    },
+    {
+      "name": "信品醫事檢驗所",
+      "address": "臺中市西區臺灣大道二段１８６號１６樓之１",
+      "phone": "04-23014233",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "JY03240030",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20150907"
+      }
+    },
+    {
+      "name": "芳鄰醫事檢驗所",
+      "address": "臺中市南區平和里五權南路４０２號",
+      "phone": "04-22653600",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "JY03250027",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20120719"
+      }
+    },
+    {
+      "name": "芮弗士醫事檢驗所",
+      "address": "臺中市西屯區工業區七路１５號３樓",
+      "phone": "04-23509091",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "JY03270074",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20260112"
+      }
+    },
+    {
+      "name": "賽亞健康醫事檢驗所",
+      "address": "臺中市南屯區文心路一段８２號１樓、２樓",
+      "phone": "04-24719977",
+      "city": "臺中市",
+      "district": "南屯區",
+      "extra": {
+        "code": "JY03280025",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20160121"
+      }
+    },
+    {
+      "name": "康平醫事檢驗所",
+      "address": "臺中市北屯區崇德路２段４３７號１樓",
+      "phone": "04-22477811",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "JY03290012",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20120702"
+      }
+    },
+    {
+      "name": "佳葳醫事檢驗所",
+      "address": "臺中市北屯區中清路二段１０號１樓",
+      "phone": "04-22955729",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "JY03290021",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20240508"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "臺中市北屯區文心路四段６１９號１樓、夾層、２樓、３樓、４樓",
+      "phone": "04-23135120",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "JY03290030",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20250616"
+      }
+    },
+    {
+      "name": "登全醫事檢驗所",
+      "address": "臺中市西屯區寧夏路１９９號２樓",
+      "phone": "04-23169955",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "JY17060013",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20100315"
+      }
+    },
+    {
+      "name": "貝爾醫事檢驗所",
+      "address": "南投縣南投市彰南路２段２７號",
+      "phone": "049-2246459",
+      "city": "南投縣",
+      "district": "南投市",
+      "extra": {
+        "code": "JY38010013",
+        "group": "3",
+        "contractType": "9",
+        "rawStart": "20090522"
+      }
+    },
+    {
+      "name": "仁愛醫事檢驗所",
+      "address": "臺南市東區龍山里東門路二段２２０號",
+      "phone": "06-2673209",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "9421010030",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19961204"
+      }
+    },
+    {
+      "name": "勝安醫事檢驗所",
+      "address": "臺南市南區新興里新興路１８８號",
+      "phone": "06-2619736",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "9421020054",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "民眾醫事檢驗所",
+      "address": "臺南市中西區文賢里文賢路２３５號",
+      "phone": "06-2583233",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "9421030014",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "南海醫事檢驗所",
+      "address": "臺南市北區公園南路３３６號",
+      "phone": "06-2281115",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "9421040261",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19971217"
+      }
+    },
+    {
+      "name": "陽明醫事檢驗所",
+      "address": "臺南市北區東興里東豐路４９４號",
+      "phone": "06-2084560",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "9421041311",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20030605"
+      }
+    },
+    {
+      "name": "東海醫事檢驗所",
+      "address": "臺南市中西區赤崁里忠義路二段２４６號１樓",
+      "phone": "06-2268133",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "9421050052",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "遠東醫事檢驗所",
+      "address": "臺南市中西區民權路一段２５６號",
+      "phone": "06-2224432",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "9421050061",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "慶和醫事檢驗所",
+      "address": "臺南市中西區銀同里友愛東街３８號",
+      "phone": "06-2265585",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "9421051415",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20020201"
+      }
+    },
+    {
+      "name": "和順醫事檢驗所",
+      "address": "臺南市安南區州北里安和路５段１１７號",
+      "phone": "06-3565197",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "9421060012",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19961101"
+      }
+    },
+    {
+      "name": "靜平醫事檢驗所",
+      "address": "嘉義市東區公明路２５９號",
+      "phone": "05-2169955",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "9422010034",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "國泰醫事檢驗所",
+      "address": "嘉義市東區吳鳳北路２４７號",
+      "phone": "05-2275318",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "9422010043",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "祐健醫事檢驗所",
+      "address": "嘉義市東區民族路２６８巷７號１、２樓",
+      "phone": "05-2256977",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "9422010383",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19980731"
+      }
+    },
+    {
+      "name": "杏林醫事檢驗所",
+      "address": "嘉義市西區新榮路１５１號１樓",
+      "phone": "05-2167881",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "9422021439",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20021024"
+      }
+    },
+    {
+      "name": "展望醫事檢驗所",
+      "address": "嘉義市西區仁愛路３４７號４樓８",
+      "phone": "05-2235142",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "9422021644",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20071101"
+      }
+    },
+    {
+      "name": "杏昌檢驗所",
+      "address": "雲林縣斗南鎮南昌路５６號",
+      "phone": "05-5961988",
+      "city": "雲林縣",
+      "district": "斗南鎮",
+      "extra": {
+        "code": "9439020022",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "永安醫事檢驗所",
+      "address": "雲林縣虎尾鎮福民路７５號",
+      "phone": "05-6333169",
+      "city": "雲林縣",
+      "district": "虎尾鎮",
+      "extra": {
+        "code": "9439031132",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20010615"
+      }
+    },
+    {
+      "name": "郭醫事檢驗所",
+      "address": "雲林縣虎尾鎮光復路４４６號",
+      "phone": "05-6333246",
+      "city": "雲林縣",
+      "district": "虎尾鎮",
+      "extra": {
+        "code": "9439031178",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20040831"
+      }
+    },
+    {
+      "name": "永成醫事檢驗所",
+      "address": "雲林縣西螺鎮漢光里西興南路９２號",
+      "phone": "05-5868463",
+      "city": "雲林縣",
+      "district": "西螺鎮",
+      "extra": {
+        "code": "9439040015",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "健康醫事檢驗所",
+      "address": "雲林縣西螺鎮公正路１３９號",
+      "phone": "05-5875696",
+      "city": "雲林縣",
+      "district": "西螺鎮",
+      "extra": {
+        "code": "9439041147",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20040119"
+      }
+    },
+    {
+      "name": "元利醫事檢驗所",
+      "address": "雲林縣北港鎮大同里大同路１２６號",
+      "phone": "05-7820926",
+      "city": "雲林縣",
+      "district": "北港鎮",
+      "extra": {
+        "code": "9439060026",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "全民醫事檢驗所",
+      "address": "雲林縣北港鎮樹腳里大同路６１９號",
+      "phone": "05-7826969",
+      "city": "雲林縣",
+      "district": "北港鎮",
+      "extra": {
+        "code": "9439060053",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19961101"
+      }
+    },
+    {
+      "name": "林醫事檢驗所",
+      "address": "雲林縣莿桐鄉莿桐村中山路２３６–２號",
+      "phone": "05-5847011",
+      "city": "雲林縣",
+      "district": "莿桐鄉",
+      "extra": {
+        "code": "9439090015",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "中信醫事檢驗所",
+      "address": "雲林縣褒忠鄉中勝村中正路６４６之２號",
+      "phone": "05-6975009",
+      "city": "雲林縣",
+      "district": "褒忠鄉",
+      "extra": {
+        "code": "9439150016",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19960415"
+      }
+    },
+    {
+      "name": "達慶醫事檢驗所",
+      "address": "嘉義縣梅山鄉梅北村中山路３８１號",
+      "phone": "05-2622388",
+      "city": "嘉義縣",
+      "district": "梅山鄉",
+      "extra": {
+        "code": "9440150013",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "現代醫事檢驗所",
+      "address": "臺南市新營區民權里中山路２３６號１、２樓及６２－２號１樓",
+      "phone": "06-6332100",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "9441010045",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "第一醫事檢驗所",
+      "address": "臺南市新營區永生里康樂街６３之１",
+      "phone": "06-6322604",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "9441010054",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20030701"
+      }
+    },
+    {
+      "name": "新國泰醫事檢驗所",
+      "address": "臺南市新營區民權里三民路１０４–３號",
+      "phone": "06-6334716",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "9441010063",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "大統醫事檢驗所",
+      "address": "臺南市新營區中營里中山路９６–１號",
+      "phone": "06-6333850",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "9441010072",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "19951120"
+      }
+    },
+    {
+      "name": "宏恩醫事檢驗所",
+      "address": "臺南市新營區隋唐街２９３號",
+      "phone": "06-6566050",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "9441011168",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20071220"
+      }
+    },
+    {
+      "name": "和泰醫事檢驗所",
+      "address": "臺南市永康區大灣路８６８號１、２樓",
+      "phone": "06-2731536",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "code": "9441311109",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20000706"
+      }
+    },
+    {
+      "name": "新化醫事檢驗所",
+      "address": "臺南市新化區武安里中山路２８７號１、２樓",
+      "phone": "06-5904788",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "code": "JY05060021",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20230228"
+      }
+    },
+    {
+      "name": "向陽醫事檢驗所",
+      "address": "臺南市東區東安里東門路２段８３號１－２樓",
+      "phone": "06-2903509",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY05320022",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20160219"
+      }
+    },
+    {
+      "name": "先見基因檢驗所",
+      "address": "臺南市東區和平里東門路３段２５３號５樓之４",
+      "phone": "06-2695829",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY05320031",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20220708"
+      }
+    },
+    {
+      "name": "寶健醫事檢驗所",
+      "address": "臺南市北區北成路２９號１樓",
+      "phone": "06-2815562",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY05350011",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20111128"
+      }
+    },
+    {
+      "name": "新南海醫事檢驗所",
+      "address": "臺南市北區東興里小東路２３５號１－２樓",
+      "phone": "06-2096589",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY05350020",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20140721"
+      }
+    },
+    {
+      "name": "尚捷醫事檢驗所",
+      "address": "臺南市北區海安路三段２４７號１至３樓",
+      "phone": "06-2505055",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY05350039",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20220101"
+      }
+    },
+    {
+      "name": "亞洲醫事檢驗所",
+      "address": "臺南市東區北門路１段２２號１樓",
+      "phone": "06-2270905",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY21010012",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20100408"
+      }
+    },
+    {
+      "name": "眾民醫事檢驗所",
+      "address": "臺南市南區金華路２段２４８號１樓",
+      "phone": "06-2643335",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "JY21020018",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20100101"
+      }
+    },
+    {
+      "name": "豐生醫事檢驗所",
+      "address": "臺南市中西區南門路２３３之１號１樓",
+      "phone": "06-2133611",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "JY21050018",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20081217"
+      }
+    },
+    {
+      "name": "成功醫事檢驗所",
+      "address": "臺南市中西區中山路１９１號１樓",
+      "phone": "06-2203365",
+      "city": "臺南市",
+      "district": "中西區",
+      "extra": {
+        "code": "JY21080014",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20090803"
+      }
+    },
+    {
+      "name": "新台大醫事檢驗所",
+      "address": "嘉義市東區中山路２１５號１樓",
+      "phone": "05-2251437",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "JY22010014",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20081209"
+      }
+    },
+    {
+      "name": "慶鴻醫事檢驗所",
+      "address": "雲林縣麥寮鄉中山路１３８號",
+      "phone": "05-6938489",
+      "city": "雲林縣",
+      "district": "麥寮鄉",
+      "extra": {
+        "code": "JY39130014",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20091001"
+      }
+    },
+    {
+      "name": "德育醫事檢驗所",
+      "address": "嘉義縣新港鄉宮前村中山路１１３號",
+      "phone": "05-3746695",
+      "city": "嘉義縣",
+      "district": "新港鄉",
+      "extra": {
+        "code": "JY40060014",
+        "group": "4",
+        "contractType": "9",
+        "rawStart": "20150826"
+      }
+    },
+    {
+      "name": "大統醫事檢驗所",
+      "address": "高雄市鹽埕區田單街３６號",
+      "phone": "07-5510044",
+      "city": "高雄市",
+      "district": "鹽埕區",
+      "extra": {
+        "code": "9402010029",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "立人醫事檢驗所",
+      "address": "高雄市三民區信國路１號１－４樓",
+      "phone": "07-3890011",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "9402050176",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19961101"
+      }
+    },
+    {
+      "name": "慈惠醫事檢驗所",
+      "address": "高雄市三民區正忠路６７號１、２、５樓",
+      "phone": "07-3870760",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "9402050185",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19961101"
+      }
+    },
+    {
+      "name": "忠孝醫事檢驗所",
+      "address": "高雄市三民區修武街１７號一樓",
+      "phone": "07-3907508",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "9402050934",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19980919"
+      }
+    },
+    {
+      "name": "和醫醫事檢驗所",
+      "address": "高雄市三民區昌裕街３－４號１樓",
+      "phone": "07-3163951",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "9402050952",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20020129"
+      }
+    },
+    {
+      "name": "忠台醫事檢驗所",
+      "address": "高雄市苓雅區興中一路３５３號",
+      "phone": "07-3348882",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "9402080094",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19981001"
+      }
+    },
+    {
+      "name": "中一醫事檢驗所",
+      "address": "高雄市鳳山區鳳松路29巷6號",
+      "phone": "07-7422688",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "extra": {
+        "code": "9442010030",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "中心醫事檢驗所",
+      "address": "高雄市鳳山區經武路２２號",
+      "phone": "07-7479171",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "extra": {
+        "code": "9442012230",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20070410"
+      }
+    },
+    {
+      "name": "國仁醫事檢驗所",
+      "address": "高雄市橋頭區成功路110.112號",
+      "phone": "07-6113841",
+      "city": "高雄市",
+      "district": "橋頭區",
+      "extra": {
+        "code": "9442110124",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20010530"
+      }
+    },
+    {
+      "name": "國際醫事檢驗所",
+      "address": "高雄市路竹區忠孝路２０號",
+      "phone": "07-6972875",
+      "city": "高雄市",
+      "district": "路竹區",
+      "extra": {
+        "code": "9442150011",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "三民醫事檢驗所",
+      "address": "屏東縣屏東市福建路２９號",
+      "phone": "08-7320139",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "9443010329",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "龍安醫事檢驗所",
+      "address": "屏東縣屏東市濟南街８－８號",
+      "phone": "08-7374348",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "9443010767",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "中山醫事檢驗所",
+      "address": "屏東縣屏東市平和里福建路６３之一號",
+      "phone": "08-7321521",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "9443011826",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20010611"
+      }
+    },
+    {
+      "name": "潮州醫事檢驗所",
+      "address": "屏東縣潮州鎮新生路２－１號",
+      "phone": "08-7882526",
+      "city": "屏東縣",
+      "district": "潮州鎮",
+      "extra": {
+        "code": "9443021484",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20050824"
+      }
+    },
+    {
+      "name": "標準醫事檢驗所",
+      "address": "屏東縣東港鎮中山路１００－１號",
+      "phone": "08-8323227",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "extra": {
+        "code": "9443030063",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "19951001"
+      }
+    },
+    {
+      "name": "大和醫事檢驗所",
+      "address": "屏東縣東港鎮新勝里中山路４２號",
+      "phone": "08-8325669",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "extra": {
+        "code": "9443031195",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20010104"
+      }
+    },
+    {
+      "name": "全民醫事檢驗所",
+      "address": "屏東縣萬丹鄉寶厝村萬新路１４９３號",
+      "phone": "08-7777406",
+      "city": "屏東縣",
+      "district": "萬丹鄉",
+      "extra": {
+        "code": "9443050145",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20201005"
+      }
+    },
+    {
+      "name": "大正醫事檢驗所",
+      "address": "高雄市鼓山區中華一路３００號",
+      "phone": "07-5526769",
+      "city": "高雄市",
+      "district": "鼓山區",
+      "extra": {
+        "code": "JY02020012",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20081225"
+      }
+    },
+    {
+      "name": "優品醫事檢驗所",
+      "address": "高雄市三民區同盟三路８５８、８６０號",
+      "phone": "07-3822690",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "JY02050032",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20101026"
+      }
+    },
+    {
+      "name": "賽亞健康醫事檢驗所",
+      "address": "高雄市鳳山區自由路１２號２樓",
+      "phone": "07-7195058",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "extra": {
+        "code": "JY07010029",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20190115"
+      }
+    },
+    {
+      "name": "中原醫事檢驗所",
+      "address": "高雄市岡山區仁壽路６２－３號１樓",
+      "phone": "07-6265544",
+      "city": "高雄市",
+      "district": "岡山區",
+      "extra": {
+        "code": "JY07020016",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20180227"
+      }
+    },
+    {
+      "name": "祥泰醫事檢驗所",
+      "address": "高雄市岡山區大仁北路４０３號１－４樓",
+      "phone": "07-6211669",
+      "city": "高雄市",
+      "district": "岡山區",
+      "extra": {
+        "code": "JY07020034",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20260708"
+      }
+    },
+    {
+      "name": "路竹長庚醫事檢驗所",
+      "address": "高雄市路竹區忠孝路３３號１樓",
+      "phone": "07-6961357",
+      "city": "高雄市",
+      "district": "路竹區",
+      "extra": {
+        "code": "JY07150019",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20160510"
+      }
+    },
+    {
+      "name": "仁愛醫事檢驗所",
+      "address": "高雄市茄萣區茄萣路二段１７２號",
+      "phone": "07-6903609",
+      "city": "高雄市",
+      "district": "茄萣區",
+      "extra": {
+        "code": "JY07170011",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20110709"
+      }
+    },
+    {
+      "name": "晴天醫事檢驗所",
+      "address": "高雄市左營區文川路４９號１樓",
+      "phone": "07-3591760",
+      "city": "高雄市",
+      "district": "左營區",
+      "extra": {
+        "code": "JY07300046",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20181217"
+      }
+    },
+    {
+      "name": "晴美醫事檢驗所",
+      "address": "高雄市左營區自由四路３６１號１．２．３樓",
+      "phone": "07-3456903",
+      "city": "高雄市",
+      "district": "左營區",
+      "extra": {
+        "code": "JY07300082",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20211108"
+      }
+    },
+    {
+      "name": "醫捷醫事檢驗所",
+      "address": "高雄市楠梓區興楠路５５號１－５樓",
+      "phone": "07-3522622",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "extra": {
+        "code": "JY07310033",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20201222"
+      }
+    },
+    {
+      "name": "聯興醫事檢驗所",
+      "address": "高雄市前金區七賢二路３３０號１－４樓",
+      "phone": "07-2852352",
+      "city": "高雄市",
+      "district": "前金區",
+      "extra": {
+        "code": "JY07340013",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20110701"
+      }
+    },
+    {
+      "name": "聯合醫事檢驗所",
+      "address": "高雄市苓雅區成功一路２１２號１－５樓",
+      "phone": "07-2693130",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "JY07350064",
+        "group": "5",
+        "contractType": "9",
+        "rawStart": "20231225"
+      }
+    },
+    {
+      "name": "中華醫事檢驗所",
+      "address": "花蓮縣花蓮市中華路２５１之１號",
+      "phone": "03-8357478",
+      "city": "花蓮縣",
+      "district": "花蓮市",
+      "extra": {
+        "code": "9445010014",
+        "group": "6",
+        "contractType": "9",
+        "rawStart": "20000615"
+      }
+    },
+    {
+      "name": "聯合醫學檢驗所",
+      "address": "花蓮縣花蓮市中華路３７３之７、３７３之８號",
+      "phone": "03-8336795",
+      "city": "花蓮縣",
+      "district": "花蓮市",
+      "extra": {
+        "code": "9445010032",
+        "group": "6",
+        "contractType": "9",
+        "rawStart": "19970601"
+      }
+    },
+    {
+      "name": "政芳醫事檢驗所",
+      "address": "花蓮縣玉里鎮中城里中興街１４號",
+      "phone": "03-8882683",
+      "city": "花蓮縣",
+      "district": "玉里鎮",
+      "extra": {
+        "code": "9445031059",
+        "group": "6",
+        "contractType": "9",
+        "rawStart": "20030407"
+      }
+    },
+    {
+      "name": "大統醫事檢驗所",
+      "address": "臺東縣臺東市民族里更生路２４９號",
+      "phone": "089-339181",
+      "city": "臺東縣",
+      "district": "臺東市",
+      "extra": {
+        "code": "9446011391",
+        "group": "6",
+        "contractType": "9",
+        "rawStart": "20010619"
+      }
+    }
+  ]
+}

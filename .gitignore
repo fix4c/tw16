@@ -76,3 +76,7 @@ data/institutions/_preview/
 !/raw/pharmacy/
 /raw/pharmacy/*
 !/raw/pharmacy/pharmacy-35_2.csv
+
+!/raw/medical-tech/
+/raw/medical-tech/*
+!/raw/medical-tech/inspection.csv
