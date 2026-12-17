@@ -595,3 +595,41 @@ v1.0 (2026-12-17)
 ================================================================
 
 （2026-12-17 補註：Cloudflare Pages 建置命令已改為 npm run build，觸發 postbuild 清理。）
+
+----------------------------------------------------------------
+【20】v3.1 補充：Cloudflare Pages 建置命令修正
+----------------------------------------------------------------
+【發現】
+  Cloudflare Pages 預設建置命令為 `npx next build`，會直接執行
+  Next.js CLI，**不會觸發 npm lifecycle**（build → postbuild），
+  因此 scripts.prune-rsc-txt.js 從未執行。Build log 顯示
+  "Executing user command: npx next build" 即為證據。
+
+【修正】
+  到 Cloudflare Dashboard → Workers & Pages → tw16 →
+  Settings → Builds & deployments → Build command
+  把 `npx next build` 改為 `npm run build`
+
+  改完後：
+    1. package.json 的 build 與 postbuild 都會被執行
+    2. build log 應出現「> tw16@0.1.0 postbuild」那幾行
+    3. 上傳檔案數應從 17,240 降到約 2,912
+
+【驗證方式】
+  ・Build log：找 "postbuild" 與 "已移除 14330 個 RSC payload"
+  ・線上：about.txt / clinics.txt / institutions/.../xxx.txt 皆 404
+  ・線上：ads.txt / robots.txt / 首頁 / sitemap.xml 皆 200
+  ・next/link 導航：Network 可能出現 .txt 404，但頁面能正常切換
+    （fallback 到 hard navigation 屬可接受結果）
+
+【觸發重新部署】
+  git push 一個無害 commit（如對 _docs 加一行註記），
+  或 Cloudflare Dashboard → Deployments → Retry。
+
+變更記錄 v3.1 (2026-12-17)
+  - 發現 Cloudflare 建置命令為 npx next build
+  - 已改為 npm run build
+  - 觸發重新部署（commit a15bb26）
+  - 待驗證：postbuild 是否執行、檔案數是否降至 ~2,912
+
+----------------------------------------------------------------
