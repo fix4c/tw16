@@ -633,3 +633,31 @@ v1.0 (2026-12-17)
   - 待驗證：postbuild 是否執行、檔案數是否降至 ~2,912
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【21】v3.2 補充：build script 串接清理（繞過 postbuild）
+----------------------------------------------------------------
+【發現】
+  Cloudflare Pages 即使 Build command 設為 npm run build，
+  仍不觸發 postbuild lifecycle hook（原因待查，可能是
+  Cloudflare 的建置環境不執行 npm 的 pre/post 鉤子）。
+
+【解法（已實施，commit d05e18c）】
+  修改 package.json：
+    "build": "next build && node scripts/prune-rsc-txt.js"
+  移除 postbuild。
+  Build command 保持 npm run build。
+  清理邏輯直接串接在 build script 中，不再依賴 lifecycle。
+
+【驗證重點】
+  ・Build log 應出現 "已移除 143XX 個 RSC payload .txt"
+  ・Uploading 最終數應為約 2,900（原 17,240）
+  ・線上 RSC .txt 全部 404
+  ・ads.txt / robots.txt / 首頁 / sitemap 皆 200
+
+變更記錄 v3.2 (2026-12-17)
+  - build script 改為 next build && node prune（commit d05e18c）
+  - 移除 postbuild（避免依賴 npm lifecycle）
+  - 待驗證：雲端建置是否成功清理
+
+----------------------------------------------------------------
