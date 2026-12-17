@@ -1,0 +1,3907 @@
+{
+  "category": "mental-rehab",
+  "updatedAt": "2026-12-17T05:30:45.936Z",
+  "count": 300,
+  "institutions": [
+    {
+      "name": "衛生福利部基隆醫院附設社區復健中心",
+      "address": "基隆市信義區信一路１２４號１樓",
+      "phone": "02-24292525",
+      "city": "基隆市",
+      "district": "信義區",
+      "extra": {
+        "code": "8111070518",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20060427"
+      }
+    },
+    {
+      "name": "社團法人新北市康復之友協會附設心橋工作坊",
+      "address": "新北市板橋區文化路２段５４８巷３１號１樓",
+      "phone": "02-22557504",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8331010512",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050502"
+      }
+    },
+    {
+      "name": "社團法人新北市康復之友協會附設新莊工作坊",
+      "address": "新北市新莊區景德路２５６、２５８號１、２樓",
+      "phone": "02-22084545",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8331060512",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050418"
+      }
+    },
+    {
+      "name": "宜蘭縣康復之友協會附設社區復健中心",
+      "address": "宜蘭縣羅東鎮樹人路２５號",
+      "phone": "03-9543349",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "8334020510",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20040608"
+      }
+    },
+    {
+      "name": "私立佳安康復之家",
+      "address": "臺北市松山區南京東路５段１６２．１６４號３樓１６４號３樓－１",
+      "phone": "02-27671108",
+      "city": "臺北市",
+      "district": "松山區",
+      "extra": {
+        "code": "8401010583",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20090206"
+      }
+    },
+    {
+      "name": "私立真宸康復之家",
+      "address": "臺北市松山區南京東路５段３９９號４樓",
+      "phone": "02-27458668",
+      "city": "臺北市",
+      "district": "松山區",
+      "extra": {
+        "code": "8401010659",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250214"
+      }
+    },
+    {
+      "name": "私立瑞安康復之家",
+      "address": "臺北市大安區和平東路２段６２巷２號１樓",
+      "phone": "02-27360013",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "8401020655",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20151202"
+      }
+    },
+    {
+      "name": "私立圓心康復之家",
+      "address": "臺北市大安區羅斯福路２段７５號７樓",
+      "phone": "02-23632811",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "8401020691",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200109"
+      }
+    },
+    {
+      "name": "私立如意康復之家",
+      "address": "臺北市大安區和平東路２段６２巷２－２號３樓",
+      "phone": "02-27358753",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "8401020708",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20241105"
+      }
+    },
+    {
+      "name": "私立安如康復之家",
+      "address": "臺北市大安區和平東路２段６２巷２－１號２樓",
+      "phone": "02-27325455",
+      "city": "臺北市",
+      "district": "大安區",
+      "extra": {
+        "code": "8401020717",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250411"
+      }
+    },
+    {
+      "name": "私立崇生康復之家",
+      "address": "臺北市大同區重慶北路２段１８８號３樓",
+      "phone": "02-25538802",
+      "city": "臺北市",
+      "district": "大同區",
+      "extra": {
+        "code": "8401090577",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20190121"
+      }
+    },
+    {
+      "name": "私立三原色康復之家",
+      "address": "臺北市大同區寧夏路３２號２樓",
+      "phone": "02-25501123",
+      "city": "臺北市",
+      "district": "大同區",
+      "extra": {
+        "code": "8401090586",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200813"
+      }
+    },
+    {
+      "name": "私立長德康復之家",
+      "address": "臺北市中山區民生西路１６號２樓",
+      "phone": "02-25110568",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100532",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20060823"
+      }
+    },
+    {
+      "name": "私立采虹康復之家",
+      "address": "臺北市中山區建國北路３段４２號１２樓",
+      "phone": "02-25066716",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100569",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20070312"
+      }
+    },
+    {
+      "name": "私立双連康復之家",
+      "address": "臺北市中山區民權東路１段６７號４樓",
+      "phone": "02-25958522",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100578",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20070623"
+      }
+    },
+    {
+      "name": "私立中華康復之家",
+      "address": "臺北市中山區林森北路５６１號４樓之１至之９",
+      "phone": "02-25872006",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100676",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20120501"
+      }
+    },
+    {
+      "name": "私立永芯康復之家",
+      "address": "臺北市中山區長安東路１段６３號５樓",
+      "phone": "02-25675927",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100701",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150730"
+      }
+    },
+    {
+      "name": "私立南港康復之家",
+      "address": "臺北市中山區長安東路１段６３號３樓",
+      "phone": "02-25216122",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100729",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20160601"
+      }
+    },
+    {
+      "name": "私立涵宇康復之家",
+      "address": "臺北市中山區林森北路５６１號３樓",
+      "phone": "02-25933003",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100747",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20160921"
+      }
+    },
+    {
+      "name": "私立賀健康復之家",
+      "address": "臺北市中山區吉林路２０號５、６樓",
+      "phone": "02-21001015",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100756",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200812"
+      }
+    },
+    {
+      "name": "私立樂恬康復之家",
+      "address": "臺北市中山區長安東路１段６３號６樓",
+      "phone": "02-25682926",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100774",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20210730"
+      }
+    },
+    {
+      "name": "私立賀勝康復之家",
+      "address": "臺北市中山區吉林路２０號３－４樓",
+      "phone": "02-21006396",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100809",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20241016"
+      }
+    },
+    {
+      "name": "私立德耘康復之家",
+      "address": "臺北市中山區林森北路６０９號７樓",
+      "phone": "02-25350711",
+      "city": "臺北市",
+      "district": "中山區",
+      "extra": {
+        "code": "8401100827",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260318"
+      }
+    },
+    {
+      "name": "私立吉田康復之家",
+      "address": "臺北市內湖區民權東路６段９０巷１８號５樓",
+      "phone": "02-27941418",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "8401110574",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20190523"
+      }
+    },
+    {
+      "name": "私立好康康復之家",
+      "address": "臺北市內湖區安康路４７０號２樓、４７４號２樓",
+      "phone": "02-26306383",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "8401110583",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20230505"
+      }
+    },
+    {
+      "name": "私立德瑞康復之家",
+      "address": "臺北市南港區成福路２３５號１－２樓",
+      "phone": "02-27889390",
+      "city": "臺北市",
+      "district": "南港區",
+      "extra": {
+        "code": "8401120605",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20130603"
+      }
+    },
+    {
+      "name": "私立詠康康復之家",
+      "address": "臺北市士林區重慶北路４段６８號１－４樓",
+      "phone": "02-28150026",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150685",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150730"
+      }
+    },
+    {
+      "name": "私立佑昇康復之家",
+      "address": "臺北市士林區重慶北路４段１３０號",
+      "phone": "02-28118099",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150701",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20170605"
+      }
+    },
+    {
+      "name": "私立慈誠康復之家",
+      "address": "臺北市士林區中山北路６段２９０巷４３號１、２樓",
+      "phone": "02-28378580",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150747",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200601"
+      }
+    },
+    {
+      "name": "私立舒心康復之家",
+      "address": "臺北市士林區德行東路１０９巷１０４號３樓、４樓",
+      "phone": "02-27949600",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150765",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20240206"
+      }
+    },
+    {
+      "name": "私立芯苑康復之家",
+      "address": "臺北市士林區德行東路１０９巷１０４號６樓、７樓",
+      "phone": "02-28314473",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150792",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20240613"
+      }
+    },
+    {
+      "name": "私立天母康復之家",
+      "address": "臺北市士林區德行東路１０９巷１０４號５樓",
+      "phone": "02-28318547",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150809",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250526"
+      }
+    },
+    {
+      "name": "私立佳樺康復之家",
+      "address": "臺北市士林區中山北路６段２４６號、２４８號６樓",
+      "phone": "02-28356177",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8401150827",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260824"
+      }
+    },
+    {
+      "name": "私立奇岩康復之家",
+      "address": "臺北市北投區奇岩路１０５號",
+      "phone": "02-28913688",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160574",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20040128"
+      }
+    },
+    {
+      "name": "私立承宏康復之家",
+      "address": "臺北市北投區崗山路２６之１號１－３樓",
+      "phone": "02-28953368",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160681",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20110408"
+      }
+    },
+    {
+      "name": "私立禾康康復之家",
+      "address": "臺北市北投區公舘路４３３號２、３樓",
+      "phone": "02-28235296",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160734",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20191230"
+      }
+    },
+    {
+      "name": "私立翔宇康復之家",
+      "address": "臺北市北投區公館路４３３號４－５樓",
+      "phone": "02-28270288",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160752",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20230208"
+      }
+    },
+    {
+      "name": "私立承安康復之家",
+      "address": "臺北市北投區溫泉路１８－１、１８－２號１至４樓",
+      "phone": "02-28961316",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160761",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20240507"
+      }
+    },
+    {
+      "name": "私立演慈康復之家",
+      "address": "臺北市北投區復興４路９３號１、２樓",
+      "phone": "02-28913688",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160770",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20251230"
+      }
+    },
+    {
+      "name": "私立協和康復之家",
+      "address": "臺北市北投區行義路１１４巷２號",
+      "phone": "02-28732281",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8401160789",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260311"
+      }
+    },
+    {
+      "name": "私立永青康復之家",
+      "address": "臺北市信義區吳興街２８４巷７７號",
+      "phone": "02-27387378",
+      "city": "臺北市",
+      "district": "信義區",
+      "extra": {
+        "code": "8401170543",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250918"
+      }
+    },
+    {
+      "name": "私立恩心社區復健中心",
+      "address": "臺北市中正區南海路１１２巷１１號１樓",
+      "phone": "02-23324238",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180567",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20070803"
+      }
+    },
+    {
+      "name": "私立德安康復之家",
+      "address": "臺北市中正區南海路１１２巷１１號４、５樓",
+      "phone": "02-23327955",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180594",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20110301"
+      }
+    },
+    {
+      "name": "私立源芃康復之家",
+      "address": "臺北市中正區漢口街１段１１０號３樓之１",
+      "phone": "02-23123106",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180656",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200305"
+      }
+    },
+    {
+      "name": "私立南海康復之家",
+      "address": "臺北市中正區南海路１１２巷１１號２－３樓",
+      "phone": "02-23328498",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180665",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250714"
+      }
+    },
+    {
+      "name": "私立平安康復之家",
+      "address": "臺北市中正區汀州路３段５６號３樓",
+      "phone": "02-25623885",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180674",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250827"
+      }
+    },
+    {
+      "name": "私立長安康復之家",
+      "address": "臺北市中正區汀洲路３段５６號４樓",
+      "phone": "02-25239989",
+      "city": "臺北市",
+      "district": "中正區",
+      "extra": {
+        "code": "8401180683",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250908"
+      }
+    },
+    {
+      "name": "私立康怡康復之家",
+      "address": "臺北市萬華區西園路２段２４３之５號１至４樓",
+      "phone": "02-23397817",
+      "city": "臺北市",
+      "district": "萬華區",
+      "extra": {
+        "code": "8401190652",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20210108"
+      }
+    },
+    {
+      "name": "私立青松康復之家",
+      "address": "臺北市文山區景文街９７號２樓",
+      "phone": "02-29303106",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8401200831",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150601"
+      }
+    },
+    {
+      "name": "私立均怡康復之家",
+      "address": "臺北市文山區萬利街７１號２－４樓",
+      "phone": "02-22390839",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8401200840",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150807"
+      }
+    },
+    {
+      "name": "私立木柵康復之家",
+      "address": "臺北市文山區木柵路４段１５９巷２之９號１樓、２之１０號１樓",
+      "phone": "02-82300469",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8401200859",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20180625"
+      }
+    },
+    {
+      "name": "私立莛苑康復之家",
+      "address": "臺北市文山區萬和街６號１０樓",
+      "phone": "02-82301671",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8401200868",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20191223"
+      }
+    },
+    {
+      "name": "私立長育康復之家",
+      "address": "臺北市文山區景文街４２號４樓",
+      "phone": "02-25316230",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8401200877",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250408"
+      }
+    },
+    {
+      "name": "暘基康復之家",
+      "address": "基隆市信義區深美街１７８、１８０、１８２、１８６號１樓",
+      "phone": "02-24667760",
+      "city": "基隆市",
+      "district": "信義區",
+      "extra": {
+        "code": "8411070023",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20180806"
+      }
+    },
+    {
+      "name": "永吉康復之家",
+      "address": "新北市板橋區中山路１段２號４樓－２",
+      "phone": "02-89522801",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011057",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20120816"
+      }
+    },
+    {
+      "name": "祐成康復之家",
+      "address": "新北市板橋區重慶路重慶路２６０號８樓至９樓、２６２號９樓",
+      "phone": "02-29529550",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011066",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150205"
+      }
+    },
+    {
+      "name": "湳雅康復之家",
+      "address": "新北市板橋區館前西路２０７號４樓、４樓之１",
+      "phone": "02-29600050",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011093",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20160428"
+      }
+    },
+    {
+      "name": "私立全安康復之家",
+      "address": "新北市板橋區東門街３４號３樓及３６號２—５樓",
+      "phone": "02-29606077",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011100",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20220718"
+      }
+    },
+    {
+      "name": "立川康復之家",
+      "address": "新北市板橋區四川路２段１６巷９號６樓",
+      "phone": "02-89660237",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011119",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20221122"
+      }
+    },
+    {
+      "name": "天下康復之家",
+      "address": "新北市板橋區四川路二段１６巷９號７樓",
+      "phone": "02-89660350",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011137",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250227"
+      }
+    },
+    {
+      "name": "私立心晴康復之家",
+      "address": "新北市板橋區中山路１段２號３樓之一",
+      "phone": "02-29582108",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011146",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250627"
+      }
+    },
+    {
+      "name": "私立樂米康復之家",
+      "address": "新北市板橋區中山路１段２號４樓之１",
+      "phone": "02-29582563",
+      "city": "新北市",
+      "district": "板橋區",
+      "extra": {
+        "code": "8431011155",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250702"
+      }
+    },
+    {
+      "name": "重光康復之家",
+      "address": "新北市三重區重陽路４段１３０號７樓與１３２號７樓",
+      "phone": "02-29880098",
+      "city": "新北市",
+      "district": "三重區",
+      "extra": {
+        "code": "8431020038",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20200722"
+      }
+    },
+    {
+      "name": "重安康復之家",
+      "address": "新北市三重區重陽路４段１３０號及１３２號８樓",
+      "phone": "02-29815580",
+      "city": "新北市",
+      "district": "三重區",
+      "extra": {
+        "code": "8431020047",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20221116"
+      }
+    },
+    {
+      "name": "三重康復之家",
+      "address": "新北市三重區重陽路４段１３０號、１３２號４樓",
+      "phone": "02-29867212",
+      "city": "新北市",
+      "district": "三重區",
+      "extra": {
+        "code": "8431020065",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250811"
+      }
+    },
+    {
+      "name": "錦和康復之家",
+      "address": "新北市中和區中山路二段３１５巷６號３樓、８號３樓",
+      "phone": "02-22400802",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "8431040067",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20240402"
+      }
+    },
+    {
+      "name": "安立康復之家",
+      "address": "新北市中和區中山路二段５６０號３樓",
+      "phone": "02-22265563",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "8431040076",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20240701"
+      }
+    },
+    {
+      "name": "私立中和康復之家",
+      "address": "新北市中和區中和路５９號４樓",
+      "phone": "02-82459066",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "8431040085",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260122"
+      }
+    },
+    {
+      "name": "玖久康復之家",
+      "address": "新北市中和區中正路９０９號６樓",
+      "phone": "02-22281860",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "8431040094",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260624"
+      }
+    },
+    {
+      "name": "私立新店怡園康復之家",
+      "address": "新北市新店區民權路１４５號２－３樓、１４７號３樓",
+      "phone": "02-86673167",
+      "city": "新北市",
+      "district": "新店區",
+      "extra": {
+        "code": "8431051024",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20001003"
+      }
+    },
+    {
+      "name": "禾欣康復之家",
+      "address": "新北市新店區中正路５３９之２號４樓",
+      "phone": "02-86673055",
+      "city": "新北市",
+      "district": "新店區",
+      "extra": {
+        "code": "8431051060",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20160413"
+      }
+    },
+    {
+      "name": "詠心康復之家",
+      "address": "新北市新店區中正路５４巷２０號３樓",
+      "phone": "02-89147562",
+      "city": "新北市",
+      "district": "新店區",
+      "extra": {
+        "code": "8431051088",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20221208"
+      }
+    },
+    {
+      "name": "安安康復之家",
+      "address": "新北市新店區民權路８８之３、８８之４號６樓",
+      "phone": "02-22182005",
+      "city": "新北市",
+      "district": "新店區",
+      "extra": {
+        "code": "8431051104",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250624"
+      }
+    },
+    {
+      "name": "私立佳瑩康復之家",
+      "address": "新北市新莊區中正路５５之５號",
+      "phone": "02-89935058",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060023",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20111111"
+      }
+    },
+    {
+      "name": "私立文德康復之家",
+      "address": "新北市新莊區中正路１７５之１號３樓",
+      "phone": "02-29988831",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060078",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20141110"
+      }
+    },
+    {
+      "name": "宏育康復之家",
+      "address": "新北市新莊區化成路３５４號８樓",
+      "phone": "02-29968850",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060087",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20211008"
+      }
+    },
+    {
+      "name": "禾安康復之家",
+      "address": "新北市新莊區化成路３５４號６樓",
+      "phone": "02-29946665",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060096",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20220823"
+      }
+    },
+    {
+      "name": "私立全人康復之家",
+      "address": "新北市新莊區瓊泰路９５號１－３樓",
+      "phone": "02-22031628",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060103",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20220906"
+      }
+    },
+    {
+      "name": "幸安康復之家",
+      "address": "新北市新莊區中正路５５－１號２～３樓",
+      "phone": "02-82019595",
+      "city": "新北市",
+      "district": "新莊區",
+      "extra": {
+        "code": "8431060112",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20230419"
+      }
+    },
+    {
+      "name": "喜鵲康復之家",
+      "address": "新北市樹林區保安街１段３７８號１、２樓、３８０號１、２樓",
+      "phone": "02-26757981",
+      "city": "新北市",
+      "district": "樹林區",
+      "extra": {
+        "code": "8431070038",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260817"
+      }
+    },
+    {
+      "name": "私立安溪康復之家",
+      "address": "新北市三峽區中華路１３之５號３樓",
+      "phone": "02-26711993",
+      "city": "新北市",
+      "district": "三峽區",
+      "extra": {
+        "code": "8431090585",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20230427"
+      }
+    },
+    {
+      "name": "私立永丞康復之家",
+      "address": "新北市三峽區中華路１３之５號５樓及５樓之１",
+      "phone": "02-26740789",
+      "city": "新北市",
+      "district": "三峽區",
+      "extra": {
+        "code": "8431090594",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20260630"
+      }
+    },
+    {
+      "name": "永安康復之家",
+      "address": "新北市淡水區商工路１４１號、１４３號１－２樓",
+      "phone": "02-26282175",
+      "city": "新北市",
+      "district": "淡水區",
+      "extra": {
+        "code": "8431100040",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20180327"
+      }
+    },
+    {
+      "name": "私立淡水康復之家",
+      "address": "新北市淡水區後洲子１５－３號",
+      "phone": "02-28013168",
+      "city": "新北市",
+      "district": "淡水區",
+      "extra": {
+        "code": "8431100086",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20220104"
+      }
+    },
+    {
+      "name": "私立鹽光康復之家",
+      "address": "新北市汐止區中興路１００號２樓、２樓之１",
+      "phone": "02-26418555",
+      "city": "新北市",
+      "district": "汐止區",
+      "extra": {
+        "code": "8431110037",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20150831"
+      }
+    },
+    {
+      "name": "私立汐止康復之家",
+      "address": "新北市汐止區中興路１８３巷１號２樓、３樓、４樓",
+      "phone": "02-26959798",
+      "city": "新北市",
+      "district": "汐止區",
+      "extra": {
+        "code": "8431110064",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20250402"
+      }
+    },
+    {
+      "name": "得揚工作坊",
+      "address": "新北市土城區青雲路１０-２號",
+      "phone": "02-22747021",
+      "city": "新北市",
+      "district": "土城區",
+      "extra": {
+        "code": "8431130511",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20051202"
+      }
+    },
+    {
+      "name": "慈育康復之家",
+      "address": "宜蘭縣宜蘭市農權路３段２３號",
+      "phone": "03-9362289",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "8434010043",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20160408"
+      }
+    },
+    {
+      "name": "私立金山社區復健中心",
+      "address": "宜蘭縣宜蘭市崇聖街８３－９號２樓",
+      "phone": "03-9220549",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "8434010052",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20190531"
+      }
+    },
+    {
+      "name": "柏拉圖康復之家",
+      "address": "宜蘭縣宜蘭市宜興路３段１７５－５號",
+      "phone": "03-9289976",
+      "city": "宜蘭縣",
+      "district": "宜蘭市",
+      "extra": {
+        "code": "8434010061",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20210101"
+      }
+    },
+    {
+      "name": "私立濟安康復之家",
+      "address": "宜蘭縣羅東鎮西安街４９號",
+      "phone": "03-9614589",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "8434020512",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20041208"
+      }
+    },
+    {
+      "name": "宜蘭縣私立培德社區復健中心",
+      "address": "宜蘭縣羅東鎮中山路３段４９２號３、４樓",
+      "phone": "03-9577045",
+      "city": "宜蘭縣",
+      "district": "羅東鎮",
+      "extra": {
+        "code": "8434020521",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20110314"
+      }
+    },
+    {
+      "name": "臺北市立聯合醫院心湖職能工作坊",
+      "address": "臺北市內湖區康樂街１５０號３樓",
+      "phone": "02-26349681",
+      "city": "臺北市",
+      "district": "內湖區",
+      "extra": {
+        "code": "8501110512",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050602"
+      }
+    },
+    {
+      "name": "臺北市立聯合醫院福中職能工作坊",
+      "address": "臺北市士林區福港街１５１號５樓",
+      "phone": "02-28801300",
+      "city": "臺北市",
+      "district": "士林區",
+      "extra": {
+        "code": "8501150525",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20070906"
+      }
+    },
+    {
+      "name": "三軍總醫院北投分院附設社區復健中心",
+      "address": "臺北市北投區新民路４９號",
+      "phone": "02-28914540",
+      "city": "臺北市",
+      "district": "北投區",
+      "extra": {
+        "code": "8501160512",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050513"
+      }
+    },
+    {
+      "name": "臺北市立聯合醫院文山職能工作坊",
+      "address": "臺北市文山區興隆路２段１６０號１、２樓",
+      "phone": "02-29332373",
+      "city": "臺北市",
+      "district": "文山區",
+      "extra": {
+        "code": "8501200511",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050428"
+      }
+    },
+    {
+      "name": "衛生福利部八里療養院附設中和社區復健中心",
+      "address": "新北市中和區南山路４巷３號５樓",
+      "phone": "02-22469893",
+      "city": "新北市",
+      "district": "中和區",
+      "extra": {
+        "code": "8531040514",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050215"
+      }
+    },
+    {
+      "name": "衛生福利部八里療養院附設第二所康復之家",
+      "address": "新北市八里區華富山３３號",
+      "phone": "02-26101660",
+      "city": "新北市",
+      "district": "八里區",
+      "extra": {
+        "code": "8531231033",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20050603"
+      }
+    },
+    {
+      "name": "臺北榮民總醫院員山分院附設鑄夢別苑康復之家",
+      "address": "宜蘭縣員山鄉員山路１段３２５號２、３、４樓",
+      "phone": "03-9222776",
+      "city": "宜蘭縣",
+      "district": "員山鄉",
+      "extra": {
+        "code": "8534070014",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20130802"
+      }
+    },
+    {
+      "name": "臺北榮民總醫院員山分院附設社區復健中心",
+      "address": "宜蘭縣員山鄉員山路１段３２５號１樓",
+      "phone": "03-9230051",
+      "city": "宜蘭縣",
+      "district": "員山鄉",
+      "extra": {
+        "code": "8534070023",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20190621"
+      }
+    },
+    {
+      "name": "新北市立五股康復之家（委託培靈醫療社團法人經營）",
+      "address": "新北市五股區五權路７巷８號之１，１、２樓",
+      "phone": "02-22981126",
+      "city": "新北市",
+      "district": "五股區",
+      "extra": {
+        "code": "8831150011",
+        "group": "1",
+        "contractType": "7",
+        "rawStart": "20181120"
+      }
+    },
+    {
+      "name": "向日葵康復之家",
+      "address": "新竹縣竹北市文信路203號2.3.4.樓.205號4樓",
+      "phone": "03-6570871",
+      "city": "新竹縣",
+      "district": "竹北市",
+      "extra": {
+        "code": "8133050010",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20120718"
+      }
+    },
+    {
+      "name": "八德區農會附設佳美社區復健中心",
+      "address": "桃園市八德區和平路１４４７號１樓",
+      "phone": "03-3776683",
+      "city": "桃園市",
+      "district": "八德區",
+      "extra": {
+        "code": "8332080018",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20170713"
+      }
+    },
+    {
+      "name": "八德區農會附設宏新康復之家",
+      "address": "桃園市八德區和平路１４４７號２、３樓",
+      "phone": "03-3778408",
+      "city": "桃園市",
+      "district": "八德區",
+      "extra": {
+        "code": "8332080045",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20220207"
+      }
+    },
+    {
+      "name": "心翔社區復健中心",
+      "address": "新竹市東區民權路38號2樓",
+      "phone": "03-5439721",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412010521",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20060112"
+      }
+    },
+    {
+      "name": "活力滿分社區復健中心",
+      "address": "新竹市北區林森路２７８號２樓之１、之２、之３",
+      "phone": "03-5269017",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041044",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20070621"
+      }
+    },
+    {
+      "name": "翔安康復之家",
+      "address": "新竹市北區水田里經國路二段６２號４樓",
+      "phone": "03-5358966",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041124",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20160823"
+      }
+    },
+    {
+      "name": "東禾康復之家",
+      "address": "新竹市北區東大路四段１１４、１１６號",
+      "phone": "03-5362168",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041133",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20180726"
+      }
+    },
+    {
+      "name": "私立修德康復之家",
+      "address": "新竹市北區海濱里天府路二段９８號（代表號）",
+      "phone": "03-5369764",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041151",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20200309"
+      }
+    },
+    {
+      "name": "佑心康復之家",
+      "address": "新竹市北區經國路二段６２號７樓",
+      "phone": "03-5338968",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041179",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20240201"
+      }
+    },
+    {
+      "name": "辰心康復之家",
+      "address": "新竹市北區經國路二段１０６號、１０８號、１１０號２、３、４樓",
+      "phone": "03-5336889",
+      "city": "新竹市",
+      "district": "",
+      "extra": {
+        "code": "8412041204",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250815"
+      }
+    },
+    {
+      "name": "私立竹安康復之家",
+      "address": "新竹市香山區中埔里牛埔東路１０５號",
+      "phone": "03-5306236",
+      "city": "新竹市",
+      "district": "香山區",
+      "extra": {
+        "code": "8412050034",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20130506"
+      }
+    },
+    {
+      "name": "護祐康復之家",
+      "address": "桃園市桃園區信光路88號",
+      "phone": "03-3581805",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010563",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20070502"
+      }
+    },
+    {
+      "name": "自立康復之家",
+      "address": "桃園市桃園區春日路246-1.246-2.246-3.246-4號2-5樓",
+      "phone": "03-3394609",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010607",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20091001"
+      }
+    },
+    {
+      "name": "宸荃康復之家",
+      "address": "桃園市桃園區復興路９８號４樓",
+      "phone": "03-3391829",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010616",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20111025"
+      }
+    },
+    {
+      "name": "康新康復之家",
+      "address": "桃園市桃園區春日路102號3樓1、3樓之2、102號4樓、5樓",
+      "phone": "03-3360488",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010634",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20120813"
+      }
+    },
+    {
+      "name": "佳園康復之家",
+      "address": "桃園市桃園區中山東路３２－２０號９樓之１、之２",
+      "phone": "03-3358383",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010689",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20150529"
+      }
+    },
+    {
+      "name": "宏佳康復之家",
+      "address": "桃園市桃園區復興路９６號３樓",
+      "phone": "03-3369901",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010698",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20160119"
+      }
+    },
+    {
+      "name": "蜂巢社區復健中心",
+      "address": "桃園市桃園區福昌街２２號１樓之１",
+      "phone": "03-3331561",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010723",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20181128"
+      }
+    },
+    {
+      "name": "秧風工作坊",
+      "address": "桃園市桃園區貴陽街１號、３號",
+      "phone": "03-3310603",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010732",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20200331"
+      }
+    },
+    {
+      "name": "蓮心康復之家",
+      "address": "桃園市桃園區中山東路３２－２０號６樓之一",
+      "phone": "03-3368537",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010741",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20200601"
+      }
+    },
+    {
+      "name": "樂嘉康復之家",
+      "address": "桃園市桃園區中正路６０號７樓之３",
+      "phone": "03-3353576",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010750",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20210923"
+      }
+    },
+    {
+      "name": "御賜園康復之家",
+      "address": "桃園市桃園區經國路２４２、２４２－１、２４４、２４６號５樓",
+      "phone": "03-3168180",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010769",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250627"
+      }
+    },
+    {
+      "name": "怡安康復之家",
+      "address": "桃園市桃園區文化街６５號５樓",
+      "phone": "03-3473530",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010778",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250811"
+      }
+    },
+    {
+      "name": "怡欣康復之家",
+      "address": "桃園市桃園區文化街６５號５樓之１",
+      "phone": "03-3362733",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010787",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260311"
+      }
+    },
+    {
+      "name": "星願社區復健中心",
+      "address": "桃園市桃園區國際路１段１１６９號６樓之２",
+      "phone": "03-2172288",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010796",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260330"
+      }
+    },
+    {
+      "name": "怡源康復之家",
+      "address": "桃園市桃園區國際路一段２６４號３、４、５樓",
+      "phone": "03-3661459",
+      "city": "桃園市",
+      "district": "桃園區",
+      "extra": {
+        "code": "8432010803",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260428"
+      }
+    },
+    {
+      "name": "立恩康復之家",
+      "address": "桃園市中壢區信義路五十六號",
+      "phone": "03-4353870",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "8432020514",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20050727"
+      }
+    },
+    {
+      "name": "旭祐康復之家",
+      "address": "桃園市中壢區廈門街９１號３樓",
+      "phone": "03-4688803",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "8432020532",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20171011"
+      }
+    },
+    {
+      "name": "佳欣社區復健中心",
+      "address": "桃園市中壢區新興路１０２巷１１號６樓",
+      "phone": "03-4580289",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "8432020541",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20230912"
+      }
+    },
+    {
+      "name": "忻樂社區復健中心",
+      "address": "桃園市中壢區中正路８２號５樓",
+      "phone": "03-4263799",
+      "city": "桃園市",
+      "district": "中壢區",
+      "extra": {
+        "code": "8432020550",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250820"
+      }
+    },
+    {
+      "name": "唯心康復之家",
+      "address": "桃園市大溪區民權東路二十號",
+      "phone": "03-3887465",
+      "city": "桃園市",
+      "district": "大溪區",
+      "extra": {
+        "code": "8432030510",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20040916"
+      }
+    },
+    {
+      "name": "蓮安康復之家",
+      "address": "桃園市楊梅區新農街６號３樓",
+      "phone": "03-4782000",
+      "city": "桃園市",
+      "district": "楊梅區",
+      "extra": {
+        "code": "8432040034",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20231114"
+      }
+    },
+    {
+      "name": "永恩康復之家",
+      "address": "桃園市楊梅區新農街６號５樓",
+      "phone": "03-4859268",
+      "city": "桃園市",
+      "district": "楊梅區",
+      "extra": {
+        "code": "8432040043",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20240513"
+      }
+    },
+    {
+      "name": "維沐社區復健中心",
+      "address": "桃園市龜山區自強南路２３１、２３３號１、１樓",
+      "phone": "03-3193422",
+      "city": "桃園市",
+      "district": "龜山區",
+      "extra": {
+        "code": "8432070578",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250208"
+      }
+    },
+    {
+      "name": "如中康復之家",
+      "address": "桃園市八德區介壽路二段1416、1418號",
+      "phone": "03-3683320",
+      "city": "桃園市",
+      "district": "八德區",
+      "extra": {
+        "code": "8432080538",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20070427"
+      }
+    },
+    {
+      "name": "未來康復之家",
+      "address": "桃園市八德區介壽路一段１０３３號７、８樓",
+      "phone": "03-03-3660228",
+      "city": "桃園市",
+      "district": "八德區",
+      "extra": {
+        "code": "8432080592",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20240809"
+      }
+    },
+    {
+      "name": "龍潭康復之家",
+      "address": "桃園市龍潭區中原路二段三六六巷十二號",
+      "phone": "03-4116122",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "extra": {
+        "code": "8432090516",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20050111"
+      }
+    },
+    {
+      "name": "大石門社區復健中心",
+      "address": "桃園市龍潭區中正路三坑段５７１、５７３號１樓",
+      "phone": "03-4112036",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "extra": {
+        "code": "8432090543",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260107"
+      }
+    },
+    {
+      "name": "私立荃閤康復之家",
+      "address": "桃園市龍潭區福源路１３６巷５１９弄３５號",
+      "phone": "03-4116973",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "extra": {
+        "code": "8432090552",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260512"
+      }
+    },
+    {
+      "name": "竹東康復之家",
+      "address": "新竹縣竹東鎮中豐路二段１５６號及１５８號",
+      "phone": "03-5968067",
+      "city": "新竹縣",
+      "district": "竹東鎮",
+      "extra": {
+        "code": "8433030014",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20180521"
+      }
+    },
+    {
+      "name": "承康社區復健中心",
+      "address": "新竹縣竹東鎮大林路１－２號１、２、３樓",
+      "phone": "03-5101800",
+      "city": "新竹縣",
+      "district": "竹東鎮",
+      "extra": {
+        "code": "8433030023",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20240206"
+      }
+    },
+    {
+      "name": "芳馨康復之家",
+      "address": "新竹縣竹北市嘉政二街１號４樓",
+      "phone": "03-6683489",
+      "city": "新竹縣",
+      "district": "竹北市",
+      "extra": {
+        "code": "8433050552",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20170109"
+      }
+    },
+    {
+      "name": "祥佑社區復健中心",
+      "address": "新竹縣竹北市縣政九路５６號２樓",
+      "phone": "03-5589264",
+      "city": "新竹縣",
+      "district": "竹北市",
+      "extra": {
+        "code": "8433050570",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20190718"
+      }
+    },
+    {
+      "name": "沐心社區復健中心",
+      "address": "新竹縣竹北市縣政二路１８１號２樓",
+      "phone": "03-5585985",
+      "city": "新竹縣",
+      "district": "竹北市",
+      "extra": {
+        "code": "8433050623",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20250901"
+      }
+    },
+    {
+      "name": "蒲公英康復之家",
+      "address": "新竹縣竹北市中泰路２號５、６樓",
+      "phone": "03-6560013",
+      "city": "新竹縣",
+      "district": "竹北市",
+      "extra": {
+        "code": "8433050632",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20251001"
+      }
+    },
+    {
+      "name": "仟崧家園康復之家",
+      "address": "新竹縣芎林鄉新鳳村８鄰五股林５８－１２號",
+      "phone": "03-5924515",
+      "city": "新竹縣",
+      "district": "芎林鄉",
+      "extra": {
+        "code": "8433090010",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20190322"
+      }
+    },
+    {
+      "name": "欣馨社區復健中心",
+      "address": "苗栗縣苗栗市維新里１９鄰新東街３７３─１號１─３樓",
+      "phone": "03-7362625",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010556",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20140217"
+      }
+    },
+    {
+      "name": "香草山社區復健中心",
+      "address": "苗栗縣苗栗市福麗里電台５１號１－２樓",
+      "phone": "037-322067",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010565",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20150107"
+      }
+    },
+    {
+      "name": "私立廣福居康復之家",
+      "address": "苗栗縣苗栗市北苗里２８鄰和興街５９號１至４樓",
+      "phone": "037-365176",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010574",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20151224"
+      }
+    },
+    {
+      "name": "信德社區復健中心",
+      "address": "苗栗縣苗栗市為公路４２０號１－２樓",
+      "phone": "037-279160",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010583",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20201225"
+      }
+    },
+    {
+      "name": "恩慈康復之家",
+      "address": "苗栗縣苗栗市水源里２０鄰水源２５－７號１－３樓",
+      "phone": "037-351303",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010592",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20210719"
+      }
+    },
+    {
+      "name": "福佑社區復健中心",
+      "address": "苗栗縣苗栗市建功里３２鄰縣府路１５６號１－３樓",
+      "phone": "037-366661",
+      "city": "苗栗縣",
+      "district": "苗栗市",
+      "extra": {
+        "code": "8435010618",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20220126"
+      }
+    },
+    {
+      "name": "芳苑會所社區復健中心",
+      "address": "苗栗縣苑裡鎮苑南里２鄰建國路１１－１號",
+      "phone": "037-868363",
+      "city": "苗栗縣",
+      "district": "苑裡鎮",
+      "extra": {
+        "code": "8435020025",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20130703"
+      }
+    },
+    {
+      "name": "靜宜社區復健中心",
+      "address": "苗栗縣竹南鎮大厝里環市路１段３３０號１樓",
+      "phone": "037-469833",
+      "city": "苗栗縣",
+      "district": "竹南鎮",
+      "extra": {
+        "code": "8435040616",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20201207"
+      }
+    },
+    {
+      "name": "靜安康復之家",
+      "address": "苗栗縣竹南鎮民權街３０號１－３樓",
+      "phone": "037-552088",
+      "city": "苗栗縣",
+      "district": "竹南鎮",
+      "extra": {
+        "code": "8435040625",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20210909"
+      }
+    },
+    {
+      "name": "靜心康復之家",
+      "address": "苗栗縣竹南鎮公義路２３２號１－４樓",
+      "phone": "037-622026",
+      "city": "苗栗縣",
+      "district": "竹南鎮",
+      "extra": {
+        "code": "8435040634",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20230425"
+      }
+    },
+    {
+      "name": "東涵康復之家",
+      "address": "苗栗縣頭份市信東路76號",
+      "phone": "037-688724",
+      "city": "苗栗縣",
+      "district": "頭份市",
+      "extra": {
+        "code": "8435050514",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20080421"
+      }
+    },
+    {
+      "name": "樂福康復之家",
+      "address": "苗栗縣頭份市後庄里５鄰信義路６８４、６８６號１樓",
+      "phone": "037-689369",
+      "city": "苗栗縣",
+      "district": "頭份市",
+      "extra": {
+        "code": "8435050523",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20181015"
+      }
+    },
+    {
+      "name": "永恆社區復健中心",
+      "address": "苗栗縣頭份市中正路２９１號１－２樓",
+      "phone": "037-680758",
+      "city": "苗栗縣",
+      "district": "頭份市",
+      "extra": {
+        "code": "8435050541",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260206"
+      }
+    },
+    {
+      "name": "微笑家園康復之家",
+      "address": "苗栗縣後龍鎮北龍里５鄰田心１１８－１號",
+      "phone": "037-725270",
+      "city": "苗栗縣",
+      "district": "後龍鎮",
+      "extra": {
+        "code": "8435060029",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20150707"
+      }
+    },
+    {
+      "name": "耘心元社區復健中心",
+      "address": "苗栗縣後龍鎮中華路５４－１號",
+      "phone": "037-725118",
+      "city": "苗栗縣",
+      "district": "後龍鎮",
+      "extra": {
+        "code": "8435060038",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260112"
+      }
+    },
+    {
+      "name": "頤圓康復之家",
+      "address": "苗栗縣三義鄉西湖村１７鄰伯公坑３０８號",
+      "phone": "037-872956",
+      "city": "苗栗縣",
+      "district": "三義鄉",
+      "extra": {
+        "code": "8435130035",
+        "group": "2",
+        "contractType": "7",
+        "rawStart": "20260211"
+      }
+    },
+    {
+      "name": "衛生福利部草屯療養院附設易居康復之家",
+      "address": "南投縣草屯鎮玉峰街１６號６樓、７樓",
+      "phone": "049-2550800",
+      "city": "南投縣",
+      "district": "草屯鎮",
+      "extra": {
+        "code": "8138031024",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20030109"
+      }
+    },
+    {
+      "name": "衛生福利部草屯療養院附設草屯復健中心",
+      "address": "南投縣草屯鎮玉峰街１６號５樓",
+      "phone": "049-2550800",
+      "city": "南投縣",
+      "district": "草屯鎮",
+      "extra": {
+        "code": "8138031033",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20030109"
+      }
+    },
+    {
+      "name": "維新醫療社團法人附設台中建國康復之家",
+      "address": "臺中市烏日區建國路４１１號三樓、四樓、五樓",
+      "phone": "04-23368726",
+      "city": "臺中市",
+      "district": "烏日區",
+      "extra": {
+        "code": "8303150010",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20180927"
+      }
+    },
+    {
+      "name": "維新醫療社團法人附設台中建國社區復健中心",
+      "address": "臺中市烏日區建國路４１１號二樓",
+      "phone": "04-23368926",
+      "city": "臺中市",
+      "district": "烏日區",
+      "extra": {
+        "code": "8303150029",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20180927"
+      }
+    },
+    {
+      "name": "山水居康復之家",
+      "address": "臺中市豐原區水源路１７巷３６號三樓及四樓",
+      "phone": "04-25123800",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "8403010013",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20190211"
+      }
+    },
+    {
+      "name": "微笑社區復健中心",
+      "address": "臺中市豐原區中山路３１６之１號〈地上一樓至地上四樓〉",
+      "phone": "04-25227660",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "8403010040",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240307"
+      }
+    },
+    {
+      "name": "蒔進康復之家",
+      "address": "臺中市豐原區田心里中山路１５３號〈地上一樓至地上五樓〉",
+      "phone": "04-25296471",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "8403010059",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240716"
+      }
+    },
+    {
+      "name": "澄心園社區復健中心",
+      "address": "臺中市東勢區豐勢路２７５號（地上１樓至２樓）",
+      "phone": "04-25770132",
+      "city": "臺中市",
+      "district": "東勢區",
+      "extra": {
+        "code": "8403020019",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20220523"
+      }
+    },
+    {
+      "name": "助億社區復健中心",
+      "address": "臺中市大甲區鎮政路５８之３號４樓",
+      "phone": "04-26884357",
+      "city": "臺中市",
+      "district": "大甲區鎮",
+      "extra": {
+        "code": "8403030015",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20220728"
+      }
+    },
+    {
+      "name": "甲安埔社區復健中心",
+      "address": "臺中市大甲區孔門里三民路１３０號〈地上一樓至地上二樓〉",
+      "phone": "04-26885501",
+      "city": "臺中市",
+      "district": "大甲區",
+      "extra": {
+        "code": "8403030042",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20230828"
+      }
+    },
+    {
+      "name": "同心圓社區復健中心",
+      "address": "臺中市沙鹿區中山路６５８之１號",
+      "phone": "04-26227828",
+      "city": "臺中市",
+      "district": "沙鹿區",
+      "extra": {
+        "code": "8403050017",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20181213"
+      }
+    },
+    {
+      "name": "蒔寓康復之家",
+      "address": "臺中市梧棲區民和東路１３２號",
+      "phone": "04-26652515",
+      "city": "臺中市",
+      "district": "梧棲區",
+      "extra": {
+        "code": "8403060022",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20180531"
+      }
+    },
+    {
+      "name": "慷欣社區復健中心",
+      "address": "臺中市梧棲區文明街２７２號及２７４號",
+      "phone": "04-26633356",
+      "city": "臺中市",
+      "district": "梧棲區",
+      "extra": {
+        "code": "8403060031",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20190408"
+      }
+    },
+    {
+      "name": "悅悠社區復健中心",
+      "address": "臺中市潭子區中山路一段５之２號〈地上一樓至地上四樓〉",
+      "phone": "04-25310038",
+      "city": "臺中市",
+      "district": "潭子區",
+      "extra": {
+        "code": "8403090020",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20250328"
+      }
+    },
+    {
+      "name": "大雅社區復健中心",
+      "address": "臺中市大雅區雅環路一段２８８號３樓",
+      "phone": "04-25606811",
+      "city": "臺中市",
+      "district": "大雅區",
+      "extra": {
+        "code": "8403100012",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20231023"
+      }
+    },
+    {
+      "name": "慶沅社區復健中心",
+      "address": "臺中市太平區宜昌路４２５號",
+      "phone": "04-22735627",
+      "city": "臺中市",
+      "district": "太平區",
+      "extra": {
+        "code": "8403190016",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20120611"
+      }
+    },
+    {
+      "name": "大和康復之家",
+      "address": "臺中市大里區中投西路三段２２１號及２２５號１－３樓",
+      "phone": "04-24072425",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "8403200044",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20200406"
+      }
+    },
+    {
+      "name": "心元康復之家",
+      "address": "臺中市大里區東興里國光路二段５２０號〈地上一樓至地上五樓〉",
+      "phone": "04-24820389",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "8403200071",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240822"
+      }
+    },
+    {
+      "name": "時間康復之家",
+      "address": "臺中市大里區國光路２段５００號１３樓",
+      "phone": "04-24812109",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "8403200080",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20261101"
+      }
+    },
+    {
+      "name": "晴川康復之家",
+      "address": "臺中市中區仁愛街４５號２樓至７樓",
+      "phone": "04-22232238",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403220028",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240812"
+      }
+    },
+    {
+      "name": "禾昀社區復健中心",
+      "address": "臺中市中區三民路２段２９號２樓之１",
+      "phone": "04-22211335",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403220046",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260701"
+      }
+    },
+    {
+      "name": "祿存社區復健中心",
+      "address": "臺中市東區東英路４９７號",
+      "phone": "04-22152342",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403230015",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20230602"
+      }
+    },
+    {
+      "name": "非凡社區復健中心",
+      "address": "臺中市西區忠誠街９４號１樓－４樓",
+      "phone": "04-23266527",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403240011",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20211008"
+      }
+    },
+    {
+      "name": "健城社區復健中心",
+      "address": "臺中市南區仁義街９１號〈地上一樓至地上四樓〉",
+      "phone": "04-22850566",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403250026",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20250203"
+      }
+    },
+    {
+      "name": "台中第一社區復健中心",
+      "address": "臺中市北區益華街２９號（地上１樓至地上４樓）",
+      "phone": "04-35090811",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403260013",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20180315"
+      }
+    },
+    {
+      "name": "安心社區復健中心",
+      "address": "臺中市北區雙十路二段９２號３樓",
+      "phone": "04-22348308",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403260031",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240328"
+      }
+    },
+    {
+      "name": "心晴社區復健中心",
+      "address": "臺中市北區三民路三段１３６號１１樓",
+      "phone": "04-22294714",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403260059",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20241025"
+      }
+    },
+    {
+      "name": "安康康復之家",
+      "address": "臺中市北區雙十路２段９４號３樓",
+      "phone": "04-22348308",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8403260077",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260701"
+      }
+    },
+    {
+      "name": "沛澤社區復健中心",
+      "address": "臺中市西屯區上明二街３３號",
+      "phone": "04-24526461",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "8403270028",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20230413"
+      }
+    },
+    {
+      "name": "歲玥靜好康復之家",
+      "address": "臺中市西屯區中清路２段１３８８號〈地上１樓至地上５樓〉",
+      "phone": "04-35083200",
+      "city": "臺中市",
+      "district": "西屯區",
+      "extra": {
+        "code": "8403270055",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260611"
+      }
+    },
+    {
+      "name": "晴光康復之家",
+      "address": "臺中市北屯區軍功里軍榮街２９６號",
+      "phone": "04-24361884",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "8403290011",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20130510"
+      }
+    },
+    {
+      "name": "健翔社區復健中心",
+      "address": "臺中市北屯區北平路四段１２３號８樓",
+      "phone": "04-22352019",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "8403290039",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20190327"
+      }
+    },
+    {
+      "name": "小城故事社區復健中心",
+      "address": "臺中市北屯區大連路１段９２號（地上１樓至地上４樓）",
+      "phone": "04-35003411",
+      "city": "臺中市",
+      "district": "北屯區",
+      "extra": {
+        "code": "8403290075",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260601"
+      }
+    },
+    {
+      "name": "美麗境界社區復健中心",
+      "address": "臺中市西區三民路１段１８３巷１９、２１號",
+      "phone": "04-22292689",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8417030541",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20080107"
+      }
+    },
+    {
+      "name": "山線社區復健中心",
+      "address": "臺中市豐原區水源路１７巷３６號１及２樓",
+      "phone": "04-25123800",
+      "city": "臺中市",
+      "district": "豐原區",
+      "extra": {
+        "code": "8436010532",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20101222"
+      }
+    },
+    {
+      "name": "益華社區復健中心",
+      "address": "彰化縣彰化市信義里和平路１１４號",
+      "phone": "04-7288059",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "8437010512",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20061228"
+      }
+    },
+    {
+      "name": "心起點社區復健中心",
+      "address": "彰化縣彰化市成功里民族路２１２號２樓、３樓",
+      "phone": "04-7283288",
+      "city": "彰化縣",
+      "district": "彰化市",
+      "extra": {
+        "code": "8437010554",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20220825"
+      }
+    },
+    {
+      "name": "樂芯居",
+      "address": "彰化縣鹿港鎮中正路２２２－６號",
+      "phone": "04-7786126",
+      "city": "彰化縣",
+      "district": "鹿港鎮",
+      "extra": {
+        "code": "8437020014",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20250224"
+      }
+    },
+    {
+      "name": "樂活居",
+      "address": "彰化縣和美鎮南雷路１３９號",
+      "phone": "04-7636139",
+      "city": "彰化縣",
+      "district": "和美鎮",
+      "extra": {
+        "code": "8437030010",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20160617"
+      }
+    },
+    {
+      "name": "和美心起點社區復健中心",
+      "address": "彰化縣和美鎮彰美路五段１６號",
+      "phone": "04-7568288",
+      "city": "彰化縣",
+      "district": "和美鎮",
+      "extra": {
+        "code": "8437030029",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20230630"
+      }
+    },
+    {
+      "name": "幸福社區復健中心",
+      "address": "彰化縣員林市新生路３２５巷２９號",
+      "phone": "04-8398996",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "8437050049",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20210407"
+      }
+    },
+    {
+      "name": "員林社區復健中心",
+      "address": "彰化縣員林市新生里靜修路５６巷１５－１號",
+      "phone": "04-8398290",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "8437050058",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20220706"
+      }
+    },
+    {
+      "name": "美滿家園復健中心",
+      "address": "彰化縣員林市新生路３２５巷２３號",
+      "phone": "04-8399098",
+      "city": "彰化縣",
+      "district": "員林市",
+      "extra": {
+        "code": "8437050067",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260330"
+      }
+    },
+    {
+      "name": "私立永享康復之家",
+      "address": "彰化縣二林鎮趙甲里新殿巷１８１號",
+      "phone": "04-8952571",
+      "city": "彰化縣",
+      "district": "二林鎮",
+      "extra": {
+        "code": "8437080038",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20160107"
+      }
+    },
+    {
+      "name": "東寧會館",
+      "address": "彰化縣永靖鄉東寧村東寧巷１１１號１Ｆ",
+      "phone": "04-8238123",
+      "city": "彰化縣",
+      "district": "永靖鄉",
+      "extra": {
+        "code": "8437180042",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20240527"
+      }
+    },
+    {
+      "name": "東寧農村",
+      "address": "彰化縣永靖鄉東寧村東寧巷１１１號、１１３號、１１５號",
+      "phone": "04-8238123",
+      "city": "彰化縣",
+      "district": "永靖鄉",
+      "extra": {
+        "code": "8437180051",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20250101"
+      }
+    },
+    {
+      "name": "益謙康復之家",
+      "address": "彰化縣社頭鄉中山路一段６２６巷９號",
+      "phone": "04-8710132",
+      "city": "彰化縣",
+      "district": "社頭鄉",
+      "extra": {
+        "code": "8437190011",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20241029"
+      }
+    },
+    {
+      "name": "淨心康復之家",
+      "address": "彰化縣芳苑鄉漢寶村漢崙路７７巷２４，２６號",
+      "phone": "04-8991150",
+      "city": "彰化縣",
+      "district": "芳苑鄉",
+      "extra": {
+        "code": "8437231044",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20030415"
+      }
+    },
+    {
+      "name": "全民康復之家",
+      "address": "彰化縣芳苑鄉路平路４０９巷７１號",
+      "phone": "04-8985055",
+      "city": "彰化縣",
+      "district": "芳苑鄉",
+      "extra": {
+        "code": "8437231062",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260629"
+      }
+    },
+    {
+      "name": "心悅社區復健中心",
+      "address": "南投縣南投市復興路４６１號１－３樓",
+      "phone": "049-2221919",
+      "city": "南投縣",
+      "district": "南投市",
+      "extra": {
+        "code": "8438010012",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260924"
+      }
+    },
+    {
+      "name": "迦美社區復健中心",
+      "address": "南投縣埔里鎮東榮路４５４號",
+      "phone": "049-2423527",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "extra": {
+        "code": "8438020572",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20150826"
+      }
+    },
+    {
+      "name": "水沙蓮康復之家",
+      "address": "南投縣埔里鎮中山路１８２－１號４樓",
+      "phone": "049-2989156",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "extra": {
+        "code": "8438020581",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20160115"
+      }
+    },
+    {
+      "name": "迦南康復之家",
+      "address": "南投縣埔里鎮中山路１段１８２號",
+      "phone": "049-2423732",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "extra": {
+        "code": "8438020590",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20170301"
+      }
+    },
+    {
+      "name": "群力康復之家",
+      "address": "南投縣草屯鎮新豐路７２８巷３２號３－４樓",
+      "phone": "049-2353028",
+      "city": "南投縣",
+      "district": "草屯鎮",
+      "extra": {
+        "code": "8438031173",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20210412"
+      }
+    },
+    {
+      "name": "衛生福利部草屯療養院附設生活旗艦店社區復健中心",
+      "address": "臺中市大里區國光路２段５００號２樓",
+      "phone": "04-04820488",
+      "city": "臺中市",
+      "district": "大里區",
+      "extra": {
+        "code": "8536200010",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20100225"
+      }
+    },
+    {
+      "name": "衛生福利部草屯療養院附設南投社區復健中心",
+      "address": "南投縣南投市文昌街４５號５樓",
+      "phone": "049-2203988",
+      "city": "南投縣",
+      "district": "南投市",
+      "extra": {
+        "code": "8538010014",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20190930"
+      }
+    },
+    {
+      "name": "衛生福利部草屯療養院附設竹山社區復健中心",
+      "address": "南投縣竹山鎮育英路１號１－２樓",
+      "phone": "049-2653659",
+      "city": "南投縣",
+      "district": "竹山鎮",
+      "extra": {
+        "code": "8538040012",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20190522"
+      }
+    },
+    {
+      "name": "宏恩醫院龍安分院附設成功康復之家",
+      "address": "臺中市烏日區公園三街１３０號（地上１樓至地上３樓）",
+      "phone": "04-23360632",
+      "city": "臺中市",
+      "district": "烏日區",
+      "extra": {
+        "code": "8603150034",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20260201"
+      }
+    },
+    {
+      "name": "中山醫學大學附設醫院工學社區復健中心",
+      "address": "臺中市南區工學二街２０８號",
+      "phone": "04-22631138",
+      "city": "臺中市",
+      "district": "",
+      "extra": {
+        "code": "8603250020",
+        "group": "3",
+        "contractType": "7",
+        "rawStart": "20200709"
+      }
+    },
+    {
+      "name": "財團法人台灣省私立台南仁愛之家附設精神復健機構",
+      "address": "臺南市新化區中山路２０－１號",
+      "phone": "06-5900160*10",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "code": "8305060019",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20160331"
+      }
+    },
+    {
+      "name": "社團法人台灣自立生活復能協會附設虎尾社區復健中心-樂田工作坊",
+      "address": "雲林縣虎尾鎮德興路２４巷３－１號",
+      "phone": "05-6323416",
+      "city": "雲林縣",
+      "district": "虎尾鎮",
+      "extra": {
+        "code": "8339030016",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20250521"
+      }
+    },
+    {
+      "name": "蝴蝶康復之家",
+      "address": "臺南市新營區復興路８６３號１－３樓",
+      "phone": "06-6531117",
+      "city": "臺南市",
+      "district": "新營區",
+      "extra": {
+        "code": "8405010057",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20250605"
+      }
+    },
+    {
+      "name": "淳和社區",
+      "address": "臺南市麻豆區北勢里北勢寮７０－１２號",
+      "phone": "06-5700616",
+      "city": "臺南市",
+      "district": "麻豆區",
+      "extra": {
+        "code": "8405040037",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20230502"
+      }
+    },
+    {
+      "name": "淳平社區",
+      "address": "臺南市麻豆區北勢里北勢寮７５－７號",
+      "phone": "06-5700909",
+      "city": "臺南市",
+      "district": "麻豆區",
+      "extra": {
+        "code": "8405040064",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20260723"
+      }
+    },
+    {
+      "name": "又新康復之家",
+      "address": "臺南市新化區忠孝路１９２－６號",
+      "phone": "06-5980869",
+      "city": "臺南市",
+      "district": "新化區",
+      "extra": {
+        "code": "8405060011",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20140122"
+      }
+    },
+    {
+      "name": "三德社區復健中心",
+      "address": "臺南市永康區復國二路２４３巷２－１號",
+      "phone": "06-2010052",
+      "city": "臺南市",
+      "district": "永康區",
+      "extra": {
+        "code": "8405310016",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20190715"
+      }
+    },
+    {
+      "name": "向立康復之家",
+      "address": "臺南市北區公園路７３９號Ａ戶",
+      "phone": "06-2519967",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "8405350056",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20260923"
+      }
+    },
+    {
+      "name": "台南市私立安和康復之家",
+      "address": "臺南市安南區安和路一段２２０巷９４弄１５號",
+      "phone": "06-2560861",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "8405370021",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20130207"
+      }
+    },
+    {
+      "name": "惠安康復之家",
+      "address": "臺南市安南區北汕尾三路５８０號",
+      "phone": "06-2572553",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "8405370049",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20181015"
+      }
+    },
+    {
+      "name": "安南康復之家",
+      "address": "臺南市安南區安和路一段２２０巷８２號",
+      "phone": "06-2470737",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "8405370067",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20250116"
+      }
+    },
+    {
+      "name": "瑞恩康復之家",
+      "address": "臺南市安南區怡安路一段４６３號",
+      "phone": "06-2477918",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "8405370076",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20260907"
+      }
+    },
+    {
+      "name": "台南市安平康復之家",
+      "address": "臺南市安平區安北路３３－１，３３－２號",
+      "phone": "06-2214705",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "code": "8405380018",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20170314"
+      }
+    },
+    {
+      "name": "永華社區復健中心",
+      "address": "臺南市安平區府前路二段５００號４樓之１",
+      "phone": "06-2956812",
+      "city": "臺南市",
+      "district": "安平區",
+      "extra": {
+        "code": "8405380027",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20230407"
+      }
+    },
+    {
+      "name": "光宏康復之家",
+      "address": "臺南市安南區郡安路６段１２號",
+      "phone": "06-3586295",
+      "city": "臺南市",
+      "district": "安南區",
+      "extra": {
+        "code": "8421060557",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20090601"
+      }
+    },
+    {
+      "name": "如佳康復之家",
+      "address": "嘉義市東區長竹里大雅路二段３５６－１號１、２樓",
+      "phone": "05-2778716",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422010042",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20200227"
+      }
+    },
+    {
+      "name": "詠心康復之家",
+      "address": "嘉義市西區民權路３８７號８樓之１",
+      "phone": "05-2277105",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422020048",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20210329"
+      }
+    },
+    {
+      "name": "木繡球康復之家",
+      "address": "嘉義市西區中正路６５９號４～６樓",
+      "phone": "05-2278599",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422020057",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20230809"
+      }
+    },
+    {
+      "name": "綠山杉社區復健中心",
+      "address": "嘉義市西區中正路６５９號１～３樓",
+      "phone": "05-2278599",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422020066",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20230530"
+      }
+    },
+    {
+      "name": "友愛康復之家",
+      "address": "嘉義市西區友愛路１３９號",
+      "phone": "05-2339900",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422020075",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20231030"
+      }
+    },
+    {
+      "name": "心佳康復之家",
+      "address": "嘉義市西區福安里僑嘉二街５６號",
+      "phone": "05-2811111",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8422020084",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20260615"
+      }
+    },
+    {
+      "name": "富萱康復之家",
+      "address": "雲林縣斗六市埤頭路１１８巷２０弄１１號",
+      "phone": "05-5572558",
+      "city": "雲林縣",
+      "district": "斗六市",
+      "extra": {
+        "code": "8439010016",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20170901"
+      }
+    },
+    {
+      "name": "亞葵小鎮康復之家",
+      "address": "雲林縣大埤鄉嘉興村田寮路１５－１號",
+      "phone": "05-5917800",
+      "city": "雲林縣",
+      "district": "大埤鄉",
+      "extra": {
+        "code": "8439080018",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20141006"
+      }
+    },
+    {
+      "name": "故鄉康復之家",
+      "address": "雲林縣元長鄉長南村元南路６－２２號",
+      "phone": "05-7888955",
+      "city": "雲林縣",
+      "district": "元長鄉",
+      "extra": {
+        "code": "8439170017",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20110923"
+      }
+    },
+    {
+      "name": "私立畢士大康復之家",
+      "address": "嘉義縣水上鄉柳林村柳子林１１－２號",
+      "phone": "05-2682828",
+      "city": "嘉義縣",
+      "district": "水上鄉",
+      "extra": {
+        "code": "8440120550",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20210324"
+      }
+    },
+    {
+      "name": "尚安康復之家",
+      "address": "嘉義縣水上鄉忠和村１８鄰紅毛寮２－２１號",
+      "phone": "05-2890059",
+      "city": "嘉義縣",
+      "district": "水上鄉",
+      "extra": {
+        "code": "8440120569",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20220516"
+      }
+    },
+    {
+      "name": "衛生福利部嘉南療養院附設樂禾康復之家",
+      "address": "臺南市仁德區中山路８６０號",
+      "phone": "06-2795019",
+      "city": "臺南市",
+      "district": "仁德區",
+      "extra": {
+        "code": "8505270019",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20151012"
+      }
+    },
+    {
+      "name": "國立成功大學醫學院附設醫院精神部社區復健中心",
+      "address": "臺南市北區勝利路３５５、３５７號",
+      "phone": "06-2353535",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "8505350021",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20170801"
+      }
+    },
+    {
+      "name": "衛生福利部臺南醫院附設社區復健中心",
+      "address": "臺南市北區成功路２０號",
+      "phone": "06-2201210",
+      "city": "臺南市",
+      "district": "",
+      "extra": {
+        "code": "8521040511",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20081031"
+      }
+    },
+    {
+      "name": "臺中榮民總醫院嘉義分院附設日間型機構",
+      "address": "嘉義市東區吳鳳北路３５巷４號４樓",
+      "phone": "05-2168368",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8522010517",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20080220"
+      }
+    },
+    {
+      "name": "臺中榮民總醫院嘉義分院附設住宿型機構",
+      "address": "嘉義市西區劉厝里博愛路二段８５０號３、４樓",
+      "phone": "05-2359630",
+      "city": "嘉義市",
+      "district": "",
+      "extra": {
+        "code": "8522020013",
+        "group": "4",
+        "contractType": "7",
+        "rawStart": "20110201"
+      }
+    },
+    {
+      "name": "社團法人高雄市快樂堤心理協會附設仙人掌社區復健坊",
+      "address": "高雄市前金區文武二街一五二號四樓及五樓",
+      "phone": "07-2823842",
+      "city": "高雄市",
+      "district": "前金區",
+      "extra": {
+        "code": "8302070522",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20030509"
+      }
+    },
+    {
+      "name": "高醫築夢安生社區復健中心",
+      "address": "高雄市三民區自由一路６２號",
+      "phone": "07-3113880",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "8307320018",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20060903"
+      }
+    },
+    {
+      "name": "高醫第二社區復健中心",
+      "address": "高雄市三民區熱河一街９４號",
+      "phone": "07-3113911",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "8307320027",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20051222"
+      }
+    },
+    {
+      "name": "社團法人高雄市心理復健協會附設喜福社區復健中心",
+      "address": "高雄市前鎮區民權二路４５６號５樓",
+      "phone": "07-3388820",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "extra": {
+        "code": "8307360012",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20120613"
+      }
+    },
+    {
+      "name": "社團法人中華身心復元協會附設幸福社區復健中心",
+      "address": "屏東縣屏東市廣勝路１８７號",
+      "phone": "08-7324765",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "8343010013",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20230109"
+      }
+    },
+    {
+      "name": "思邁爾社區復健中心",
+      "address": "高雄市林園區林園北路４９５巷３７號１－４",
+      "phone": "07-6427002",
+      "city": "高雄市",
+      "district": "林園區",
+      "extra": {
+        "code": "8407050077",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20210309"
+      }
+    },
+    {
+      "name": "嘉家康復之家",
+      "address": "高雄市林園區東林西路４８７號１～４樓",
+      "phone": "07-6415816",
+      "city": "高雄市",
+      "district": "林園區",
+      "extra": {
+        "code": "8407050086",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20260827"
+      }
+    },
+    {
+      "name": "佳立健康復之家",
+      "address": "高雄市楠梓區德民路７３３號",
+      "phone": "07-3653589",
+      "city": "高雄市",
+      "district": "楠梓區",
+      "extra": {
+        "code": "8407310014",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20130603"
+      }
+    },
+    {
+      "name": "三好社區復健中心",
+      "address": "高雄市三民區松江街４０號２、３、４樓",
+      "phone": "07-3222336",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "8407320029",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20220606"
+      }
+    },
+    {
+      "name": "廣華康復之家",
+      "address": "高雄市三民區大順二路７５３號１－４樓",
+      "phone": "07-3863535",
+      "city": "高雄市",
+      "district": "三民區",
+      "extra": {
+        "code": "8407320038",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20240308"
+      }
+    },
+    {
+      "name": "私立福德社區復健中心",
+      "address": "高雄市苓雅區凱旋一路３號５樓",
+      "phone": "07-2220117",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8407350027",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20190801"
+      }
+    },
+    {
+      "name": "檸檬樹社區復健中心",
+      "address": "高雄市前鎮區和平二路２０７號、２０７號２樓",
+      "phone": "07-7226363",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "extra": {
+        "code": "8407360032",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20210205"
+      }
+    },
+    {
+      "name": "私立呈泰日間型精神復健機構",
+      "address": "高雄市小港區港順街５４號１－４樓",
+      "phone": "07-8418441",
+      "city": "高雄市",
+      "district": "小港區",
+      "extra": {
+        "code": "8407380025",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20240102"
+      }
+    },
+    {
+      "name": "佛明社區復健中心",
+      "address": "高雄市鳳山區中山西路９２號１、２樓",
+      "phone": "07-7475772",
+      "city": "高雄市",
+      "district": "鳳山區",
+      "extra": {
+        "code": "8442011027",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20070701"
+      }
+    },
+    {
+      "name": "心心康復之家",
+      "address": "高雄市岡山區通校路３０２號２、３樓",
+      "phone": "07-6266383",
+      "city": "高雄市",
+      "district": "岡山區",
+      "extra": {
+        "code": "8442020517",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20020822"
+      }
+    },
+    {
+      "name": "五龍發社區復健中心",
+      "address": "高雄市岡山區通校路３０２號一樓",
+      "phone": "07-6266378",
+      "city": "高雄市",
+      "district": "岡山區",
+      "extra": {
+        "code": "8442020526",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20020822"
+      }
+    },
+    {
+      "name": "紫竹林康復之家",
+      "address": "高雄市旗山區花旗二路304巷2號、25號、29號、31號、36號、41號",
+      "phone": "07-6625628",
+      "city": "高雄市",
+      "district": "旗山區",
+      "extra": {
+        "code": "8442031074",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20051101"
+      }
+    },
+    {
+      "name": "春暉社區復健中心",
+      "address": "屏東縣屏東市華山街３２號４樓",
+      "phone": "08-7386612",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "8443010024",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20141119"
+      }
+    },
+    {
+      "name": "美滿社區復健中心",
+      "address": "屏東縣屏東市廣勝路１８９號",
+      "phone": "08-7347799",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "8443010042",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20211014"
+      }
+    },
+    {
+      "name": "大自然社區復健中心",
+      "address": "屏東縣屏東市莊敬街二段１００巷８２號",
+      "phone": "08-7351215",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "8443010060",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20221025"
+      }
+    },
+    {
+      "name": "禾群社區復健中心",
+      "address": "屏東縣屏東市自由路西段１８６號",
+      "phone": "08-7517186",
+      "city": "屏東縣",
+      "district": "屏東市",
+      "extra": {
+        "code": "8443010088",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20241210"
+      }
+    },
+    {
+      "name": "康睿社區復健中心",
+      "address": "屏東縣潮州鎮北門路１７７號",
+      "phone": "08-7887177",
+      "city": "屏東縣",
+      "district": "潮州鎮",
+      "extra": {
+        "code": "8443020011",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20200825"
+      }
+    },
+    {
+      "name": "康馨社區復健中心",
+      "address": "屏東縣潮州鎮南京路南段４５號",
+      "phone": "08-7880466",
+      "city": "屏東縣",
+      "district": "潮州鎮",
+      "extra": {
+        "code": "8443020020",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20210917"
+      }
+    },
+    {
+      "name": "青和社區復健中心",
+      "address": "屏東縣東港鎮興東路４１２號",
+      "phone": "08-8356698",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "extra": {
+        "code": "8443030026",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20200302"
+      }
+    },
+    {
+      "name": "心揚社區復健中心",
+      "address": "屏東縣東港鎮光復路６３號",
+      "phone": "08-8320110",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "extra": {
+        "code": "8443030035",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20210401"
+      }
+    },
+    {
+      "name": "韋城社區復健中心",
+      "address": "屏東縣萬丹鄉西環路２０８號",
+      "phone": "08-7760908",
+      "city": "屏東縣",
+      "district": "萬丹鄉",
+      "extra": {
+        "code": "8443050019",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20250917"
+      }
+    },
+    {
+      "name": "洋洺社區復健中心",
+      "address": "屏東縣里港鄉永豐路一段１１８號",
+      "phone": "08-7750046",
+      "city": "屏東縣",
+      "district": "里港鄉",
+      "extra": {
+        "code": "8443090013",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20251201"
+      }
+    },
+    {
+      "name": "順安康復之家",
+      "address": "屏東縣內埔鄉建興村８鄰信義路７５２巷８８弄３９號",
+      "phone": "08-7629919",
+      "city": "屏東縣",
+      "district": "內埔鄉",
+      "extra": {
+        "code": "8443130012",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20220310"
+      }
+    },
+    {
+      "name": "樂牧社區復健中心",
+      "address": "屏東縣內埔鄉學興路１７９號",
+      "phone": "08-7780368",
+      "city": "屏東縣",
+      "district": "內埔鄉",
+      "extra": {
+        "code": "8443130021",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20220818"
+      }
+    },
+    {
+      "name": "欣樂牧社區復健中心",
+      "address": "屏東縣內埔鄉平昌街２８號",
+      "phone": "08-7786868",
+      "city": "屏東縣",
+      "district": "內埔鄉",
+      "extra": {
+        "code": "8443130030",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20240503"
+      }
+    },
+    {
+      "name": "枋晴社區復健中心",
+      "address": "屏東縣枋寮鄉保生路２８６之２號",
+      "phone": "09-33978291",
+      "city": "屏東縣",
+      "district": "枋寮鄉",
+      "extra": {
+        "code": "8443160010",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20260209"
+      }
+    },
+    {
+      "name": "育陞康復之家",
+      "address": "屏東縣新園鄉鹽埔村聖心路２３０－２號",
+      "phone": "08-8331338",
+      "city": "屏東縣",
+      "district": "新園鄉",
+      "extra": {
+        "code": "8443170034",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20200102"
+      }
+    },
+    {
+      "name": "力陞社區復健中心",
+      "address": "屏東縣佳冬鄉忠愛街１７號",
+      "phone": "08-8660030",
+      "city": "屏東縣",
+      "district": "佳冬鄉",
+      "extra": {
+        "code": "8443210015",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20250801"
+      }
+    },
+    {
+      "name": "高雄榮民總醫院附設紅樓社區復健中心",
+      "address": "高雄市左營區大中一路386號",
+      "phone": "07-3422121",
+      "city": "高雄市",
+      "district": "左營區",
+      "extra": {
+        "code": "8502030513",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20080314"
+      }
+    },
+    {
+      "name": "國軍高雄總醫院附設民眾診療服務處附設蘭園康復之家",
+      "address": "高雄市苓雅區建軍路５號",
+      "phone": "07-7498173",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8502080013",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20031001"
+      }
+    },
+    {
+      "name": "國軍高雄總醫院附設民眾診療服務處附設社區復健中心",
+      "address": "高雄市苓雅區正義里建軍路５號",
+      "phone": "07-7499409",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8502080022",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "19990312"
+      }
+    },
+    {
+      "name": "高雄市立凱旋醫院附設康復之家",
+      "address": "高雄市苓雅區福成街２號１－２樓",
+      "phone": "07-7513171",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8502081038",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20001229"
+      }
+    },
+    {
+      "name": "高雄市立凱旋醫院附設社區復健中心",
+      "address": "高雄市苓雅區凱旋二路１３２號８樓",
+      "phone": "07-7131236",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8502081047",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20051101"
+      }
+    },
+    {
+      "name": "高雄市立凱旋醫院附設城堡康復之家",
+      "address": "高雄市苓雅區福成街２號１－３樓",
+      "phone": "07-7513171",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "extra": {
+        "code": "8507350010",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20190611"
+      }
+    },
+    {
+      "name": "高雄市立凱旋醫院附設大寮康復之家",
+      "address": "高雄市大寮區內坑里內坑路１８０號",
+      "phone": "07-7818120",
+      "city": "高雄市",
+      "district": "大寮區",
+      "extra": {
+        "code": "8542060522",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20021127"
+      }
+    },
+    {
+      "name": "財團法人台灣省私立高雄仁愛之家附設社區復健中心",
+      "address": "高雄市大寮區後庄里鳳屏一路５０９號之１一樓",
+      "phone": "07-7030315",
+      "city": "高雄市",
+      "district": "大寮區",
+      "extra": {
+        "code": "8742060517",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20050304"
+      }
+    },
+    {
+      "name": "財團法人台灣省私立高雄仁愛之家附設康復之家",
+      "address": "高雄市大寮區後庄里鳳屏一路５０９號之１二．三樓",
+      "phone": "07-7030315",
+      "city": "高雄市",
+      "district": "大寮區",
+      "extra": {
+        "code": "8742060526",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20050304"
+      }
+    },
+    {
+      "name": "迦樂醫療財團法人附設迦樂社區復健中心",
+      "address": "屏東縣新埤鄉進化路12-202號",
+      "phone": "09-77405533",
+      "city": "屏東縣",
+      "district": "新埤鄉",
+      "extra": {
+        "code": "8743150510",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20060615"
+      }
+    },
+    {
+      "name": "屏安醫療社團法人附設大同康復之家",
+      "address": "屏東縣長治鄉榮華村信義三巷７號",
+      "phone": "08-7625880",
+      "city": "屏東縣",
+      "district": "長治鄉",
+      "extra": {
+        "code": "8843060013",
+        "group": "5",
+        "contractType": "7",
+        "rawStart": "20170601"
+      }
+    },
+    {
+      "name": "臺北榮民總醫院玉里分院附設康復之家",
+      "address": "花蓮縣玉里鎮新興街９１號",
+      "phone": "03-8883141",
+      "city": "花蓮縣",
+      "district": "玉里鎮",
+      "extra": {
+        "code": "8545030535",
+        "group": "6",
+        "contractType": "7",
+        "rawStart": "20040915"
+      }
+    },
+    {
+      "name": "衛生福利部玉里醫院附設社區復健中心",
+      "address": "花蓮縣玉里鎮大同路２２２之１號",
+      "phone": "03-8889067",
+      "city": "花蓮縣",
+      "district": "玉里鎮",
+      "extra": {
+        "code": "8545030544",
+        "group": "6",
+        "contractType": "7",
+        "rawStart": "20040603"
+      }
+    },
+    {
+      "name": "臺北榮民總醫院玉里分院附設社區復健中心(璞石學苑)",
+      "address": "花蓮縣玉里鎮民國路二段１０２號",
+      "phone": "03-8887097",
+      "city": "花蓮縣",
+      "district": "玉里鎮",
+      "extra": {
+        "code": "8545030580",
+        "group": "6",
+        "contractType": "7",
+        "rawStart": "20100803"
+      }
+    }
+  ]
+}

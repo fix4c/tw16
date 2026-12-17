@@ -80,3 +80,5 @@ data/institutions/_preview/
 !/raw/medical-tech/
 /raw/medical-tech/*
 !/raw/medical-tech/inspection.csv
+
+!/raw/medical-tech/mental-rehab.csv

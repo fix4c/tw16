@@ -15,6 +15,7 @@ export const CATEGORIES: CategoryMeta[] = [
   { slug: "nursing-home",      label: "護理之家",         shortLabel: "護理之家", icon: "🛏️", description: "全台一般護理之家",         source: "衛福部照護司" },
     { slug: "home-nursing", label: "居家護理", shortLabel: "居家護理", icon: "🏡", description: "全台居家護理所", source: "衛福部照護司" },
     { slug: "medical-lab", label: "醫事檢驗所", shortLabel: "醫檢所", icon: "🔬", description: "全台健保特約醫事檢驗所", source: "健保署" },
+    { slug: "mental-rehab", label: "精神復健機構", shortLabel: "精復機構", icon: "🧠", description: "全台健保特約精神復健機構", source: "健保署" },
   { slug: "postpartum-care",   label: "產後護理之家",     shortLabel: "產後護理", icon: "👶", description: "全台產後護理機構",         source: "衛福部照護司" },
   { slug: "nursery",           label: "托嬰中心",         shortLabel: "托嬰",     icon: "🍼", description: "全台托育服務機構",         source: "衛福部社家署" },
   { slug: "blood-donation",    label: "捐血地點",         shortLabel: "捐血",     icon: "🩸", description: "全台捐血站與捐血車",       source: "台灣血液基金會" },
