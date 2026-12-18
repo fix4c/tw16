@@ -1006,3 +1006,64 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 修復 app/sitemap.ts
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【30】v4.1 補充：district 頁 metadata 抽樣審計通過
+----------------------------------------------------------------
+【抽樣方法】
+  分層抽樣：13 category × 最多 2 個 = 25 個樣本
+  腳本：Node.js fetch，寫入 %TEMP%\district-audit.txt
+
+【結果】
+  通過：25 / 25
+  警告：0
+  失敗：0
+
+【判斷條件】
+  每個樣本檢查 5 項：
+    1. <title> 長度 >= 10
+    2. <meta description> 長度 >= 20
+    3. title 與 description 都含「共 N 筆」格式
+    4. <link rel="canonical"> 存在
+    5. <meta name="robots"> 不含 noindex
+  全部通過
+
+【各 category 實際 district 頁數量（從 sitemap 反推）】
+  long-term-care     364
+  medical-device     350
+  health-center      339
+  pharmacy           276
+  smoking-cessation  204
+  animal-hospital    154
+  nursery            112
+  home-nursing       100
+  nursing-home        63
+  postpartum-care     41
+  mental-rehab        40
+  medical-lab         28
+  blood-donation       1
+  合計             2,072
+
+【格式範例】
+  Title: 彰化縣溪湖鎮各地衛生所一覽（共 1 筆） | 台灣醫療入口 | tw16.net
+  Desc:  彰化縣溪湖鎮共 1 筆各地衛生所，提供機構名稱、地址與電話。資料來源：衛福部 / 縣市衛生局。
+
+  Title: 新北市八里區長照機構一覽（共 11 筆） | 台灣醫療入口 | tw16.net
+  Desc:  新北市八里區共 11 筆長照機構，提供機構名稱、地址與電話。資料來源：衛福部長照司。
+
+【特殊觀察】
+  blood-donation 只有 1 個 district 頁（合計 43 筆分散各地）
+  → 不是 bug，符合 shouldHaveDistrictPage 邏輯（除 health-center 外需 count >= 3）
+
+【SEO 審計階段總結（正式結案）】
+  已完成：
+    ✅ 13 個 category 頁 metadata 健全
+    ✅ city 頁 286 個（sitemap 收 253 個有資料頁；33 個空頁 noindex）
+    ✅ district 頁 2,072 個，與 sitemap 一致（修復 907 個壞連結後）
+    ✅ district 頁 metadata 抽樣 25/25 通過
+
+變更記錄 v4.1 (2026-12-18)
+  - district 頁 metadata 抽樣 25/25 通過
+  - SEO 審計階段正式結案
+
+----------------------------------------------------------------
