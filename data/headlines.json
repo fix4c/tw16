@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-17T02:08:28.573Z",
+  "lastUpdated": "2026-12-18T01:20:12.135Z",
   "headlines": [
     {
+      "id": "HOlgj8OO50A99G3pEYXDJQ",
+      "title": "國內出現首例本土茲卡病毒病例！呼籲落實防蚊與清除孳生源",
+      "summary": "疾病管制署公布國內出現首例本土茲卡病毒感染確診病例，個案為臺中市60多歲男性，潛伏期間無國外旅遊史。衛生單位已針對個案居住地及活動地點展開病媒蚊監測、清消與環境防治工作。",
+      "whyItMatters": "茲卡病毒主要透過斑蚊叮咬傳播，若近期曾至疫情風險區域或出現發燒、發炎、肌肉關節痛等症狀，應提高警覺並儘速就醫告知活動史。",
+      "sourceName": "疾病管制署",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ?typeId=9",
+      "sourceTier": 1,
+      "publishedAt": "2026-12-17",
+      "fetchedAt": "2026-12-18T01:18:30.299Z"
+    },
+    {
       "id": "7t54VluuhAlJqFJ-da9PUQ",
-      "title": "65歲以上長者明春可公費接種加強型流感疫苗",
-      "summary": "疾管署宣布自2027年1月5日起，放寬加強型流感疫苗公費接種資格至全國65歲以上長者。加強型疫苗透過增加抗原量或添加佐劑，能誘發更強烈的免疫反應，提供較持久的重症預防效果。",
-      "whyItMatters": "家中若有65歲以上長輩，可於明年初前往醫療院所接種以提升保護力，完成指定疫苗接種還能累積健康幣兌換獎勵。",
+      "title": "明年1月5日起放寬！全國65歲以上長者皆可免費接種加強型流感疫苗",
+      "summary": "因應冬季流感流行期，疾管署宣布自2027年1月5日起，擴大加強型流感疫苗公費接種對象至全國65歲以上未接種長者。加強型疫苗可誘導更高抗原濃度與持久免疫力，有助降重症與死亡風險。",
+      "whyItMatters": "家中有高齡長輩者請把握放寬接種的機會，及早完成疫苗施打，能有效保護自身與家人在流感高峰期的健康。",
       "sourceName": "疾病管制署",
       "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
       "sourceTier": 1,
       "publishedAt": "2026-12-15",
-      "fetchedAt": "2026-12-17T02:07:39.490Z"
+      "fetchedAt": "2026-12-18T01:18:30.299Z"
     },
     {
-      "id": "t634803",
-      "title": "食藥署啟動春節食安專案全面稽查年菜與應景食品",
-      "summary": "因應農曆春節採購需求，食藥署攜手地方衛生局啟動「春節複合式專案」，採邊境查驗與國內稽查雙軌機制。稽查重點加強香菇、瓜子及團圓年菜等製造、販售與餐飲業者的抽驗與衛生管制。",
-      "whyItMatters": "政府從邊境源頭到國內餐桌全面把關食品安全，阻絕不合格產品流入市面，讓民眾採買年貨更加安心。",
+      "id": "t634764",
+      "title": "預防骨質疏鬆！食藥署解析雙能量X光與足跟超音波檢查差異",
+      "summary": "臨床診斷骨質疏鬆主要依據雙能量X光吸光式測定儀（DXA）之T值數據；足跟定量超音波（QUS）則具無輻射且便利特性，常用於前期初步篩檢。食藥署提醒，QUS檢查數值不能替代DXA，若超音波篩檢異常仍需接受DXA進一步確診。",
+      "whyItMatters": "了解不同骨密度檢查工具的差異與適用時機，有助於民眾在日常體檢中正確認讀健康報告，並配合醫師進行早期預防與治療。",
       "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634764&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-16",
-      "fetchedAt": "2026-12-17T02:07:39.490Z"
-    },
-    {
-      "id": "cp-16-88776-1",
-      "title": "健保署推動數位服務民眾免臨櫃線上申辦健保卡",
-      "summary": "健保署積極推動數位化便民服務，民眾透過「全民健保行動快易通APP」即可線上完成投保紀錄查詢、繳納保費、補換發健保卡及申請電子繳款單。各地公所亦結合QR Code協助民眾快速獲取健保資訊。",
-      "whyItMatters": "民眾無需特地請假前往臨櫃辦理健保業務，使用手機APP即可隨時隨地完成申辦，大幅節省奔波時間。",
-      "sourceName": "衛生福利部",
-      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88776-1.html",
-      "sourceTier": 1,
-      "publishedAt": "2026-12-16",
-      "fetchedAt": "2026-12-17T02:07:39.490Z"
+      "publishedAt": "2026-12-17",
+      "fetchedAt": "2026-12-18T01:18:30.299Z"
     }
   ]
 }
