@@ -1288,3 +1288,68 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - C4 正式結案
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【35】v4.6 補充：D1 resolveDistrict 異常資料修復
+----------------------------------------------------------------
+【問題】
+  67 筆機構的 district 解析結果異常，影響 4 種模式：
+  1. 地址重複城市名（55 筆）：
+     桃園市桃園市中山路…、新竹市新竹市東區…、基隆市基隆市…、
+     新北市新北市淡水區…
+  2. 郵遞區號前綴（4 筆）：
+     300_新竹市…（地址中殘留郵遞區號）
+  3. 地址誤寫（3 筆）：
+     嘉義市嘉義西區…、南投縣埔里區…、嘉義縣中山區民雄鄉…
+  4. district 欄位也壞了（上述各類 raw district 值與解析結果
+     一致，fallback 無法解決）
+
+【根因】
+  lib/institutions/districts.ts 的 parseFromAddress 只有基本
+  regex，未處理：
+    - 地址開頭的郵遞區號前綴
+    - 城市名重複出現（桃園市桃園市…）
+    - 「嘉義西區」「埔里區」等錯誤行政區名
+  resolveDistrict 也未過濾「解析結果 === city」這種明顯失敗。
+
+【修復（commit e07dba9）】
+  修改 lib/institutions/districts.ts：
+  1. parseFromAddress：
+     - 去除郵遞區號前綴（^\d{3,5}[_\s-]+）
+     - 去重複城市名（restClean）
+     - 特例：桃園市桃園市→桃園區
+     - 特例：嘉義市嘉義西區→西區
+     - 特例：南投縣埔里區→埔里鎮
+     - 特例：嘉義縣中山區<真實區>→跳過中山區
+     - 特例：基隆市仁一路→仁愛區
+  2. resolveDistrict：
+     - parseFromAddress 後若 d === i.city → d = null
+     - fallback 到 district 欄位後也做同樣檢查
+     - fallback 時 district 欄位去除數字與底線前綴
+
+【驗證】
+  本地 build 後 8 個頁面檢查全部 ✓：
+    ✓ smoking-cessation/桃園市/桃園區.html（新增）
+    ✓ smoking-cessation/桃園市/桃園市.html（消失）
+    ✓ animal-hospital/嘉義市/西區.html（新增）
+    ✓ animal-hospital/嘉義市/嘉義西區.html（消失）
+    ✓ animal-hospital/南投縣/埔里鎮.html（新增）
+    ✓ animal-hospital/南投縣/埔里區.html（消失）
+    ✓ medical-device/嘉義縣/民雄鄉.html（新增）
+    ✓ medical-device/嘉義縣/中山區.html（消失）
+
+  檔案總數：2,910 → 2,912（+2）
+  sitemap district：2,072（不變）
+
+【踩坑記錄：CRLF 導致的 regex 失敗】
+  第一版修改腳本用 \n 匹配行尾，但 districts.ts 是 CRLF。
+  content.includes('...\n...') 返回 false，腳本中止沒寫入。
+  修正版用 \r?\n regex，才成功。
+  → 教訓：本專案 Node.js 修改 .ts/.tsx 檔一律用 \r?\n。
+
+變更記錄 v4.6 (2026-12-19)
+  - D1 修復：67 筆異常 district（commit e07dba9）
+  - 新增 4 個正確 district 頁、移除 4 個異常頁
+  - 檔案數 2,910 → 2,912，sitemap 不變
+
+----------------------------------------------------------------
