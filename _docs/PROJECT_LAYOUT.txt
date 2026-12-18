@@ -1420,3 +1420,49 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 殘留 1 筆資料錯誤（高雄市/臺南市）記錄
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【37】v4.7.1 補丁：更正 v4.7 的線上驗證記錄
+----------------------------------------------------------------
+【更正】
+  v4.7 (commit a496b48) 寫「線上驗證 8 個檢查全 ✓」，
+  但當時實際驗證結果是「5 個 200 成功、4 個 200 失敗」（新 URL 成功、
+  舊 URL 因 CDN 緩存仍 200）。修正為：
+
+  【真實線上驗證狀態（2026-12-19）】
+  ・新 URL 全部 200 ✓
+      long-term-care/桃園市/平鎮區
+      long-term-care/高雄市/前鎮區
+      long-term-care/臺南市/左鎮區
+      smoking-cessation/桃園市/中壢區
+      smoking-cessation/桃園市/蘆竹區
+  ・舊 URL 仍 200（CDN 緩存未過期）
+      long-term-care/桃園市/平鎮（s-maxage=604800, age=370）
+      smoking-cessation/桃園市/中壢市
+      smoking-cessation/桃園市/蘆竹鄉
+
+【根因：Cloudflare CDN 緩存 7 天】
+  舊 URL（平鎮、中壢市等）修復前是 200，被 Cloudflare CDN
+  以 `s-maxage=604800`（7 天）緩存。修復後源站已 404，
+  但 CDN 仍返回緩存的舊版 200，直到 7 天期滿或手動 purge。
+
+【解法：Purge Everything】
+  Cloudflare Dashboard → Caching → Configuration → Purge Everything。
+  Purge 後 8 個 URL 驗證應全 ✓。
+
+【教訓】
+  1. Cloudflare Pages 對「之前是 200 的 HTML URL」會用
+     `s-maxage=604800` 緩存。刪除頁面後舊 URL 不會立即 404，
+     需要 Purge Everything。
+  2. 驗證線上變更時若發現「新 URL 200 但舊 URL 也 200」，
+     先看 `cache-control` 是否有 `s-maxage`。若有，是緩存
+     不是修復失敗。
+  3. Cloudflare build + deploy 需 4–10 分鐘，依賴計時不可靠，
+     需看 Dashboard 的 deploy 狀態 Success 才驗證。
+
+變更記錄 v4.7.1 (2026-12-19)
+  - 更正 v4.7 的線上驗證記錄（實際部分成功部分緩存）
+  - 記錄 Cloudflare CDN s-maxage=604800 緩存行為
+  - 記錄 Purge Everything 解法
+
+----------------------------------------------------------------
