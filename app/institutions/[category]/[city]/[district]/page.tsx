@@ -109,7 +109,7 @@ export default async function DistrictPage({ params }: { params: Promise<P> }) {
                   <span
                     key={d}
                     className="px-3 py-1.5 text-sm rounded-lg border bg-slate-50 border-slate-100 text-slate-400"
-                    title="?????????"
+                    title="此區機構請見縣市頁"
                   >
                     {d}
                     <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
