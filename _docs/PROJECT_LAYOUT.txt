@@ -1567,3 +1567,85 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 記錄 PowerShell 提示符貼 JSX 的踩坑
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【40】v4.9：E1 JSON-LD 檢查與修復完成
+----------------------------------------------------------------
+【檢查結果】
+  Category 頁：CollectionPage + BreadcrumbList（3 項）
+    → 結構正確
+  City 頁：CollectionPage + BreadcrumbList（4 項）+ ItemList（前 20 筆）
+    → 結構正確
+  District 頁：CollectionPage + BreadcrumbList + ItemList
+    → 發現 1 個 P0 bug
+
+【P0 問題：District 頁 JSON-LD URL 錯誤】
+  修復前：
+    CollectionPage url: https://tw16.net/institutions/medical-device/%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80
+    → 解碼是「新北市三重區」合併成一個路徑片段，URL 不存在
+    BreadcrumbList 第 4 項 name: 「新北市三重區」（黏在一起）
+    項數：4（少了一個縣市層）
+
+  根因：
+    [district]/page.tsx 呼叫 categoryCityJsonLd(meta, city + district, list)
+    把 city 和 district 合併成單一字串，導致 encodeURIComponent(city + district)
+    產出單一路徑片段
+
+【修復（commit 3872dc5）】
+  1. lib/institutions/seo.ts 新增 categoryDistrictJsonLd 函式：
+     - 接受 (meta, city, district, list) 四個參數
+     - cityUrl 和 url 各自編碼，產出正確的分段 URL
+     - BreadcrumbList 從 4 項擴展為 5 項（首頁 → 機構總覽 → 類別 → 縣市 → 行政區）
+     - name 改為 city + district 各自獨立（不黏在一起）
+
+  2. app/institutions/[category]/[city]/[district]/page.tsx：
+     - import 從 categoryCityJsonLd 改為 categoryDistrictJsonLd
+     - 呼叫參數從 (meta, city + district, list) 改為 (meta, city, district, list)
+
+【驗證】
+  本地 build（三重區）：
+    CollectionPage url：.../medical-device/%E6%96%B0%E5%8C%97%E5%B8%82/%E4%B8%89%E9%87%8D%E5%8D%80
+    含分段：true
+    Breadcrumb 項數：5
+    各項 name 與 item 正確（首頁、機構總覽、醫療器材登記、新北市、三重區）
+
+  線上驗證（部署完成後）：
+    ✓ 新版（URL 已分段）
+    Breadcrumb 項數：5
+    cf-cache-status: DYNAMIC
+    age: none
+
+  檔案總數：2,912（不變）
+
+【踩坑記錄：驗證時序】
+  推送 3872dc5 後 300 秒驗證，線上仍是舊版。再過幾分鐘
+  後（透過 check-cache-jsonld.js）確認新版生效。
+  → Cloudflare build + deploy 完整流程（npm ci + next build + wrangler deploy）
+    實際約需 5–10 分鐘。300 秒的 sleep 有時不足。
+  → 建議：驗證線上變更前先看 Dashboard 狀態為 Success，
+    或跑 10 分鐘的 polling 腳本。
+
+【E1 完整結論】
+  JSON-LD 結構健康：
+  ・CollectionPage：url / name / description / inLanguage 齊全
+  ・BreadcrumbList：層級正確（3/4/5 項視頁面層級）
+  ・ItemList：numberOfItems 為總數、itemListElement 只列前 20 筆（合理）
+  ・MedicalBusiness × N：每機構一個（正確，符合 schema.org）
+  ・PostalAddress：streetAddress / addressRegion / addressCountry / addressLocality 齊全
+  ・openingHours：只在「文字格式」時寫入（21 字元 bits 會被跳過，正確）
+  
+  Schema.org 類型映射：
+    pharmacy → Pharmacy
+    medical-device / long-term-care / nursing-home / postpartum-care → MedicalBusiness
+    smoking-cessation / health-center → MedicalClinic
+    animal-hospital → VeterinaryCare
+    nursery → ChildCare
+    blood-donation → MedicalOrganization
+
+變更記錄 v4.9 (2026-12-19)
+  - E1 完成（commit 3872dc5）：修復 district 頁 JSON-LD URL
+  - 新增 categoryDistrictJsonLd 函式
+  - 線上驗證通過（URL 已分段、Breadcrumb 5 項）
+  - 記錄驗證時序教訓
+
+----------------------------------------------------------------
