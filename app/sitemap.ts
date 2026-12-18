@@ -9,7 +9,7 @@ import {
 import { CATEGORIES } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory } from "@/lib/institutions/loader";
-import { resolveDistrict } from "@/lib/institutions/districts";
+import { resolveDistrict, shouldHaveDistrictPage } from "@/lib/institutions/districts";
 
 export const dynamic = "force-static";
 
@@ -130,15 +130,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const districtUrls: MetadataRoute.Sitemap = [];
   for (const cat of CATEGORIES) {
-    const seen = new Set<string>();
+    const counts = new Map<string, { city: string; district: string; count: number }>();
     for (const i of loadCategory(cat.slug)) {
+      if (!(CITIES as readonly string[]).includes(i.city)) continue;
       const d = resolveDistrict(i);
-      if (!d || !(CITIES as readonly string[]).includes(i.city)) continue;
+      if (!d) continue;
       const key = i.city + "|" + d;
-      if (seen.has(key)) continue;
-      seen.add(key);
+      const existing = counts.get(key);
+      if (existing) existing.count++;
+      else counts.set(key, { city: i.city, district: d, count: 1 });
+    }
+    for (const { city, district, count } of counts.values()) {
+      if (!shouldHaveDistrictPage(cat.slug, count)) continue;
       districtUrls.push({
-        url: baseUrl + "/institutions/" + cat.slug + "/" + encodeURIComponent(i.city) + "/" + encodeURIComponent(d),
+        url: baseUrl + "/institutions/" + cat.slug + "/" + encodeURIComponent(city) + "/" + encodeURIComponent(district),
         lastModified: new Date(),
         changeFrequency: 'weekly',
         priority: 0.5,
@@ -146,5 +151,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls]
+    return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls]
 }
