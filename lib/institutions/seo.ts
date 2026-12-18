@@ -126,3 +126,48 @@ export function categoryCityJsonLd(
     ],
   };
 }
+
+/** 行政區頁 `/institutions/{category}/{city}/{district}` */
+export function categoryDistrictJsonLd(
+  meta: CategoryMeta,
+  city: string,
+  district: string,
+  list: Institution[]
+) {
+  const cityUrl = `${BASE_URL}/institutions/${meta.slug}/${encodeURIComponent(city)}`;
+  const url = `${BASE_URL}/institutions/${meta.slug}/${encodeURIComponent(city)}/${encodeURIComponent(district)}`;
+  const items = list.slice(0, 20).map((i, idx) => ({
+    "@type": "ListItem",
+    position: idx + 1,
+    item: institutionToJsonLd(i, meta.slug),
+  }));
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        url,
+        name: `${city}${district}${meta.label}一覽`,
+        description: `${city}${district}共 ${list.length} 家${meta.label}機構`,
+        inLanguage: "zh-TW",
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "首頁", item: BASE_URL },
+          { "@type": "ListItem", position: 2, name: "機構總覽", item: `${BASE_URL}/institutions` },
+          { "@type": "ListItem", position: 3, name: meta.label, item: `${BASE_URL}/institutions/${meta.slug}` },
+          { "@type": "ListItem", position: 4, name: city, item: cityUrl },
+          { "@type": "ListItem", position: 5, name: district, item: url },
+        ],
+      },
+      {
+        "@type": "ItemList",
+        name: `${city}${district}${meta.label}清單`,
+        numberOfItems: list.length,
+        itemListElement: items,
+      },
+    ],
+  };
+}

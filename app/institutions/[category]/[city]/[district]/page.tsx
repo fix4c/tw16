@@ -7,7 +7,7 @@ import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
 import { CITIES, normalizeCity } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
 import { resolveDistrict, filterByDistrict, districtCounts, shouldHaveDistrictPage } from "@/lib/institutions/districts";
-import { categoryCityJsonLd } from "@/lib/institutions/seo";
+import { categoryDistrictJsonLd } from "@/lib/institutions/seo";
 
 type P = { category: string; city: string; district: string };
 
@@ -77,7 +77,7 @@ export default async function DistrictPage({ params }: { params: Promise<P> }) {
     <main className="min-h-screen flex flex-col bg-slate-50">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryCityJsonLd(meta, city + district, list)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryDistrictJsonLd(meta, city, district, list)) }}
       />
       <Header />
       <section className="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
