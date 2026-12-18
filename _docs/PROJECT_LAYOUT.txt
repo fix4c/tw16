@@ -1251,3 +1251,40 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 待線上確認 17cefee 部署後中文顯示正確
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【34】v4.5 補充：C4 完全確認成功
+----------------------------------------------------------------
+【驗證結果】
+  Preview URLs（17cefee / e344bd6）：
+    ・大小：286,161 bytes（原 3.7 MB）
+    ・含「依行政區瀏覽」「請選擇行政區」「醫療器材」皆為 true
+    ・無 Unicode escape、無 ??? 字元
+
+  Production URL 從 Node.js 無 UA 請求返回 403，
+  是 Cloudflare Bot 防護，非網站問題。
+  用 curl.exe（帶 UA）返回 200、286,310 bytes。
+
+【先前的「線上沒中文」是誤判】
+  PowerShell 5.1 的 `curl.exe | PowerShell` pipe 會用系統 ANSI
+  編碼讀 UTF-8 輸出，中文變成亂碼，導致 `$html -match '依行政區瀏覽'`
+  返回 false。改用 Node.js 直接讀取 Buffer 轉 utf8 即正常。
+
+  → 這個 pipe 編碼問題與先前「| node 吞中文」是同一家族問題。
+    未來驗證線上中文一律用 Node.js https.get + 設 UA，
+    不要用 `curl.exe | PowerShell -match`。
+
+【C4 任務正式結案】
+  ・醫療器材 city 頁 >500 筆 → 導航模式
+  ・新北市：3,705.8 KB → 280.2 KB（-92.4%）
+  ・>1 MB 頁面：7 → 0
+  ・33 個 city 頁受影響
+  ・commits: ff331a1 (初版) + 17cefee (i18n 修復) + e344bd6 (docs)
+
+變更記錄 v4.5 (2026-12-18)
+  - C4 完全確認成功（preview URLs 中文正常）
+  - 釐清 production 403 為 Node.js 無 UA 被擋
+  - 記錄 PowerShell pipe 編碼問題為驗證陷阱
+  - C4 正式結案
+
+----------------------------------------------------------------
