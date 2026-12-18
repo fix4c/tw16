@@ -105,7 +105,31 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           </div>
         ) : (
           <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
-            <p className="text-sm font-bold text-slate-500 mb-1">📍 依縣市瀏覽（由北而南、由西而東）</p>
+            {withData.length > 0 && (
+              <details className="mb-4 pb-4 border-b border-slate-100">
+                <summary className="cursor-pointer text-sm font-bold text-slate-600 hover:text-teal-700">
+                  📊 各縣市機構數量摘要（點擊展開，依筆數排序）
+                </summary>
+                <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
+                  {withData
+                    .slice()
+                    .sort((a, b) => (counts.get(b) ?? 0) - (counts.get(a) ?? 0))
+                    .map((city) => (
+                      <Link
+                        key={city}
+                        href={`/institutions/${category}/${encodeURIComponent(city)}`}
+                        className="flex items-center justify-between px-3 py-2 bg-slate-50 hover:bg-teal-50 rounded-lg text-sm transition-colors"
+                      >
+                        <span className="text-slate-700 font-medium">{city}</span>
+                        <span className="text-slate-500 tabular-nums">
+                          {(counts.get(city) ?? 0).toLocaleString("zh-TW")}
+                        </span>
+                      </Link>
+                    ))}
+                </div>
+              </details>
+            )}
+<p className="text-sm font-bold text-slate-500 mb-1">📍 依縣市瀏覽（由北而南、由西而東）</p>
             <p className="text-xs text-slate-400 mb-4">點縣市看全部，或展開「行政區」直接選擇鄉鎮市區。</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 items-start">
               {withData.map((city) => {
