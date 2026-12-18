@@ -874,3 +874,52 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 待驗證：workflow 下次執行後 headlines 是否即時部署
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【27】v3.8 補充：[skip ci] 修復已驗證成功
+----------------------------------------------------------------
+【最終驗證結果】
+  Workflow #39（workflow_dispatch 手動觸發）
+    產出的 commit：128fc47 chore: 每日自動更新醫療資訊
+    Message：無 [skip ci] ✅
+    Cloudflare Dashboard：✅ 有對應部署（10 min ago）
+
+【與修復前對比】
+  Commit 5e5c2d5  chore: 每日自動更新醫療資訊 [skip ci]
+    → Cloudflare: No deployment available ❌
+
+  Commit 128fc47  chore: 每日自動更新醫療資訊
+    → Cloudflare: ✅ 已部署
+
+  相同 workflow、相同動作（推 headlines.json），
+  差異僅在 [skip ci] 的有無，結果完全不同。
+
+【修復鏈】
+  1. ddcb21c  移除 daily-update.yml 中的 [skip ci]
+  2. 5587fee  加 -X ours 避免 rebase 衝突
+  3. 9ae6bb1  文件更新
+  4. workflow_dispatch 手動觸發驗證
+  5. 128fc47  workflow 產出（正確） → Cloudflare 自動部署
+
+【RSC 清理與 CI 修復專案正式結案】
+  已完成項目：
+    ✅ .txt 檔案清理（17,240 → 2,910）
+    ✅ Cloudflare Build command 改為 npm run build
+    ✅ build script 串接 prune-rsc-txt.js
+    ✅ 移除 postbuild lifecycle 依賴
+    ✅ 線上驗證：RSC .txt 全 404、靜態資產 200
+    ✅ [skip ci] 從 workflow 移除
+    ✅ -X ours 避免 rebase 衝突
+    ✅ workflow_dispatch 驗證 → 產出不含 [skip ci] → 觸發部署
+
+【未來每日自動化將執行的部署】
+  06:00 台灣：GitHub Actions 推 headlines → Cloudflare 部署
+  07:30 台灣：本機排程推 clinics → Cloudflare 部署
+  合計約 60 次/月，遠低於 500 次額度
+
+變更記錄 v3.8 (2026-12-18)
+  - 驗證 [skip ci] 移除成功（128fc47 觸發部署）
+  - RSC 清理與 CI 修復專案正式結案
+  - 準備進入下一階段：10 類機構 SEO 審計
+
+----------------------------------------------------------------
