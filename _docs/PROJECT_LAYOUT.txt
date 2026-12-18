@@ -744,3 +744,75 @@ v1.0 (2026-12-17)
   - next/link 實測（待填）
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【24】v3.5 補充：每日自動化更新機制與 skip ci 影響
+----------------------------------------------------------------
+【兩套獨立自動化機制】
+
+A. 本機 Windows 排程「tw16-clinics-daily」
+   位置：Get-ScheduledTask -TaskName "tw16-clinics-daily"
+   執行：powershell.exe 跑 scripts/local-update-clinics.ps1
+   時間：每日 07:30 台灣時間（推測）
+   推送內容：
+     - data/clinic-hours.json
+     - data/clinics.json
+   作者：fix4c（人為推送）
+   [skip ci]：無
+   → Cloudflare Pages 會自動部署
+
+B. GitHub Actions workflow `.github/workflows/daily-update.yml`
+   觸發：cron "0 22 * * *"（UTC 22:00 = 台灣 06:00）+ workflow_dispatch
+   執行：node scripts/fetch-headlines.mjs
+   環境變數：GEMINI_API_KEY（來自 GitHub secrets）
+   推送內容：
+     - data/headlines.json
+   作者：github-actions[bot]
+   [skip ci]：有（commit message 帶 "[skip ci]"）
+   → Cloudflare Pages 不部署（見下方警示）
+
+【skip ci 影響（重要）】
+  Cloudflare Pages 的 GitHub integration 偵測 commit message 中的
+  [skip ci] 標記，並在偵測到時跳過建置。
+  
+  結果：每日 headlines.json 更新從 GitHub Actions 推送，
+  但不觸發部署，直到下一次本機排程推送（07:30）才一起部署。
+  最大延遲：約 24 小時。
+  
+  解決方案（未決）：
+   選項 1：接受現狀（headlines 延遲 24h，影響有限）
+   選項 2：移除 [skip ci]（workflow 只有 schedule + workflow_dispatch
+           觸發，不被 commit 觸發，移除無副作用）
+   選項 3：改用 Cloudflare Deploy Hook（最專業但要額外設定）
+
+【scripts/ 目錄清單】
+  scripts/
+    etl/                          （資料 ETL 腳本）
+    fetch-clinics.mjs      5,289  診所資料抓取
+    fetch-headlines.mjs    7,991  每日新聞抓取（GitHub Actions 用）
+    gen-sample-institutions.mjs  3,423  機構範例資料產生器
+    local-update-clinics.ps1   882  本機每日診所更新（Windows 排程呼叫）
+    prune-rsc-txt.js       2,734  RSC payload 清理（build script 串接）
+
+【RSC 清理在每日自動部署中持續有效（已驗證）】
+  commit 5c0d302（每日診所更新）部署日誌：
+    > next build && node scripts/prune-rsc-txt.js
+    已移除 14330 個 RSC payload .txt（失敗 0 個），保留 2 個非 RSC .txt。
+    Uploading... (2910/2910)
+  線上驗證：
+    所有 .txt URL 皆 404
+    ads.txt / robots.txt / 首頁皆 200
+
+【about.txt 200 結案】
+  先前 200 是部署交替期 Cloudflare 邊緣節點殘留舊版本的暫態。
+  隨著後續部署完全覆蓋後自然消失（現在回 404）。
+  Cloudflare Pages 內部 RSC stub 的猜測已被推翻。
+
+變更記錄 v3.5 (2026-12-18)
+  - 揭露兩套每日自動更新機制
+  - 發現 [skip ci] 導致 headlines 更新未部署（最大延遲 24h）
+  - 建議三種處理選項（未決）
+  - 確認 RSC 清理在每日自動部署中持續有效
+  - about.txt 200 正式結案（現回 404）
+
+----------------------------------------------------------------
