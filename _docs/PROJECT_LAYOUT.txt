@@ -1143,3 +1143,48 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 待確認：title 屬性中文是否正常
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【32】v4.3 補充：方向 B 內部連結審計正式結案
+----------------------------------------------------------------
+【驗證確認（46afa36 部署後）】
+  ・title 屬性中文正常：「此區機構請見縣市頁」
+    （PowerShell 5.1 console 顯示的亂碼只是編碼問題，
+     不影響實際 HTML）
+  ・動物醫院南投縣南投市頁面：
+      span（不可點）= 3（水里鄉、名間鄉、埔里區）
+      link-active（自身區）= 1（南投市，bg-teal-50）
+      link-normal（可點他區）= 2（埔里鎮、竹山鎮，bg-white）
+  ・完整回歸驗證：指向不存在頁面的連結 = 0
+
+【方向 B 三個子項全部結案】
+  ① 孤立頁檢查：incoming=0 頁面數 0
+  ② 連結有效性：指向不存在頁面 0（修復 810 個 / 6,399 引用）
+  ③ 入口完整性：由 ① ② 隱含驗證
+
+【已修復的 commits】
+  b8f11f9  fix(seo): filter siblings section in district page
+           with shouldHaveDistrictPage to eliminate 810 broken links
+  46afa36  fix(i18n): restore Chinese title attribute in district
+           siblings section
+
+【備註（先前記錄的資料觀察）】
+  resolveDistrict 解析出的異常 district 名稱仍未修：
+    ・基隆市/基隆市（應為各行政區）
+    ・嘉義市/嘉義西區（應為東區/西區）
+    ・南投縣/埔里區（應為埔里鎮）
+  這些不是連結問題，屬資料解析品質。未來若有需求可排查
+  lib/institutions/districts.ts 的 parseFromAddress 邏輯。
+
+【三個主要階段全部結案】
+  ① RSC 清理：17,240 → 2,910 檔案
+  ② SEO 審計：category metadata、sitemap 907 假連結、district
+     metadata 抽樣 25/25
+  ③ 內部連結審計：0 孤立頁、810 個壞連結修復
+
+變更記錄 v4.3 (2026-12-18)
+  - 方向 B 內部連結審計正式結案
+  - title 修復確認、span 渲染確認、壞連結歸零確認
+  - 全部三個主要階段完成
+
+----------------------------------------------------------------
