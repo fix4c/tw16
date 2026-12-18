@@ -1188,3 +1188,66 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 全部三個主要階段完成
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【33】v4.4 補充：C4 醫療器材頁面體積優化完成
+----------------------------------------------------------------
+【問題】
+  medical-device 的 city 頁體積異常（>500 筆 item 的頁面）：
+    新北市：3,705.8 KB
+    臺北市：3,305.6 KB
+    臺中市：2,789.7 KB
+    高雄市：2,091.9 KB
+    桃園市：2,016.3 KB
+    臺南市：1,622.4 KB
+    彰化縣：1,016.1 KB
+  >1 MB 頁面共 7 個；500KB-1MB 共 29 個。
+
+【根因】
+  PagedGrid 是 "use client" 元件，整個 items 陣列被 Next.js
+  RSC 序列化到 HTML 的 self.__next_f.push script 內嵌。
+  新北市醫療器材 13,014 筆 × 約 190 bytes = 2.5 MB 純資料。
+
+【修復策略：方案 B（city 頁改導航模式）】
+  在 [city]/page.tsx 加常數 NAV_THRESHOLD = 500：
+    ・list.length === 0：顯示「暫無資料」
+    ・list.length > 500：顯示行政區導航卡片模式
+      （重用 [category]/page.tsx 的行政區卡片結構）
+    ・list.length <= 500：維持原 PagedGrid
+
+  受影響的 33 個 city 頁（>500 筆）：
+    medical-device：新北、台北、台中、高雄、桃園、台南、
+      彰化、新竹縣、屏東、新竹市、雲林、南投、嘉義縣、
+      宜蘭、嘉義市、苗栗、基隆、花蓮
+    pharmacy：新北、台中、高雄、台北、桃園、台南、彰化
+    long-term-care：台中、高雄、新北、台南、台北、桃園、彰化、屏東
+
+【修復效果】
+  ・新北市：3,705.8 KB → 280.2 KB（-92.4%）
+  ・>1 MB 頁面數：7 → 0
+  ・檔案數：不變（仍 2,910）
+  ・sitemap：不變（仍 2,072 district + 253 city + 13 category）
+
+【已 push 的 commits】
+  ff331a1  perf(seo): convert >500-item city pages to district
+           navigation mode
+  17cefee  fix(i18n): restore Chinese text in nav mode
+           (Unicode escape to bypass PowerShell encoding)
+
+【踩坑記錄：PowerShell 5.1 的 | 管道編碼問題】
+  用 `$nodeScript | node` 時，heredoc 裡的中文在管道中被吞成
+  `???`。正確做法：先用 `Out-File -Encoding UTF8` 寫入 .js 檔，
+  再 `node 該檔案` 執行。本專案已踩兩次（[district] title、
+  city navBlock），未來任何含中文的 Node 腳本一律用此模式。
+
+【待線上確認（17cefee 部署完成後）】
+  ・https://tw16.net/institutions/medical-device/新北市
+    應該含「依行政區瀏覽」「請選擇行政區」等中文
+  ・下載大小約 286,000 bytes
+
+變更記錄 v4.4 (2026-12-18)
+  - C4 醫療器材頁面體積優化完成（7 個 >1MB 頁面全降）
+  - 33 個 city 頁轉導航模式
+  - 待線上確認 17cefee 部署後中文顯示正確
+
+----------------------------------------------------------------
