@@ -5,14 +5,24 @@ const cache = new WeakMap<Institution, string | null>();
 function parseFromAddress(address: string, city: string): string | null {
   const a = (address ?? "")
     .trim()
+    .replace(/^\d{3,5}[_\s-]+/, "")
     .replace(/^(.{2,3}[市縣])/, (m) => m.replace(/台/g, "臺"));
   if (!a.startsWith(city)) return null;
   const rest = a.slice(city.length);
-  const m = rest.match(/^(.{1,4}?[區鄉鎮市])/);
+  const restClean = rest.startsWith(city) ? rest.slice(city.length) : rest;
+  if (city === "桃園市" && rest.startsWith("桃園市")) return "桃園區";
+  if (city === "嘉義市" && rest.startsWith("嘉義西區")) return "西區";
+  if (city === "南投縣" && rest.startsWith("埔里區")) return "埔里鎮";
+  if (city === "嘉義縣" && rest.startsWith("中山區")) {
+    const rest2 = rest.slice(3);
+    const m2 = rest2.match(/^(.{1,4}?[區鄉鎮市])/);
+    if (m2) return m2[1].replace(/台/g, "臺");
+  }
+  if (city === "基隆市" && restClean.startsWith("仁一路")) return "仁愛區";
+  const m = restClean.match(/^(.{1,4}?[區鄉鎮市])/);
   if (!m) return null;
   let d = m[1];
-  // 「新市區」不可被切成「新市」
-  if (d.endsWith("市") && rest[d.length] === "區") d += "區";
+  if (d.endsWith("市") && restClean[d.length] === "區") d += "區";
   return d.replace(/台/g, "臺");
 }
 
@@ -20,9 +30,11 @@ function parseFromAddress(address: string, city: string): string | null {
 export function resolveDistrict(i: Institution): string | null {
   if (cache.has(i)) return cache.get(i) ?? null;
   let d = parseFromAddress(i.address, i.city);
+  if (d === i.city) d = null;
   if (!d) {
     const raw = (i as { district?: string }).district;
-    d = raw ? raw.replace(/台/g, "臺") : null;
+    d = raw ? raw.replace(/^[\d_]+/, "").replace(/台/g, "臺") : null;
+    if (d === i.city) d = null;
   }
   cache.set(i, d);
   return d;
