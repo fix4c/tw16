@@ -816,3 +816,61 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - about.txt 200 正式結案（現回 404）
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【25】v3.6 補充：移除 [skip ci] 修復
+----------------------------------------------------------------
+【背景】
+  daily-update.yml workflow 推送 headlines.json 的 commit
+  帶 "[skip ci]" 標記，Cloudflare Pages 偵測到後跳過部署，
+  導致 headlines 每日更新最大延遲 24 小時（直到本機排程
+  07:30 推送時才一起部署）。
+
+【修復（commit ddcb21c）】
+  修改 .github/workflows/daily-update.yml：
+    - git commit -m "chore: 每日自動更新醫療資訊 [skip ci]"
+    + git commit -m "chore: 每日自動更新醫療資訊"
+
+  安全理由：此 workflow 只有 schedule + workflow_dispatch
+  觸發器，沒有 on: push 監聽，所以移除 [skip ci] 不會造成
+  「push → 建置 → push → 建置」的無限循環。唯一受影響的
+  是 Cloudflare Pages，這正是我們想要的。
+
+【預期效果】
+  06:00 台灣：GitHub Actions 推 headlines.json → Cloudflare 部署
+  07:30 台灣：本機排程推 clinics.json → Cloudflare 部署
+  合計每天 2 次部署，每月約 60 次，遠低於 500 次額度
+
+【驗證方式（兩種）】
+  方式 A：手動觸發 workflow
+    GitHub → Actions → 每日醫療資訊更新 → Run workflow
+    確認：(1) 新 commit 不含 [skip ci]
+          (2) Cloudflare Dashboard 出現對應部署
+
+  方式 B：等明早 06:00 自動觸發
+    觀察 GitHub Actions 與 Cloudflare Deployments
+
+【scripts/fetch-clinics.mjs 觀察（記錄用，不需修改）】
+  ・資料來源：健保署開放 API A21030000I-D21004-009
+  ・分頁：PAGE_SIZE = 1000
+  ・重試：最多 6 次，attempt * 5000ms 退避
+  ・安全機制：若新抓到數量 < 1000 或 < 舊值 80%，保留舊資料
+  ・舊地址修正：桃園縣 → 桃園市（2014 升格前地址）
+  ・看診時段：21 字元位元字串（週×上下午晚）
+  ・注意：specialty 混合了 FUNCTYPE_CNAME + HOSP_CODE_CNAME
+    （機構類型 + 機構類別），未來若要做「依科別篩選」功能
+    需先修正這個欄位
+
+【scripts/local-update-clinics.ps1 觀察】
+  ・git pull --rebase --autostash（避免與 GitHub Actions 衝突）
+  ・只 commit clinics.json + clinic-hours.json 兩個檔案
+  ・無 [skip ci] → 會觸發 Cloudflare 部署
+  ・--autostash 保護本機未提交改動
+
+變更記錄 v3.6 (2026-12-18)
+  - 移除 daily-update.yml 的 [skip ci]（commit ddcb21c）
+  - 分析 fetch-clinics.mjs 的資料來源、重試、安全機制
+  - 分析 local-update-clinics.ps1 的流程
+  - 待驗證：workflow 下次執行後 headlines 是否即時部署
+
+----------------------------------------------------------------
