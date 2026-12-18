@@ -103,21 +103,35 @@ export default async function DistrictPage({ params }: { params: Promise<P> }) {
         <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm mb-8">
           <p className="text-sm font-bold text-slate-500 mb-3">📁 切換{city}的行政區</p>
           <div className="flex flex-wrap gap-2">
-            {siblings.map(([d, n]) => (
-              <Link
-                key={d}
-                href={cityHref + "/" + encodeURIComponent(d)}
-                className={
-                  "px-3 py-1.5 text-sm rounded-lg border transition-colors " +
-                  (d === district
-                    ? "bg-teal-50 border-teal-200 text-teal-700 font-bold"
-                    : "bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700")
-                }
-              >
-                {d}
-                <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
-              </Link>
-            ))}
+            {siblings.map(([d, n]) => {
+              if (!shouldHaveDistrictPage(category, n)) {
+                return (
+                  <span
+                    key={d}
+                    className="px-3 py-1.5 text-sm rounded-lg border bg-slate-50 border-slate-100 text-slate-400"
+                    title="?????????"
+                  >
+                    {d}
+                    <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                  </span>
+                );
+              }
+              return (
+                <Link
+                  key={d}
+                  href={cityHref + "/" + encodeURIComponent(d)}
+                  className={
+                    "px-3 py-1.5 text-sm rounded-lg border transition-colors " +
+                    (d === district
+                      ? "bg-teal-50 border-teal-200 text-teal-700 font-bold"
+                      : "bg-white border-slate-200 text-slate-600 hover:border-teal-400 hover:text-teal-700")
+                  }
+                >
+                  {d}
+                  <span className="ml-1 text-xs text-slate-400">{n.toLocaleString("zh-TW")}</span>
+                </Link>
+              );
+            })}
           </div>
           <p className="text-xs text-slate-400 mt-3">
             <Link href={cityHref} className="text-teal-600 hover:underline">← 返回 {city} 全部{meta.label}</Link>
