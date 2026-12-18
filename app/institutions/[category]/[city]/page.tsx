@@ -9,6 +9,8 @@ import { loadCategory, filterByCity } from "@/lib/institutions/loader";
 import { districtCounts, shouldHaveDistrictPage } from "@/lib/institutions/districts";
 import { categoryCityJsonLd } from "@/lib/institutions/seo";
 
+
+const NAV_THRESHOLD = 500;
 export async function generateStaticParams() {
   const out: { category: string; city: string }[] = [];
   for (const cat of CATEGORIES) {
@@ -137,6 +139,40 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
             {cityName}目前尚無{meta.label}資料。可至 <Link href={"/institutions/" + category} className="underline">全台機構總覽</Link> 查看其他縣市。
+          </div>
+        ) : list.length > NAV_THRESHOLD ? (
+          <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+            <p className="text-sm font-bold text-slate-500 mb-1">?? ??????</p>
+            <p className="text-xs text-slate-400 mb-4">
+              {cityName}? {list.length.toLocaleString("zh-TW")} ?{meta.label}???????? {districts.length} ?????????????????
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+              {districts.map(([d, n]) => {
+                const hasPage = shouldHaveDistrictPage(category, n);
+                if (!hasPage) {
+                  return (
+                    <span
+                      key={d}
+                      className="block px-4 py-3 bg-slate-50 border border-slate-100 rounded-xl text-slate-400"
+                      title="????????????????"
+                    >
+                      <span className="block font-bold">{d}</span>
+                      <span className="block text-xs mt-0.5">{n.toLocaleString("zh-TW")} ?</span>
+                    </span>
+                  );
+                }
+                return (
+                  <Link
+                    key={d}
+                    href={"/institutions/" + category + "/" + encodeURIComponent(cityName) + "/" + encodeURIComponent(d)}
+                    className="block px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl hover:border-teal-400 transition-colors group"
+                  >
+                    <span className="block font-bold text-slate-900 group-hover:text-teal-700">{d}</span>
+                    <span className="block text-xs text-slate-500 mt-0.5">{n.toLocaleString("zh-TW")} ?</span>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
         ) : (
           <PagedGrid items={list} category={category} pageSize={30} />
