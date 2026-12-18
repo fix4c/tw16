@@ -953,3 +953,56 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   （curl、git log、docker inspect 等），都需注意。
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【29】v4.0 補充：SEO 審計完成，sitemap district bug 修復
+----------------------------------------------------------------
+【審計結果】
+  13 個 category 頁 SEO 健全：
+    Title 46-57 字元、Description 72-81 字元、canonical 全 True
+  city 頁：286 個生成，sitemap 收 253 個
+    → 33 個空資料頁 generateMetadata 已標 robots: noindex
+    → sitemap 不收空頁是正確設計，不需修
+  district 頁：本地 2,072 個
+    → sitemap 原本收 2,979 個（多 907 個不存在的 URL）
+    → 抽樣驗證：sitemap 有本地無的 URL 全部 404
+
+【根因】
+  app/sitemap.ts 的 district 區塊缺少 shouldHaveDistrictPage
+  過濾，與 [district]/page.tsx 的 generateStaticParams 邏輯
+  不一致。
+
+  shouldHaveDistrictPage 簽名：
+    (category: string, count: number): boolean
+    實作：
+      if (category === "health-center") return count >= 1;
+      return count >= 3;
+    意即：health-center 每個行政區都有頁，其他 category 需
+    該區 >= 3 筆機構才有頁。
+
+【修復】
+  修改 app/sitemap.ts：
+    1. import 加上 shouldHaveDistrictPage
+    2. district 區塊改為與 [district]/page.tsx 一致的邏輯：
+       先按 category × city × district 累計機構數，
+       再過濾 shouldHaveDistrictPage(cat.slug, count)
+
+【修復前的失敗嘗試（記錄用）】
+  第一版 Node 腳本用 regex 含 \n 的 pattern，因本機 sitemap.ts
+  是 CRLF 換行導致不匹配，oldBlock 為 null，腳本中止。
+  → 教訓：Node.js 讀檔處理 pattern 匹配時，避免用含 \n 的
+    regex，改用 indexOf 錨點 + slice 更穩健。
+
+【預期修復效果】
+  sitemap 總 URL：3,739 → 約 2,832（-907）
+  district：2,979 → 2,072
+  city：253 不變
+  category：13 不變
+
+變更記錄 v4.0 (2026-12-18)
+  - SEO 審計：category metadata 健全
+  - city sitemap 少 33 為正常（空頁 noindex）
+  - district sitemap 多 907 為真 bug（缺過濾）
+  - 修復 app/sitemap.ts
+
+----------------------------------------------------------------
