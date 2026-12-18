@@ -2,6 +2,15 @@ import type { Institution } from "./types";
 
 const cache = new WeakMap<Institution, string | null>();
 
+// 桃園市 2014 升格前的舊 district 對照表
+const TAOYUAN_OLD_TO_NEW: Record<string, string> = {
+  "中壢市": "中壢區", "八德市": "八德區", "大園鄉": "大園區",
+  "大溪鎮": "大溪區", "平鎮市": "平鎮區", "新屋鄉": "新屋區",
+  "楊梅市": "楊梅區", "楊梅鎮": "楊梅區", "蘆竹鄉": "蘆竹區",
+  "龍潭鄉": "龍潭區", "龜山鄉": "龜山區", "復興鄉": "復興區",
+  "觀音鄉": "觀音區",
+};
+
 function parseFromAddress(address: string, city: string): string | null {
   const a = (address ?? "")
     .trim()
@@ -22,7 +31,8 @@ function parseFromAddress(address: string, city: string): string | null {
   const m = restClean.match(/^(.{1,4}?[區鄉鎮市])/);
   if (!m) return null;
   let d = m[1];
-  if (d.endsWith("市") && restClean[d.length] === "區") d += "區";
+  if ((d.endsWith("市") || d.endsWith("鎮") || d.endsWith("鄉")) && restClean[d.length] === "區") d += "區";
+  if (TAOYUAN_OLD_TO_NEW[d]) return TAOYUAN_OLD_TO_NEW[d];
   return d.replace(/台/g, "臺");
 }
 
