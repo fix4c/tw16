@@ -1466,3 +1466,50 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 記錄 Purge Everything 解法
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【38】v4.7.2：CDN 快取 Purge 擱置，7 天自然過期後再驗證
+----------------------------------------------------------------
+【現況（2026-12-19）】
+  Cloudflare Dashboard 檢查：
+  ・Tiered Cache：未開啟
+  ・Cache Rules：無特殊規則
+  
+  多次 Purge Everything 後：
+  ・新 URL（平鎮區、前鎮區、左鎮區、中壢區、蘆竹區）：全部 200 ✓
+  ・舊 URL（平鎮、前鎮、中壢市、蘆竹鄉）：每次驗證不同組合
+    仍有 200（多 POP 異步傳播）
+  ・+query 破快取：全部 404（源站確認正確）
+  ・本地 out/：舊檔已刪、新檔存在（確認 build 正確）
+
+【決策：擱置，等 7 天自然過期】
+  舊 URL 的 CDN 快取 `s-maxage=604800`（7 天）到期後
+  自動 404。到期日約 2026-12-26 前後。
+
+  擱置理由：
+  ・源站已 100% 正確（+query 404 已證實）
+  ・本地 build 已驗證正確
+  ・Cloudflare 免費版多 POP 異步傳播固有行為
+  ・2026-12-26 左右會自動解決
+  ・繼續 Purge 或排查效益低
+
+【日後驗證（2026-12-26 或之後）】
+  重跑 verify-after-purge.js，4 個舊 URL 應一致 404：
+  ・long-term-care/桃園市/平鎮
+  ・long-term-care/高雄市/前鎮
+  ・smoking-cessation/桃園市/中壢市
+  ・smoking-cessation/桃園市/蘆竹鄉
+
+【2026-12-26 到期前若需立即解決的選項】
+  1. Cloudflare Dashboard → Caching → Custom Purge
+     對 4 個完整 URL 逐一 Purge（比 Purge Everything 傳播快）
+  2. 等到 7 天期滿（最簡單）
+  3. 若 Google Search Console 顯示舊 URL 索引問題，
+     可在該期間用 URL Removal Tool 手動請求移除
+
+變更記錄 v4.7.2 (2026-12-19)
+  - 確認 Tiered Cache 未開、Cache Rules 無規則
+  - CDN 快取問題擱置，等 7 天自然過期
+  - 下次驗證日期：2026-12-26 之後
+
+----------------------------------------------------------------
