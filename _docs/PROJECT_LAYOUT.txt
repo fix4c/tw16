@@ -1513,3 +1513,57 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 下次驗證日期：2026-12-26 之後
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【39】v4.8：C5 category 頁縣市機構數量摘要表完成
+----------------------------------------------------------------
+【新增功能】
+  app/institutions/[category]/page.tsx 的縣市卡片區塊上方
+  加入摺疊式「各縣市機構數量摘要」<details> 區塊：
+  ・依筆數降序排列
+  ・每縣市顯示機構名稱 + 筆數（tabular-nums 對齊）
+  ・可點擊連到該縣市頁
+  ・grid 2/3/4 欄響應式排版
+  ・收合狀態不干擾下方縣市卡片主視覺
+
+【commit c9bb655】
+  feat(ui): add collapsible city-by-city institution count summary
+  to category pages
+
+【驗證】
+  本地 build：13/13 category 頁全含「各縣市機構數量摘要」
+  檔案總數：2,912（不變）
+  線上驗證（部署後）：
+    ✓ /institutions/medical-device（516,693 bytes）
+    ✓ /institutions/pharmacy（476,464 bytes）
+    ✓ /institutions/blood-donation（244,060 bytes）
+
+【重要說明：category 頁與 city 頁大小差異】
+  C4 修的 280 KB 是 city 頁（醫療器材/新北市）。
+  Category 頁（醫療器材）本身含 22 縣市卡片 + 各縣市行政區
+  details 清單，本就 500 KB 左右。加了摘要區後約 505 KB，
+  增量僅幾 KB（22 個新 <a> 標籤）。
+  Category 頁面體積不是本輪 C4 處理範圍（那次是 city 頁瘦身）。
+
+【踩坑記錄：PowerShell 提示符不能直接貼 JSX】
+  上輪嘗試直接貼 JSX 到 PowerShell 提示符執行（{withData.length
+  > 0 && (<details...)}），PowerShell 把它當命令解析，出現
+  大量「&& 語彙基元不是有效陳述式」等錯誤。
+  正確做法：把 JSX 包在 @' ... '@ 內，用 Out-File 寫入 .js
+  檔，再 node 執行。
+  
+  教訓：任何 JSX / TS 程式碼一律用 Out-File + node 執行，
+  絕不直接貼到 PowerShell 提示符。
+
+【下一步方向】
+  C1：category 頁說明文字豐富度（13 段 100–200 字說明）
+  C3：相關類別交叉推薦
+  E 系列：JSON-LD / Open Graph / 效能 / 行動裝置體驗
+  CDN 快取：2026-12-26 之後驗證舊 URL 是否全 404
+
+變更記錄 v4.8 (2026-12-19)
+  - C5 完成（commit c9bb655）：category 頁加縣市摘要表
+  - 13/13 本地 + 3/3 線上驗證通過
+  - 記錄 PowerShell 提示符貼 JSX 的踩坑
+
+----------------------------------------------------------------
