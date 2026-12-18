@@ -923,3 +923,33 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 準備進入下一階段：10 類機構 SEO 審計
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【28】v3.9 補充：PowerShell 5.1 的 -match on array 陷阱
+----------------------------------------------------------------
+【問題】
+  執行 `$html = & curl.exe -s $url` 時，curl 輸出逐行結果，
+  PowerShell 5.1 把 `$html` 存成 string[]（陣列），
+  不是單一字串。
+
+  後續 `if ($html -match 'pattern') { $matches[1] }`：
+    ・-match 對陣列會回傳「符合的行」的陣列
+    ・$matches 變數不會被設定（Null）
+    ・$matches[1] 拋「無法編制 Null 陣列的索引」
+
+  症狀：所有 category 全部拋錯，看起來像 regex 完全失效。
+
+【修復】
+  1. 用 `-join` 合併成單一字串：
+       $html = ((& curl.exe -s $url) -join "`n")
+  2. 用 [regex]::Match() 取代 if(-match)+$matches：
+       $m = [regex]::Match($html, 'pattern')
+       if ($m.Success) { $m.Groups[1].Value }
+
+  兩者並用最穩定。
+
+【這個陷阱的適用範圍】
+  任何 PowerShell 5.1 中「外部命令輸出 + 正則解析」的場景
+  （curl、git log、docker inspect 等），都需注意。
+
+----------------------------------------------------------------
