@@ -142,9 +142,9 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
           </div>
         ) : list.length > NAV_THRESHOLD ? (
           <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
-            <p className="text-sm font-bold text-slate-500 mb-1">?? ??????</p>
+            <p className="text-sm font-bold text-slate-500 mb-1">📁 依行政區瀏覽</p>
             <p className="text-xs text-slate-400 mb-4">
-              {cityName}? {list.length.toLocaleString("zh-TW")} ?{meta.label}???????? {districts.length} ?????????????????
+              {cityName}共 {list.length.toLocaleString("zh-TW")} 筆{meta.label}，依行政區分散於 {districts.length} 個區域。請選擇行政區查看完整列表。
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
               {districts.map(([d, n]) => {
@@ -154,10 +154,10 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
                     <span
                       key={d}
                       className="block px-4 py-3 bg-slate-50 border border-slate-100 rounded-xl text-slate-400"
-                      title="????????????????"
+                      title="此區機構筆數較少，請由縣市頁查看"
                     >
                       <span className="block font-bold">{d}</span>
-                      <span className="block text-xs mt-0.5">{n.toLocaleString("zh-TW")} ?</span>
+                      <span className="block text-xs mt-0.5">{n.toLocaleString("zh-TW")} 筆</span>
                     </span>
                   );
                 }
@@ -168,7 +168,7 @@ export default async function CategoryCityPage({ params }: { params: Promise<{ c
                     className="block px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl hover:border-teal-400 transition-colors group"
                   >
                     <span className="block font-bold text-slate-900 group-hover:text-teal-700">{d}</span>
-                    <span className="block text-xs text-slate-500 mt-0.5">{n.toLocaleString("zh-TW")} ?</span>
+                    <span className="block text-xs text-slate-500 mt-0.5">{n.toLocaleString("zh-TW")} 筆</span>
                   </Link>
                 );
               })}
