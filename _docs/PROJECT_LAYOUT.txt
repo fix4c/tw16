@@ -1067,3 +1067,79 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - SEO 審計階段正式結案
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【31】v4.2 補充：內部連結審計完成，修復 810 個 district 壞連結
+----------------------------------------------------------------
+【審計方法】
+  Node.js 腳本掃描 out/ 下所有 HTML，提取 /institutions/* 連結，
+  檢查每個 href 對應的 HTML 檔案是否存在於 out/。
+
+【修復前】
+  掃描 HTML：2,868
+  總連結（同頁去重後）：59,566
+  指向不存在頁面的連結：6,399 次引用
+  不重複的壞連結目標：810 個
+
+  依類型分組：全部是 district（100%）
+  來源類型統計：全部來自 district 頁（100%）
+
+  各 category 壞連結數：
+    smoking-cessation：157
+    home-nursing：147
+    nursing-home：112
+    nursery：92
+    animal-hospital：82
+    mental-rehab：69
+    pharmacy：51
+    medical-lab：50
+    postpartum-care：26
+    medical-device：15
+    blood-donation：5
+    long-term-care：4
+    health-center：0（shouldHaveDistrictPage 對 health-center 是 count >= 1，每區都有頁）
+
+【根因】
+  app/institutions/[category]/[city]/[district]/page.tsx 的
+  siblings 區塊直接用 districtCounts(cityList) 的結果 map 成
+  <Link>，沒有呼叫 shouldHaveDistrictPage 過濾。
+  導致 count < 3 的 district（非 health-center）也被渲染成可點連結，
+  但這些 district 頁根本不存在。
+
+【修復（commit b8f11f9）】
+  修改 [district]/page.tsx 的 siblings 區塊，加上
+  shouldHaveDistrictPage(category, n) 判斷：
+    ・true：渲染 <Link>（可點）
+    ・false：渲染 <span>（灰色不可點，帶 title 提示）
+
+  與 [city]/page.tsx 的行為一致。
+
+【修復後】
+  掃描 HTML：2,868
+  總連結（同頁去重後）：53,167（-6,399）
+  指向不存在頁面的連結：0
+  不重複的壞連結目標：0
+
+【內部連結審計三個子項全部完成】
+  ① 孤立頁檢查：incoming=0 的頁面數 0
+  ② 連結有效性檢查：指向不存在頁面的連結 0
+  ③ 入口完整性：由 ① 與 ② 隱含驗證（所有頁面都有連結、所有連結都有效）
+
+【未修但已記錄的資料觀察】
+  以下 district 名稱異常（resolveDistrict 解析產生）：
+    ・基隆市/基隆市（應為各行政區）
+    ・嘉義市/嘉義西區（應為東區/西區）
+    ・南投縣/埔里區（應為埔里鎮）
+  不屬連結修復範圍，但建議未來排查 resolveDistrict 的解析規則。
+
+【可能殘留 issue】
+  title 屬性（"此區機構請見縣市頁"）在 git diff 中顯示為
+  "?????????"。需確認是 PowerShell console 輸出編碼問題，
+  或檔案真的被寫成問號。若後者需修復（Unicode escape 方式）。
+
+變更記錄 v4.2 (2026-12-18)
+  - 內部連結審計完成
+  - 修復 810 個 district 壞連結（commit b8f11f9）
+  - 待確認：title 屬性中文是否正常
+
+----------------------------------------------------------------
