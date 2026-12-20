@@ -24,6 +24,14 @@ export const metadata: Metadata = {
     siteName: "tw16.net 台灣醫療網",
     title: "tw16.net 台灣醫療網",
     description: "全台診所與醫院查詢、AI 症狀分診、就醫指南與健保權益。",
+    images: [
+      {
+        url: "https://tw16.net/og-default.png",
+        width: 1200,
+        height: 630,
+        alt: "tw16.net 台灣醫療網",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",

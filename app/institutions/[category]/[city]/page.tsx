@@ -39,6 +39,22 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
       description: c + "共 " + count + " 筆" + meta.label,
       url: canonicalUrl,
       type: "website",
+      siteName: "tw16.net 台灣醫療網",
+      locale: "zh_TW",
+      images: [
+        {
+          url: "https://tw16.net/og-default.png",
+          width: 1200,
+          height: 630,
+          alt: c + meta.label + "一覽 | tw16.net",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: c + meta.label + "一覽 | 台灣醫療入口",
+      description: c + "共 " + count + " 筆" + meta.label,
+      images: ["https://tw16.net/og-default.png"],
     },
   };
 }

@@ -56,6 +56,22 @@ export async function generateMetadata({ params }: { params: Promise<P> }): Prom
       description: city + district + "共 " + count + " 筆" + meta.label,
       url,
       type: "website",
+      siteName: "tw16.net 台灣醫療網",
+      locale: "zh_TW",
+      images: [
+        {
+          url: "https://tw16.net/og-default.png",
+          width: 1200,
+          height: 630,
+          alt: city + district + meta.label + " | tw16.net",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: city + district + meta.label + " | 台灣醫療入口",
+      description: city + district + "共 " + count + " 筆" + meta.label,
+      images: ["https://tw16.net/og-default.png"],
     },
   };
 }

@@ -42,6 +42,22 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
       description,
       url: `https://tw16.net/institutions/${category}`,
       type: "website",
+      siteName: "tw16.net 台灣醫療網",
+      locale: "zh_TW",
+      images: [
+        {
+          url: "https://tw16.net/og-default.png",
+          width: 1200,
+          height: 630,
+          alt: full ? `全台${meta.label}一覽 | tw16.net` : `${meta.label}一覽 | tw16.net`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: full ? `全台${meta.label}一覽 | 台灣醫療入口` : `${meta.label}一覽 | 台灣醫療入口`,
+      description,
+      images: ["https://tw16.net/og-default.png"],
     },
   };
 }
