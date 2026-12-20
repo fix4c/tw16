@@ -208,15 +208,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const [rawCounty, ...rawSpecs] = decodedSlug.split("-");
   const countyName = normalizeCountyName(rawCounty);
   const specialtyName = rawSpecs.join("-");
+  // canonical 一律指向「臺」版（去掉「台北市」之類的重複 URL）
+  const canonicalSlug = specialtyName ? `${countyName}-${specialtyName}` : countyName;
+  const canonicalUrl = `https://tw16.net/clinics/${encodeURIComponent(canonicalSlug)}`;
 
   if (specialtyName) {
     return {
       title: `${countyName}${specialtyName}診所推薦 | 台灣醫療入口`,
+      alternates: { canonical: canonicalUrl },
       description: `為您整理${countyName}所有${specialtyName}相關的健保特約診所與醫院。包含地址、電話與看診資訊。`,
     };
   }
   return {
     title: `${countyName}診所與醫院推薦 | 台灣醫療入口`,
+    alternates: { canonical: canonicalUrl },
     description: `收錄${countyName}所有健保特約診所與醫院。提供診所地址、電話與科別查詢，幫助您快速找到附近的醫療資源。`,
   };
 }
@@ -340,7 +345,7 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
         )}
 
         <div className="grid md:grid-cols-2 gap-4">
-          {finalClinics.slice(0, 100).map((c, i) => {
+          {finalClinics.slice(0, 30).map((c, i) => {
             const depts = extractDepartments(c);
             return (
               <article key={i} className="bg-white rounded-2xl p-5 shadow-sm border border-slate-100 hover:shadow-md transition-all duration-300 flex flex-col">
@@ -367,7 +372,7 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
 
         {finalClinics.length > 100 && (
           <p className="text-center text-sm text-slate-400 mt-8">
-            僅顯示前 100 筆，請使用上方「返回全台搜尋」進行更精準的篩選。
+            僅顯示前 30 筆，請使用上方「返回全台搜尋」進行更精準的篩選。
           </p>
         )}
       </section>
