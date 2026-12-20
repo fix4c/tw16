@@ -1,0 +1,239 @@
+================================================================
+TW16.NET 專案最終交接摘要（一頁式）
+================================================================
+產出日期：2026-12-19
+GitHub   ：https://github.com/fix4c/tw16
+網域     ：https://tw16.net
+本地     ：C:\Users\Administrator\projects\tw16
+
+若要深入了解完整歷史與技術細節，請讀：
+  _docs/PROJECT_LAYOUT.txt（45 個大章節、~800 行）
+
+----------------------------------------------------------------
+一、全站狀態（截至 2026-12-19）
+----------------------------------------------------------------
+框架     ：Next.js 16（App Router，output: 'export'）
+部署     ：push 到 GitHub main → Cloudflare Pages 自動建置
+後端     ：Cloudflare Pages Functions + D1 + Turnstile
+搜尋     ：Fuse.js（全站）
+AI       ：Gemini（AI 分診 + 每日新聞抓取）
+檔案總數 ：2,912（Cloudflare 上限 20,000，剩餘 17,088）
+HTML 總大小：約 620 MB
+>1 MB 頁面：0（曾 134 頁）
+最大頁面 ：790 KB（medical-device/臺北市/中山區）
+頁面數   ：2,868 HTML
+  ├─ /institutions：2,371（13 category + 286 city + 2,072 district）
+  ├─ /clinics    ：452
+  ├─ /guides     ：28
+  ├─ /tools      ：5
+  └─ 其他         ：12
+
+----------------------------------------------------------------
+二、已完成的所有階段（12 個主階段）
+----------------------------------------------------------------
+【1】RSC 清理
+  ・out/ 目錄 17,240 → 2,910 檔案（釋放 14,330 額度）
+  ・根因：Next.js 16 App Router 為每個預渲染路由生成 4–5 個
+    .txt RSC payload，佔 83% 檔案
+  ・解法：build script 串接 prune-rsc-txt.js，依內容特徵判斷
+    （$Sreact.fragment / 數字冒號開頭）刪除 RSC .txt，保留
+    robots.txt / ads.txt / .well-known/*
+  ・commit：d05e18c / fe7ba88
+
+【2】CI 修復
+  ・[skip ci] 從 daily-update.yml 移除（Cloudflare Pages 偵測
+    該標記會跳過部署）
+  ・加 -X ours 到 git pull --rebase，避免衝突
+  ・commit：ddcb21c / 5587fee
+
+【3】SEO 審計（sitemap）
+  ・sitemap 收 2,979 個 district URL，實際只存在 2,072 個
+    → 907 個 404 壞連結
+  ・解法：sitemap.ts 補 shouldHaveDistrictPage 過濾
+  ・commit：edc4b11
+
+【4】內部連結審計
+  ・810 個 district 壞連結（6,399 引用）
+  ・根因：[district]/page.tsx 的 siblings 區塊沒過濾
+    shouldHaveDistrictPage
+  ・解法：加過濾 + 中文 title 修復（Unicode escape）
+  ・commit：b8f11f9 / 46afa36
+
+【5】C4 醫療器材體積
+  ・medical-device 新北市 city 頁 3,705.8 KB
+  ・根因：PagedGrid 是 "use client"，整個 13,014 筆 items
+    被序列化到 self.__next_f.push 的 RSC payload
+  ・解法：>500 筆的 city 頁改「行政區導航模式」
+  ・新北市：3,705.8 → 280.2 KB（-92.4%）
+  ・commit：ff331a1 / 17cefee
+
+【D1】地址重複城市名
+  ・67 筆異常（桃園市桃園市中山路…、新竹市新竹市東區…）
+  ・根因：parseFromAddress regex 未處理
+  ・解法：districts.ts 加郵遞區號去前綴、去重複城市名、
+    桃園/嘉義/南投/基隆 特例
+  ・commit：e07dba9
+
+【D 擴大】直轄市舊格式
+  ・1,574 筆舊格式（平鎮→平鎮區、前鎮→前鎮區、左鎮→左鎮區
+    + 桃園 13 個 2014 升格前舊名）
+  ・根因：
+    a) regex 非貪婪陷阱（市|鎮|鄉 + 區 沒涵蓋鎮/鄉）
+    b) 桃園市 2014 升格前舊名（中壢市、蘆竹鄉等）
+  ・解法：特判行擴展至市|鎮|鄉 + TAOYUAN_OLD_TO_NEW 對照表
+  ・commit：20f58ad
+
+【C5】category 頁縣市摘要
+  ・13 個 category 頁上方加摺疊式「各縣市機構數量摘要」
+  ・依筆數降序、可點擊連到縣市頁
+  ・commit：c9bb655
+
+【E1】JSON-LD
+  ・district 頁 JSON-LD 的 CollectionPage url 錯誤
+    （city + district 黏在一起）
+  ・解法：新增 categoryDistrictJsonLd 函式（city/district
+    分開 encode），BreadcrumbList 從 4 項擴到 5 項
+  ・commit：3872dc5
+
+【E2】Open Graph
+  ・所有頁面缺 og:image（社群分享無縮圖）
+  ・子頁面 openGraph 淺層覆蓋導致 site_name/locale 丟失
+  ・子頁面 twitter 未覆蓋導致都是首頁值
+  ・解法：layout + 3 個 generateMetadata 加 images/siteName/
+    locale/twitter
+  ・commit：b89b3d3
+
+【E3】效能審計
+  ・clinics 頁 1,267 KB（100 筆診所 RSC payload）
+  ・18 組「台北市 vs 臺北市」重複 URL（sitemap 雙收）
+  ・解法：加 canonical（一律指臺版）+ slice(0, 100) → 30
+  ・clinics 頁 1,267 → 537 KB（-58%）
+  ・commit：00ed068
+
+【E4】行動裝置體驗
+  ・6 頁自動化檢查：viewport、Tailwind 響應式前綴、@media、
+    固定寬度、<table>、overflow-x、hamburger 全部通過
+  ・無需人眼檢查、無需修改
+
+【D 最後一筆】YMCA 長照機構
+  ・city 高雄市 → 臺南市、district 臺南市 → 安平區、
+    address 去「高雄市」前綴
+  ・commit：906082f
+
+----------------------------------------------------------------
+三、待辦（非急迫，全部已記錄）
+----------------------------------------------------------------
+【CDN 快取自然過期】
+  ・4 個舊 district URL（平鎮、前鎮、中壢市、蘆竹鄉）
+    仍被 Cloudflare CDN 快取（s-maxage=604800 = 7 天）
+  ・到期日：約 2026-12-26
+  ・到期後自動 404，不需處理
+  ・若急於解決：Cloudflare Dashboard → Caching → Purge Everything
+    （但之前的 Purge 未能完全清除多 POP 快取）
+
+【可選優化（非急迫）】
+  ・medical-device district 頁 790 KB（中山區、大安區等）
+    可能可用 C4 模式瘦身，但未到警戒線
+  ・C1：category 頁說明文字豐富度（13 段 100-200 字文案）
+  ・C3：相關類別交叉推薦（categories.ts 加 related 欄位）
+
+【已擱置】
+  ・4 MB JS chunk（0me1gq-ok4vrl.js）= clinics.json 完整
+    內嵌，但 lazily loaded（不在任何 HTML 中），影響有限
+  ・雙路徑「台北市」URL 保留（兼容舊連結，canonical 已解決
+    SEO duplicate）
+
+----------------------------------------------------------------
+四、重要檔案位置
+----------------------------------------------------------------
+核心程式碼：
+  app/institutions/[category]/page.tsx       category 頁 + C5 摘要
+  app/institutions/[category]/[city]/page.tsx   city 頁 + C4 導航模式
+  app/institutions/[category]/[city]/[district]/page.tsx  district 頁
+  app/clinics/[slug]/page.tsx                clinics 頁（E3 canonical）
+  lib/institutions/districts.ts              parseFromAddress（D1 + D 擴大）
+  lib/institutions/seo.ts                    JSON-LD（E1）
+  app/layout.tsx                             全站 metadata（E2）
+  app/sitemap.ts                             sitemap（3 假連結修復）
+  scripts/prune-rsc-txt.js                   RSC 清理（1）
+  package.json                               build script 串接清理
+
+資料：
+  data/clinics.json                          22,127 筆（每日更新）
+  data/clinic-hours.json                     看診時段
+  data/institutions/*.json                   13 類機構（68,546+ 筆）
+  data/headlines.json                        每日頭條（AI 生成）
+
+自動化：
+  .github/workflows/daily-update.yml         headlines 更新（06:00）
+  scripts/local-update-clinics.ps1           clinics 更新（07:30）
+  Windows 排程：tw16-clinics-daily
+
+----------------------------------------------------------------
+五、下次開新對話時
+----------------------------------------------------------------
+直接把這個檔案內容貼上（或說「讀取 _docs/PROJECT_LAYOUT.txt」），
+就能在短時間內掌握全站佈局與所有歷史變更，不需重新溝通。
+
+要深入某個技術細節：讀 PROJECT_LAYOUT.txt 對應章節
+要完整歷史：讀 PROJECT_LAYOUT.txt 全部
+要最新狀態：讀本檔案
+
+----------------------------------------------------------------
+六、環境與憑證（不列出內容）
+----------------------------------------------------------------
+環境變數檔案（勿洩漏）：
+  .env / .env.local / .dev.vars
+
+Cloudflare 帳號憑證：見 Cloudflare Dashboard
+GitHub 推送權限：本機已有
+
+D1 資料庫：tw16_reviews（binding: TW16_REVIEWS）
+Pages 專案：tw16
+Pages Functions：functions/api/
+
+----------------------------------------------------------------
+七、常用指令（PowerShell）
+----------------------------------------------------------------
+進入專案：cd C:\Users\Administrator\projects\tw16
+本地開發：npm run dev  （http://localhost:3100）
+建置    ：npm run build  （輸出 out/）
+檔案計數：(Get-ChildItem out -Recurse -File).Count
+推送    ：git add -A; git commit -m "訊息"; git push
+
+----------------------------------------------------------------
+八、統計數字一覽
+----------------------------------------------------------------
+起始狀態（2026-12-17 對話開始時）
+  檔案總數：17,240
+  >1 MB 頁面：7（medical-device city 頁）
+  >1 MB 頁面（含 clinics）：134
+  sitemap district 假連結：907
+  內部連結壞連結：810（6,399 引用）
+  直轄市舊格式 district：1,574
+  地址重複城市名：67
+  Open Graph og:image：缺失
+  JSON-LD district URL：錯誤
+  clinics 頁大小：1,267 KB
+  台北/臺北 clinics 重複：18 組
+
+最終狀態（2026-12-19）
+  檔案總數：2,912（-83%）
+  >1 MB 頁面：0（全部消除）
+  sitemap district：2,072（全部正確）
+  內部連結壞連結：0
+  直轄市舊格式：0
+  地址重複城市名：0
+  Open Graph og:image：4 個核心頁全有（1200×630）
+  JSON-LD district URL：分段正確 + Breadcrumb 5 項
+  clinics 頁大小：537 KB（-58%）
+  台北/臺北 clinics：canonical 統一指向臺版
+
+資料修復總計：1,642 筆（67 + 1,574 + 1）
+體積瘦身：3.7 MB → 280 KB（新北市醫療器材）
+        1,267 KB → 537 KB（clinics 頁）
+        >1 MB 頁面 134 → 0
+
+================================================================
+文件結束（一頁式摘要）
+================================================================
