@@ -1,0 +1,512 @@
+﻿================================================================
+TW16.NET 專案 AI 助手交接文件（v1）
+================================================================
+產出日期：2026-12-19
+最後 commit：6b6a119
+使用者：tw16.net 維護團隊
+
+這份文件是給「未來與 AI 助手對話時」提交用的交接文件。
+提交方式：把這份文件內容貼上，然後說明你想做什麼。
+AI 讀完這份就能在短時間內掌握全站架構與所有歷史變更。
+
+----------------------------------------------------------------
+【第一部分】協作守則（AI 必須遵守）
+----------------------------------------------------------------
+
+1. 一律用 PowerShell 指令，由使用者執行
+   AI 提指令，使用者貼上執行。不用 bash / cmd / 其他 shell。
+
+2. 不清楚架構時，先下「只讀」指令排查，不要貿然修改
+   只讀指令範例：Get-ChildItem、Get-Content、Select-String、
+   node -e "console.log(...)"（讀檔但不寫檔）。
+   排查確認事實後再規劃修改。避免「修好 A 弄壞 B」。
+
+3. 修改檔案的方式
+   ・檔案含中文時：絕對不要 `$js | node`（管道會吞中文）
+     正確：`$js | Out-File $env:TEMP\x.js -Encoding UTF8`
+           然後 `node $env:TEMP\x.js`
+   ・修改 .ts/.tsx 檔案：Node.js 讀檔後先
+     `content.replace(/\r\n/g, '\n')` 統一為 LF（檔案實際是 CRLF）
+     再進行字串替換。用 indexOf 錨點 + slice 比 regex 穩。
+   ・每次 replace 前檢查 occurrence === 1，多次或零次都中止。
+   ・含 JSX/TS 程式碼不能直接貼到 PowerShell 提示符
+     （`<`、`{`、`&&` 會被 PowerShell 當命令解析）
+     正確：包在 @' ... '@ 內，用 Out-File 寫 .js 再 node 執行。
+
+4. 修改前後的驗證流程
+   ・修改前：git status --short 確認工作區乾淨
+   ・修改後：git diff --stat 確認改動範圍合理
+   ・build 驗證：npm run build（輸出到 out/）
+   ・檔案數計數：(Get-ChildItem out -Recurse -File).Count
+   ・線上驗證：等 5–10 分鐘（Cloudflare build），
+     不要依賴固定 sleep。用 Dashboard 看 Success 或跑 polling 腳本。
+
+5. 每次修改後必須更新文件
+   ・_docs/PROJECT_LAYOUT.txt：章節編號連續（下一個是【46】）
+   ・寫清楚：問題、根因、修法、commit、驗證結果
+   ・commit message 用「type(scope): 訊息」格式
+
+6. Cloudflare Pages 的特殊行為（已知坑）
+   ・[skip ci] 會讓 Cloudflare 跳過部署
+   ・build + deploy 需 5–10 分鐘（不是即時）
+   ・舊 URL 的 CDN 快取 s-maxage=604800（7 天）
+   ・Purge Everything 是多 POP 異步傳播，不同地區生效時間不同
+   ・檢查線上中文要用 Node.js https.get，不要用
+     `curl.exe | PowerShell -match`（pipe 吞中文）
+
+7. 檔案數預算（Cloudflare Pages 免費版上限 20,000）
+   ・目前 out/ 檔案數：2,912（剩餘 17,088）
+   ・HTML 檔數：2,868
+   ・任何「新增大量頁面」的規劃都要先估檔案數影響
+   ・新增一個 district 頁可能產生 1 個 HTML（加上 RSC 清理後）
+
+8. 不要做的事
+   ・不要擅自修改 wrangler.toml 的 database_id / binding
+   ・不要洩漏 .env / .env.local / .dev.vars 的內容
+   ・不要在沒有排查前就改 sitemap / 路由 / 資料解析邏輯
+
+----------------------------------------------------------------
+【第二部分】專案基礎資訊
+----------------------------------------------------------------
+
+專案名稱 ：tw16
+網域     ：https://tw16.net
+GitHub   ：https://github.com/fix4c/tw16
+本機路徑 ：C:\Users\Administrator\projects\tw16
+主要語言 ：繁體中文（zh-Hant）
+
+技術棧：
+  前端框架 ：Next.js 16.4.6（App Router, output: 'export'）
+  樣式     ：Tailwind CSS 4.3.3
+  部署     ：push main → Cloudflare Pages 自動建置
+  後端/API ：Cloudflare Pages Functions（functions/api/）
+  資料庫   ：Cloudflare D1（tw16_reviews / binding: TW16_REVIEWS）
+  搜尋     ：Fuse.js
+  AI       ：Gemini（AI 症狀分診 + 每日新聞抓取）
+  防刷     ：Cloudflare Turnstile
+  廣告     ：Google AdSense
+
+本機環境：
+  Node.js  ：v26.13.1
+  npm      ：11.20.0
+  本機埠   ：3100（npm run dev）
+
+Cloudflare 建置環境：
+  Node.js  ：22.23.4
+  建置指令 ：npm run build
+  輸出目錄 ：out
+  建置時間 ：約 5–10 分鐘（含 npm ci + next build + deploy）
+
+----------------------------------------------------------------
+【第三部分】整站架構
+----------------------------------------------------------------
+
+■ 目錄結構（根目錄）
+
+  app/          Next.js App Router（頁面路由）
+  components/   根層級元件（與 app/components/ 並存，少用）
+  lib/          共用工具（institutions/districts.ts、seo.ts 等）
+  data/         資料檔（JSON）
+  raw/          原始 CSV（不進 out/）
+  functions/    Cloudflare Pages Functions（api/）
+  scripts/      資料處理與建置腳本
+  migrations/   D1 migrations
+  public/       靜態資源（og-default.png、icon.png、ads.txt、robots.txt 等）
+  _docs/        專案文件（本檔、PROJECT_LAYOUT.txt、PROJECT_FINAL_SUMMARY.txt）
+  .github/      GitHub Actions workflows
+  .next/        建置中間產物（不上傳）
+  out/          build 輸出（Cloudflare Pages 部署來源，約 2,912 檔案）
+
+■ 路由地圖
+
+  靜態頁面：
+    /                        首頁
+    /about /privacy /disclaimer
+    /hospitals               醫院
+    /rankings                排行榜
+    /institutions            機構總覽
+    /institutions/[category]                      13 類別（健康中心、藥局等）
+    /institutions/[category]/[city]               286 個縣市頁
+    /institutions/[category]/[city]/[district]    2,072 個行政區頁
+    /clinics                 診所/醫院查詢入口
+    /clinics/[slug]          452 個（22 縣市 × 19 科別，含台/臺兼容）
+    /guides                  就醫指南
+    /guides/[slug]           28 個（含靜態 + 動態）
+    /tools/assistant         AI 分診助手（Gemini）
+    /tools/bmi               
+    /tools/health-tracker    
+    /tools/symptoms          
+    /tools/water             
+
+  特殊檔案：
+    app/globals.css
+    app/layout.tsx
+    app/not-found.tsx
+    app/page.tsx
+    app/robots.ts
+    app/sitemap.ts
+
+■ 資料來源（data/）
+
+  clinics.json            22,127 筆診所（每日 07:30 本機更新）
+  clinic-hours.json       看診時段（21 字元位元字串，週×上下午晚）
+  headlines.json          每日頭條（每日 06:00 GitHub Actions 更新）
+  hospitals.json          醫院
+  health-checkup-items.json
+  symptoms.json           症狀導航資料
+  dept-codes.csv          科別代碼
+
+  institutions/           13 類機構資料（合計 68,546+ 筆）
+    health-center.json     衛生所
+    pharmacy.json          藥局
+    long-term-care.json    長照機構（11,736 筆）
+    animal-hospital.json   動物醫院
+    nursing-home.json      護理之家
+    postpartum-care.json   產後護理之家
+    nursery.json           托嬰中心
+    blood-donation.json    捐血地點
+    smoking-cessation.json 戒菸機構
+    medical-device.json    醫療器材（68,546 筆）
+    home-nursing.json      居家護理
+    medical-lab.json       醫事檢驗所
+    mental-rehab.json      精神復健機構
+
+■ 自動化更新機制
+
+  機制 A：Windows 排程「tw16-clinics-daily」
+    執行：powershell.exe → scripts/local-update-clinics.ps1
+    時間：每日 07:30 台灣時間
+    推送：data/clinics.json、data/clinic-hours.json
+    commit message 無 [skip ci] → 觸發 Cloudflare 部署
+
+  機制 B：GitHub Actions `.github/workflows/daily-update.yml`
+    觸發：cron "0 22 * * *"（UTC 22:00 = 台灣 06:00）+ workflow_dispatch
+    執行：node scripts/fetch-headlines.mjs（GEMINI_API_KEY）
+    推送：data/headlines.json
+    commit message 無 [skip ci]（已移除，2026-12-18 修復）
+    → 觸發 Cloudflare 部署
+
+■ Pages Functions（functions/api/）
+
+  ai-triage.js         AI 症狀分診
+  fetch-article.js     文章擷取
+  img.js               圖片代理
+  rankings.js          排行榜 API
+  reviews/[id].js      評論（D1）
+  _lib/ai-budget.js    AI 用量預算
+  _lib/ai-fallback.js  AI 降級備援
+
+■ 關鍵程式碼（修改時最常碰）
+
+  app/institutions/[category]/page.tsx               category 頁 + C5 摘要
+  app/institutions/[category]/[city]/page.tsx        city 頁 + C4 導航模式
+  app/institutions/[category]/[city]/[district]/page.tsx  district 頁 + E1 JSON-LD
+  app/clinics/[slug]/page.tsx                        clinics 頁 + E3 canonical/slice
+  lib/institutions/districts.ts                      parseFromAddress（D1 + D 擴大）
+  lib/institutions/seo.ts                            JSON-LD（E1）
+  app/layout.tsx                                     全站 metadata（E2）
+  app/sitemap.ts                                     sitemap（3 假連結修復）
+  scripts/prune-rsc-txt.js                           RSC 清理（1）
+  package.json                                       build script 串接清理
+
+----------------------------------------------------------------
+【第四部分】已完成階段索引（12 個主階段）
+----------------------------------------------------------------
+
+想改某個階段 → 讀對應的 PROJECT_LAYOUT.txt 章節。
+
+【1】RSC 清理
+  問題：out/ 17,240 檔案，.txt RSC payload 佔 83%
+  修法：build script 串接 prune-rsc-txt.js（依內容特徵判斷）
+  commit：d05e18c / fe7ba88
+  涉及：scripts/prune-rsc-txt.js、package.json
+  章節：PROJECT_LAYOUT.txt §18-21
+
+【2】CI 修復
+  問題：[skip ci] 讓 Cloudflare 跳過部署；git pull --rebase 衝突
+  修法：移除 [skip ci]、加 -X ours
+  commit：ddcb21c / 5587fee
+  涉及：.github/workflows/daily-update.yml
+  章節：§25-27
+
+【3】SEO 審計（sitemap）
+  問題：sitemap 收 2,979 個 district URL，實際存在 2,072
+         → 907 個 404 壞連結
+  修法：sitemap.ts 補 shouldHaveDistrictPage 過濾
+  commit：edc4b11
+  涉及：app/sitemap.ts
+  章節：§29-30
+
+【4】內部連結審計
+  問題：810 個 district 壞連結（6,399 引用）
+  修法：[district]/page.tsx 的 siblings 區塊加過濾 +
+       中文 title 修復（Unicode escape）
+  commit：b8f11f9 / 46afa36
+  涉及：app/institutions/[category]/[city]/[district]/page.tsx
+  章節：§31-32
+
+【5】C4 醫療器材體積
+  問題：medical-device 新北市 city 頁 3,705.8 KB
+  修法：>500 筆的 city 頁改「行政區導航模式」
+  commit：ff331a1 / 17cefee
+  涉及：app/institutions/[category]/[city]/page.tsx
+  成果：3,705.8 → 280.2 KB（-92.4%）
+  章節：§33-34
+
+【D1】地址重複城市名
+  問題：67 筆異常（桃園市桃園市中山路…）
+  修法：districts.ts 加郵遞區號去前綴、去重複城市名、特例
+  commit：e07dba9
+  涉及：lib/institutions/districts.ts
+  章節：§35-36
+
+【D 擴大】直轄市舊格式
+  問題：1,574 筆（平鎮→平鎮區、前鎮→前鎮區、桃園 13 區）
+  修法：特判行擴展至市|鎮|鄉 + TAOYUAN_OLD_TO_NEW 對照表
+  commit：20f58ad
+  涉及：lib/institutions/districts.ts
+  章節：§36
+
+【C5】category 頁縣市摘要
+  新增：13 個 category 頁上方摺疊式「各縣市機構數量摘要」
+  commit：c9bb655
+  涉及：app/institutions/[category]/page.tsx
+  章節：§39
+
+【E1】JSON-LD
+  問題：district 頁 JSON-LD 的 CollectionPage url 錯誤
+  修法：新增 categoryDistrictJsonLd（city/district 分開 encode）
+  commit：3872dc5
+  涉及：lib/institutions/seo.ts、
+       app/institutions/[category]/[city]/[district]/page.tsx
+  章節：§40
+
+【E2】Open Graph
+  問題：缺 og:image、site_name/locale 被淺層覆蓋丟失、
+       twitter 未覆蓋導致都是首頁值
+  修法：layout + 3 個 generateMetadata 加 images/siteName/locale/twitter
+  commit：b89b3d3
+  涉及：app/layout.tsx、
+       app/institutions/[category]/page.tsx、
+       app/institutions/[category]/[city]/page.tsx、
+       app/institutions/[category]/[city]/[district]/page.tsx
+  章節：§41
+
+【E3】效能審計
+  問題：clinics 頁 1,267 KB、18 組「台北市 vs 臺北市」重複 URL
+  修法：加 canonical（一律指臺版）+ slice(0, 100) → 30
+  commit：00ed068
+  涉及：app/clinics/[slug]/page.tsx
+  成果：1,267 → 537 KB（-58%）
+  章節：§42
+
+【E4】行動裝置體驗
+  檢查：6 頁自動化檢查（viewport、Tailwind 響應式前綴、
+       @media、固定寬度、<table>、overflow-x、hamburger）
+  結果：全部通過，無需修改
+  章節：§43-44
+
+【D 最後一筆】YMCA 長照機構
+  問題：city 高雄市→應為臺南市、district 臺南市→安平區、
+       address 有「高雄市」前綴
+  修法：改 data/institutions/long-term-care.json 第 4961 筆
+  commit：906082f
+  章節：§45
+
+----------------------------------------------------------------
+【第五部分】常見任務的執行路徑
+----------------------------------------------------------------
+
+「我想修改 X」→ 標準流程：
+
+■ 想修改某個 category 頁（例：改「醫療器材」頁的內容）
+  讀：app/institutions/[category]/page.tsx
+  先跑（只讀）：
+    Get-Content "app\institutions\[category]\page.tsx" -Encoding UTF8
+  改完 build：
+    Remove-Item -Recurse -Force out; npm run build
+  驗證：
+    (Get-ChildItem out -Recurse -File).Count
+    確認仍是 2,912 或預期的數字
+
+■ 想新增一個 category（例：新增「心理諮商所」）
+  要改的地方：
+    1. lib/institutions/categories.ts（加 CATEGORIES + CATEGORY_MAP）
+    2. data/institutions/<new-slug>.json（新增資料檔）
+    3. lib/institutions/seo.ts 的 SCHEMA_TYPE_MAP（加 schema 類型）
+  先跑（只讀）確認現有：
+    Get-Content lib\institutions\categories.ts -Encoding UTF8
+    Get-Content lib\institutions\seo.ts -Encoding UTF8
+  注意：data/institutions/<new>.json 每個機構都要有 name/address/city 欄位
+
+■ 想改 sitemap 邏輯
+  讀：app/sitemap.ts
+  先跑（只讀）看目前 sitemap 內容：
+    node -e "const s=require('fs').readFileSync('out/sitemap.xml','utf8'); console.log('總 URL 數：' + (s.match(/<loc>/g)||[]).length);"
+  注意：sitemap 目前 2,832 個 URL
+       （2,072 district + 253 city + 13 category + 其他）
+
+■ 想改資料（例：修某筆異常機構）
+  先跑（只讀）找到目標：
+    node -e "const d=require('./data/institutions/long-term-care.json'); console.log(d.institutions.filter(i=>i.name.includes('關鍵字')));"
+  修法：用 Node.js JSON.parse → 定位 → 修改 → JSON.stringify → 寫回
+  注意：改完要 build（out/ 才會更新）
+
+■ 想改 clinics 頁
+  讀：app/clinics/[slug]/page.tsx
+  注意：這個頁面有 18 組「台北市/臺北市」重複 URL（設計上刻意）
+       已加 canonical 指向臺版（E3 修復）
+
+■ 想改 Open Graph / twitter metadata
+  讀：app/layout.tsx（全站預設）+ 各 generateMetadata（頁面覆蓋）
+  注意：Next.js metadata 是「淺層替換」不是「深度合併」
+       子頁面的 openGraph 會完全取代 layout 的
+
+■ 想改 JSON-LD
+  讀：lib/institutions/seo.ts
+  目前有三個函式：
+    institutionsIndexJsonLd()      /institutions
+    categoryJsonLd(meta)           /institutions/[category]
+    categoryCityJsonLd(meta, city, list)  /institutions/[category]/[city]
+    categoryDistrictJsonLd(meta, city, district, list)  /institutions/[category]/[city]/[district]
+
+■ 想跑 SEO 檢查（例行）
+  線上驗證 canonical / og:image / JSON-LD：
+    見 PROJECT_LAYOUT.txt §41-42 的驗證腳本
+  只讀指令：用 Node.js https.get + 設 User-Agent
+  不要用 curl.exe | PowerShell -match（pipe 吞中文）
+
+■ 想執行線上驗證（等 Cloudflare 部署後）
+  方法 1：等 5 分鐘後跑驗證腳本
+  方法 2：Dashboard 看 Deployments 狀態 Success
+  方法 3：跑 polling 腳本（每分鐘檢查一次，最多 10 分鐘）
+
+----------------------------------------------------------------
+【第六部分】Cloudflare 平台限制與注意事項
+----------------------------------------------------------------
+
+Cloudflare Pages 免費版：
+  ・每專案檔案上限：20,000 個檔案（目前 2,912，剩餘 17,088）
+  ・單檔最大：25 MiB
+  ・每月建置次數：500 次（目前約 60 次/月）
+  ・靜態請求：不限流量
+  ・Functions 請求：每日 100,000 次
+  ・Functions CPU：每次 10 ms
+
+Cloudflare D1 免費版：
+  ・每日讀取：5,000,000 列
+  ・每日寫入：100,000 列
+  ・儲存：5 GB
+
+特殊行為：
+  ・commit message 含 [skip ci] → Cloudflare 跳過部署
+    （daily-update.yml 已移除該標記，2026-12-18）
+  ・build + deploy 需 5–10 分鐘（不是即時）
+  ・舊 URL 的 CDN 快取 s-maxage=604800（7 天）
+  ・Purge Everything 是多 POP 異步傳播（曾見 30 分鐘未完全清）
+  ・Tiered Cache 未開啟、Cache Rules 無規則（2026-12-19 確認）
+
+部署流程：
+  git push → GitHub 收到 → Cloudflare Pages 自動建置
+  → npm ci → npm run build（含 postbuild 清理）→ wrangler deploy
+  → 上傳約 2,910 個檔案
+
+Build script（package.json）：
+  "build": "next build && node scripts/prune-rsc-txt.js"
+  （已移除 postbuild，因為 Cloudflare 環境曾不觸發 lifecycle）
+
+----------------------------------------------------------------
+【第七部分】數據清單（供判斷）
+----------------------------------------------------------------
+
+當前狀態（2026-12-19）：
+  out/ 檔案總數：2,912
+  HTML 檔數：2,868
+  >1 MB 頁面：0
+  最大頁面：790 KB（medical-device/臺北市/中山區）
+  HTML 總大小：約 620 MB
+
+各路由檔案數：
+  /institutions：2,371
+    ├─ category：13
+    ├─ city：286
+    └─ district：2,072
+  /clinics：452（22 縣市 + 22×19 科別，含台/臺兼容）
+  /guides：28
+  /tools：5
+  其他：12（首頁、about、privacy、disclaimer、hospitals、rankings 等）
+
+data/ 檔案大小：
+  clinics.json            5 MB（22,127 筆）
+  clinic-hours.json       2 MB
+  long-term-care.json     5 MB（11,736 筆）
+  medical-device.json     23 MB（68,546 筆，最大）
+  pharmacy.json           3.8 MB
+  animal-hospital.json    706 KB
+  smoking-cessation.json  940 KB
+  nursery.json            707 KB
+  health-center.json      112 KB
+  hospitals.json          25 KB
+  headlines.json          2.5 KB
+  symptoms.json           136 KB
+
+修改後要驗證的關鍵數字：
+  檔案總數：應維持 2,912 或預期變動
+  >1 MB 頁面數：應為 0
+  最大頁面：應 < 800 KB
+  sitemap 總 URL：約 2,832
+
+----------------------------------------------------------------
+【第八部分】指路與第一步
+----------------------------------------------------------------
+
+三份文件的分工：
+  _docs/AI_HANDOFF.txt             ← 本檔（給 AI 看的完整交接）
+  _docs/PROJECT_FINAL_SUMMARY.txt  ← 一頁式摘要（給人看的）
+  _docs/PROJECT_LAYOUT.txt         ← 完整技術日誌（45 章、~800 行）
+
+閱讀順序：
+  1. 讀本檔（掌握全站 + 守則 + 任務路徑）
+  2. 要做什麼 → 找對應章節
+  3. 要看細節 → 讀 PROJECT_LAYOUT.txt 對應章節
+
+AI 讀完這份後的第一步：
+  1. 確認使用者想做什麼
+  2. 如不清楚目前狀態 → 先下「只讀」指令排查
+  3. 確認事實後 → 規劃修改 → 給 PowerShell 指令
+  4. 修改前先 git status 確認工作區
+  5. 修改後 build + 驗證 + 更新 PROJECT_LAYOUT.txt
+
+給使用者的一句話範本（下次開新對話時貼上）：
+  「這是 tw16.net 的 AI 交接文件。讀完後我們要修改 X。
+   請先確認目前架構，下只讀指令排查，不要直接改。」
+
+----------------------------------------------------------------
+【第九部分】最近一次修復（供對照）
+----------------------------------------------------------------
+
+2026-12-19 完成的所有階段：
+  RSC 清理、CI 修復、SEO 審計、內部連結審計、
+  C4 體積優化、D1、D 擴大、C5、E1、E2、E3、E4、D 最後一筆
+
+從 2026-12-17 對話開始到收尾：
+  檔案數：17,240 → 2,912（-83%）
+  >1 MB 頁面：134 → 0
+  sitemap 假連結：907 → 0
+  內部連結壞連結：810 → 0
+  資料異常：1,642 筆 → 0
+  Open Graph：og:image 缺失 → 全站正確
+  JSON-LD：district URL 錯 → 分段正確
+  clinics 頁：1,267 KB → 537 KB
+  響應式：未驗證 → 6 頁全通過
+
+未結案項目（非急迫）：
+  ・4 個舊 URL 的 CDN 快取（s-maxage 2026-12-26 到期）
+  ・medical-device district 790 KB（未到警戒線）
+  ・4 MB JS chunk（lazily loaded，影響有限）
+  ・C1 category 頁說明文字（13 段文案）
+  ・C3 相關類別交叉推薦
+
+================================================================
+文件結束（AI_HANDOFF.txt v1）
+================================================================
