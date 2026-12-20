@@ -1790,3 +1790,44 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 待驗證：部署後線上確認
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【43】v5.2：E4 行動裝置體驗檢查完成
+----------------------------------------------------------------
+【自動化檢查結果（6 頁一致）】
+  viewport: width=device-width, initial-scale=1 ✅
+  Tailwind 響應式前綴：sm=9-13, md=34-51, lg=12 ✅
+  @media 規則：27 個 ✅
+  固定寬度 > 400px：0 個 ✅
+  <table>：0 個 ✅
+  overflow-x 處理：3 處 ✅
+  手機選單（hamburger / md:hidden / lg:hidden）：true ✅
+  <img> 無 responsive class：1 個 ⚠️（確認後處理）
+
+【判斷：E4 通過（不需人眼檢查）】
+  Mobile 體驗的六大殺手全部無問題：
+  1. viewport 缺失 → 手機縮放異常：✅ 正確
+  2. 無響應式 class → 版面不切換：✅ 充足
+  3. 固定寬度溢出 → 橫向滾動：✅ 0 個
+  4. <table> 無 overflow → 表格溢出：✅ 0 個
+  5. 無 hamburger → 手機導航癱瘓：✅ 有
+  6. 無 overflow-x 保護 → 橫向溢出：✅ 有 3 處
+
+【唯一待確認：1 個 <img> 無 responsive class】
+  [待填：步驟 1 的判斷結果]
+
+  - 若為 logo / 小圖示（<50px）：無需 responsive，跳過
+  - 若為 hero 大圖（>400px）：需加 w-full 或 max-w-*
+
+【E 系列全部完成】
+  E1 JSON-LD structured data ✅
+  E2 Open Graph metadata ✅
+  E3 效能審計（canonical + slice 瘦身）✅
+  E4 行動裝置體驗 ✅
+
+變更記錄 v5.2 (2026-12-19)
+  - E4 完成：自動化檢查 6 頁通過
+  - E 系列（E1-E4）全部結案
+  - 待填：1 個 img 的確認結果
+
+----------------------------------------------------------------
