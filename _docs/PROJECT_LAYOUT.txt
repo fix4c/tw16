@@ -1720,3 +1720,73 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 檔案總數 2,912 不變
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【42】v5.1：E3 效能審計完成（P0 canonical + P1 slice 瘦身）
+----------------------------------------------------------------
+【發現】
+  1. clinics 頁面 1,267 KB（「台北市」與「臺北市」各 18 頁重複）
+  2. sitemap 收錄「台北市」與「臺北市」各 18 URL（Google 看到 duplicate）
+  3. 4 MB JS chunk（`0me1gq-ok4vrl.js`）不在任何 HTML 中，
+     屬於 clinics 頁 lazily loaded（影響範圍有限）
+  4. pharmacy/臺北市 404 是測試誤判（URL 用「台北」而非「臺北」）
+  5. 全量 clinics.json（22,127 筆）沒有 embed 進 HTML
+     （`高雄市立中醫醫院` 等關鍵字不在 HTML 中）
+  6. 1.3 MB 的真相：100 筆診所 × 每筆約 7 KB RSC payload
+     （self.__next_f.push 序列化 HoursGrid + dept badges）
+
+【根因】
+  ・[slug]/page.tsx 的 generateStaticParams 故意生「台北市」
+    與「臺北市」雙路徑（兼容使用者的 URL 寫法）
+  ・generateMetadata 沒有 alternates.canonical → Google
+    視為 duplicate
+  ・ClinicLocationPage 的 finalClinics.slice(0, 100)
+    → 100 筆全渲染到 HTML + RSC payload
+
+【修復（commit 00ed068）】
+  修改 app/clinics/[slug]/page.tsx：
+
+  1. generateMetadata 加 canonical（一律指向「臺」版）：
+     - 插入 canonicalSlug / canonicalUrl 計算
+     - specialty 版與非 specialty 版都加
+       alternates: { canonical: canonicalUrl }
+     - 「台北市」URL 的 canonical 指向「臺北市」URL
+
+  2. slice(0, 100) → slice(0, 30)：
+     - 減少 70 筆渲染（含 RSC payload）
+     - 文字「僅顯示前 100 筆」→「僅顯示前 30 筆」
+
+【驗證】
+  本地 build 後：
+  ・臺北市.html：1,267 KB → 537 KB（-58%）
+  ・台北市.html（兼容版）：canonical 指向臺北市
+  ・臺北市-耳鼻喉科：canonical 指向臺北市-耳鼻喉科
+  ・台北市-耳鼻喉科：canonical 指向臺北市-耳鼻喉科
+  ・檔案總數：2,912（不變）
+
+  檔案大小分佈（修復後）：
+  ・>1MB：預期 134 → 0
+  ・500KB-1MB：預期 119 → 約 452（clinics 頁全部落在 537 KB）
+  ・HTML 總大小：967 MB → 約 620 MB
+
+【未修項目】
+  ・P2：4 MB JS chunk（clinics 頁 lazily loaded，影響有限）
+  ・雙路徑「台北市」URL 保留（兼容舊連結，canonical 已解決
+    SEO duplicate）
+
+【踩坑記錄：Node.js 修改含中文的多行字串要用 CRLF 兼容】
+  第一版腳本用 \n 匹配 generateMetadata 區塊，但檔案是 CRLF
+  → includes(oldMeta) 返回 false，腳本中止，沒寫入任何內容。
+  修正版改用：
+    - 先 content.replace(/\r\n/g, '\n') 統一為 LF
+    - 用 indexOf 錨點 + slice 定位
+    - 每次 replace 前檢查 occurrence === 1
+  才成功。
+  → 教訓：修改 .ts/.tsx 一律先正規化 CRLF。
+
+變更記錄 v5.1 (2026-12-19)
+  - E3 完成（commit 00ed068）：canonical + slice 瘦身
+  - clinics 頁 1,267 KB → 537 KB
+  - 待驗證：部署後線上確認
+
+----------------------------------------------------------------
