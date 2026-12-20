@@ -1649,3 +1649,74 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 記錄驗證時序教訓
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【41】v5.0：E2 Open Graph metadata 修復完成
+----------------------------------------------------------------
+【檢查結果】
+  修復前：
+  ・首頁：og 6 個（title/desc/url/site_name/locale/type），缺 og:image
+  ・category/city/district：og 只有 4 個（title/desc/url/type）
+    → site_name、locale 被 Next.js 淺層覆蓋丟失
+    → twitter:* 全繼承 layout（都是首頁內容，未覆蓋）
+
+  關鍵發現：public/og-default.png（1200×630，611 KB）
+  早已存在但從未被引用。
+
+【修復（commit b89b3d3）】
+  修改 4 個檔案，+56 行：
+
+  1. app/layout.tsx
+     - openGraph 加 images: [{ url, width: 1200, height: 630, alt }]
+     - twitter 加 images: ["https://tw16.net/og-default.png"]
+
+  2. app/institutions/[category]/page.tsx 的 generateMetadata
+     - openGraph 加 siteName、locale、images
+     - 新增 twitter 區塊（覆蓋 layout 的首頁值）
+     - twitter.title = 頁面自身的 title
+
+  3. app/institutions/[category]/[city]/page.tsx 的 generateMetadata
+     同上（city 版 title/description）
+
+  4. app/institutions/[category]/[city]/[district]/page.tsx 的 generateMetadata
+     同上（district 版 title/description）
+
+【驗證】
+  本地 build 後 4 個頁面：
+  ・og:* 標籤數 10（原 6 或 4）
+  ・og:image = https://tw16.net/og-default.png
+  ・og:site_name = "tw16.net 台灣醫療網"
+  ・og:locale = "zh_TW"
+  ・twitter:image = https://tw16.net/og-default.png
+  ・twitter:title 已覆蓋為頁面自身（不再全部是首頁值）
+
+  檔案總數：2,912（不變）
+
+  線上驗證（部署後）：
+  ✓ 首頁 ✓ category ✓ city ✓ district
+    全部含 og:image / og:site_name / twitter:image
+    twitter:title 正確覆蓋為頁面自身
+
+【影響】
+  修復前：每次在 FB/LINE/Twitter/Slack/Discord 分享
+    tw16.net 的任何機構頁連結 → 無縮圖
+  修復後：分享任何頁面 → 顯示 og-default.png 縮圖
+    + 各頁正確的 title/description
+  這比 JSON-LD（E1）更直接影響使用者行為（點擊率）
+
+【Next.js metadata 行為教訓】
+  Next.js 的 openGraph 是「淺層替換」不是「深度合併」：
+  ・layout.tsx 的 openGraph: { siteName, locale, ... }
+  ・子頁面的 openGraph: { title, description, url, type }
+  → 整個 openGraph 物件被子頁面替換 → layout 的 siteName、
+    locale 全部被丟失
+  解法：每個 generateMetadata 都需完整列出所有需要的欄位。
+  同理 twitter 物件：子頁面未返回 twitter 則繼承 layout 值
+  （導致 category/city/district 的 twitter:title 都是首頁值）。
+
+變更記錄 v5.0 (2026-12-19)
+  - E2 完成（commit b89b3d3）：補齊 og:image、修正 site_name/locale
+  - 修復子頁面 twitter 繼承 layout 的問題
+  - 檔案總數 2,912 不變
+
+----------------------------------------------------------------
