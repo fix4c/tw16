@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-21T01:00:18.111Z",
+  "lastUpdated": "2026-12-23T02:07:36.839Z",
   "headlines": [
     {
-      "id": "HOlgj8OO50A99G3pEYXDJQ",
-      "title": "國內出現首例本土茲卡病毒 臺中特定步道實施防疫管制",
-      "summary": "疾病管制署公布國內出現首例本土茲卡病毒確定病例，個案為臺中市60多歲男性，主要活動範圍包含太平區咬人狗坑步道。衛生單位已針對該區域進行化學防治與病媒蚊監測，並於步道入口設立告示牌，建議民眾於防治期間暫勿前往。",
-      "whyItMatters": "茲卡病毒主要經由斑蚊叮咬傳播，民眾近期若曾造訪風險區域且出現發燒、全身痠痛或紅疹等症狀，應儘速就醫並主動告知醫師活動史。",
+      "id": "Eh-eMo-_KXyj2EcEUY_kwA",
+      "title": "明年起民國66年出生可打公費疫苗 確診新冠取消間隔限制",
+      "summary": "疾管署宣佈自明年1月1日起，民國66年出生的民眾納入公費流感及新冠疫苗接種對象，預估約40萬人受惠。此外，自今年12月29日起取消確診後須間隔3個月才能接種新冠疫苗的限制，急性症狀緩解後即可施打。",
+      "whyItMatters": "若您為民國66年出生或近期規劃歲末出遊，可及早預約接種；過去曾確診新冠者亦無須再計算等待時間，能更及時獲得保護力。",
       "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ?typeId=9",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeId=9",
       "sourceTier": 1,
-      "publishedAt": "2026-12-17",
-      "fetchedAt": "2026-12-21T00:59:57.327Z"
-    },
-    {
-      "id": "7t54VluuhAlJqFJ-da9PUQ",
-      "title": "2027年1月起全國65歲以上長者可免費接種加強型流感疫苗",
-      "summary": "疾病管制署宣布自2027年1月5日起放寬公費加強型流感疫苗接種條件，擴大至全國65歲以上長者。加強型疫苗具備較高抗原量或添加佐劑，能誘發更強且持久的免疫反應，有效預防長者感染後併發重症及死亡的風險。",
-      "whyItMatters": "家中若有民國51年12月31日前出生的長輩，可留意開辦時間攜帶健保卡至醫療院所接種，為冬季流感流行期建立更完善的保護力。",
-      "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
-      "sourceTier": 1,
-      "publishedAt": "2026-12-15",
-      "fetchedAt": "2026-12-21T00:59:57.327Z"
+      "publishedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23T02:00:49.467Z"
     },
     {
       "id": "t634828",
-      "title": "緊急事後避孕藥試辦計畫 將開放指定藥局藥師專業評估給藥",
-      "summary": "食藥署規劃推動緊急事後避孕藥試辦計畫，擬允許符合資格之指定藥局在獨立諮詢空間內由專業藥師進行用藥評估後給藥。計畫並結合線上初步評估系統與醫療院所轉介機制，兼顧民眾隱私與用藥安全。",
-      "whyItMatters": "這項政策若正式實施，民眾在有緊急避孕需求時可就近獲得藥師專業衛教與諮詢，大幅提升緊急用藥的可近性與安全性。",
+      "title": "食藥署試辦事後避孕藥雙軌制 經指定藥局衛教評估即可給藥",
+      "summary": "食藥署規劃緊急事後避孕藥試辦計畫，擬採用雙軌用藥模式。民眾未來可透過線上系統進行初步評估，取得證明後至指定藥局由專業藥師諮詢衛教並給藥，同時建立醫療院所轉介機制以保障隱私與用藥安全。",
+      "whyItMatters": "未來若有緊急避孕需求，民眾可透過經認證的指定藥局與專業藥師取得及時評估與藥品照護，提升就醫與取藥便利性。",
       "sourceName": "食品藥物管理署",
       "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634828&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
-      "publishedAt": "2026-12-18",
-      "fetchedAt": "2026-12-21T00:59:57.327Z"
+      "publishedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23T02:00:49.467Z"
+    },
+    {
+      "id": "t634803",
+      "title": "食藥署啟動春節食安專案 加強年貨與年菜邊境國內雙軌稽查",
+      "summary": "因應農曆春節年貨採購熱潮，食藥署聯合地方衛生局啟動春節複合式專案。針對瓜子、乾香菇等年節乾貨及團圓年菜，採輸入邊境查驗與國內製造販售稽查雙軌並進，強化抽驗與衛生查核。",
+      "whyItMatters": "春節期間採買年貨或訂購外帶年菜時，衛生機關嚴格把關源頭與通路食安，能降低買到違規殘留或不合格食品的風險。",
+      "sourceName": "食品藥物管理署",
+      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "sourceTier": 1,
+      "publishedAt": "2026-12-22",
+      "fetchedAt": "2026-12-23T02:00:49.467Z"
     }
   ]
 }
