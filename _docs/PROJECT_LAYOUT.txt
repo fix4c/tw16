@@ -1979,3 +1979,33 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 待辦：sitemap 加入 50 個疾病頁
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【47】v5.4.1 補丁：sitemap 加入疾病知識庫
+----------------------------------------------------------------
+【修復】
+  修改 app/sitemap.ts：
+  1. import rawDiseases from "@/data/diseases.json"
+  2. 新增 diseaseUrls 陣列：
+     - /diseases 索引頁（priority 0.9, weekly）
+     - 50 個 /diseases/[slug]（priority 0.8, monthly）
+  3. return 語句加 ...diseaseUrls
+
+【驗證】
+  本地 build：
+    ・檔案總數 2,963（不變）
+    ・sitemap 總 URL：2,832 → 2,883（+51）
+    ・/diseases 索引頁：1
+    ・/diseases/[slug]：50
+
+  線上驗證：
+    ・https://tw16.net/sitemap.xml 含 51 個 disease URL
+
+【commit】
+  (待加)  feat(seo): add /diseases index + 50 disease pages to sitemap
+
+變更記錄 v5.4.1 (2026-12-26)
+  - sitemap 加入 50 個疾病頁 + 索引頁
+  - 疾病知識庫 v1 完整結案（頁面 + sitemap）
+
+----------------------------------------------------------------
