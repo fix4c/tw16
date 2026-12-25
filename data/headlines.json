@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-23T02:07:36.839Z",
+  "lastUpdated": "2026-12-25T02:16:37.806Z",
   "headlines": [
     {
-      "id": "Eh-eMo-_KXyj2EcEUY_kwA",
-      "title": "明年起民國66年出生可打公費疫苗 確診新冠取消間隔限制",
-      "summary": "疾管署宣佈自明年1月1日起，民國66年出生的民眾納入公費流感及新冠疫苗接種對象，預估約40萬人受惠。此外，自今年12月29日起取消確診後須間隔3個月才能接種新冠疫苗的限制，急性症狀緩解後即可施打。",
-      "whyItMatters": "若您為民國66年出生或近期規劃歲末出遊，可及早預約接種；過去曾確診新冠者亦無須再計算等待時間，能更及時獲得保護力。",
+      "id": "cdc-flu-covid-vaccine-20261222",
+      "title": "民國66年出生者可打公費疫苗 確診者免等3個月",
+      "summary": "疾病管制署宣布自明年元旦起擴大公費流感及新冠疫苗接種對象，新增民國66年（1977年）出生者，約40萬人受惠。同時自12月29日起，取消確診者須間隔3個月才能接種新冠疫苗的規定，只要症狀緩解即可施打。",
+      "whyItMatters": "符合資格的民眾或近期曾確診者，可及早前往醫療院所接種疫苗，以建立混合免疫力，防範重症風險。",
       "sourceName": "疾病管制署",
       "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeId=9",
       "sourceTier": 1,
       "publishedAt": "2026-12-22",
-      "fetchedAt": "2026-12-23T02:00:49.467Z"
+      "fetchedAt": "2026-12-25T02:16:06.165Z"
     },
     {
-      "id": "t634828",
-      "title": "食藥署試辦事後避孕藥雙軌制 經指定藥局衛教評估即可給藥",
-      "summary": "食藥署規劃緊急事後避孕藥試辦計畫，擬採用雙軌用藥模式。民眾未來可透過線上系統進行初步評估，取得證明後至指定藥局由專業藥師諮詢衛教並給藥，同時建立醫療院所轉介機制以保障隱私與用藥安全。",
-      "whyItMatters": "未來若有緊急避孕需求，民眾可透過經認證的指定藥局與專業藥師取得及時評估與藥品照護，提升就醫與取藥便利性。",
-      "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634828&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "id": "mohw-health-coin-christmas-20261224",
+      "title": "健康幣聖誕禮包得主出爐 可登入App兌換超商餐點",
+      "summary": "衛生福利部國民健康署公布健康幣聖誕大禮包抽獎結果，共抽出2萬1000名得主，每份禮包價值約200元。中獎民眾可至四大便利商店合作通路，免費兌換健康餐盒、雞胸肉及無糖茶飲等健康食品組合。",
+      "whyItMatters": "曾參與成人健檢、癌症篩檢或疫苗接種並累積健康幣的民眾，可立即登入App確認中獎資訊，並於期限內完成兌換。",
+      "sourceName": "衛生福利部",
+      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88891-1.html",
       "sourceTier": 1,
-      "publishedAt": "2026-12-22",
-      "fetchedAt": "2026-12-23T02:00:49.467Z"
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-25T02:16:06.165Z"
     },
     {
-      "id": "t634803",
-      "title": "食藥署啟動春節食安專案 加強年貨與年菜邊境國內雙軌稽查",
-      "summary": "因應農曆春節年貨採購熱潮，食藥署聯合地方衛生局啟動春節複合式專案。針對瓜子、乾香菇等年節乾貨及團圓年菜，採輸入邊境查驗與國內製造販售稽查雙軌並進，強化抽驗與衛生查核。",
-      "whyItMatters": "春節期間採買年貨或訂購外帶年菜時，衛生機關嚴格把關源頭與通路食安，能降低買到違規殘留或不合格食品的風險。",
-      "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634803&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "id": "cdc-hiv-self-testing-bogo-20261224",
+      "title": "節慶自我防護 疾管署愛滋篩檢試劑限時買一送一",
+      "summary": "因應聖誕與元旦假期，疾病管制署自2026年12月24日至2027年1月5日推廣愛滋自我篩檢。民眾只要透過官方網站訂購並至超商取貨，即可享有試劑「買一送一」限時優惠。",
+      "whyItMatters": "呼籲民眾在參與節慶聚會之餘注重性健康，透過方便隱密的超商取貨服務進行定期篩檢與自我健康管理。",
+      "sourceName": "疾病管制署",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/V91FvFq6UmyouzsO84WDWg?typeId=9",
       "sourceTier": 1,
-      "publishedAt": "2026-12-22",
-      "fetchedAt": "2026-12-23T02:00:49.467Z"
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-25T02:16:06.165Z"
     }
   ]
 }
