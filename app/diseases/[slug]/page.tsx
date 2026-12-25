@@ -15,6 +15,8 @@ type Disease = {
   treatments: string[];
   warnings: string[];
   relatedSpecialties: string[];
+  exams?: string[];
+  faqs?: { q: string; a: string }[];
   source: string;
   lastUpdated: string;
 };
@@ -100,6 +102,18 @@ export default async function DiseasePage({
           { "@type": "ListItem", position: 3, name: disease.name, item: url },
         ],
       },
+      ...(disease.faqs && disease.faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: disease.faqs.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: { "@type": "Answer", text: f.a },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 
@@ -162,12 +176,26 @@ export default async function DiseasePage({
           </ul>
         </section>
 
-        <section className="bg-red-50 rounded-2xl p-6 border border-red-200 shadow-sm mb-6">
-          <h2 className="font-serif text-xl font-bold text-red-800 mb-3">⚠️ 就醫警訊</h2>
-          <ul className="space-y-2 text-red-900">
+        {disease.exams && disease.exams.length > 0 && (
+          <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
+            <h2 className="font-serif text-xl font-bold text-slate-900 mb-3">常見檢查</h2>
+            <ul className="space-y-2 text-slate-700">
+              {disease.exams.map((s, i) => (
+                <li key={i} className="flex gap-2">
+                  <span className="text-teal-500">・</span>
+                  <span>{s}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section className="bg-red-600 text-white rounded-2xl p-6 shadow-md mb-6">
+          <h2 className="font-serif text-xl font-bold mb-3">🚨 就醫警訊（出現以下情況請立即就醫）</h2>
+          <ul className="space-y-2">
             {disease.warnings.map((s, i) => (
               <li key={i} className="flex gap-2">
-                <span className="text-red-500">・</span>
+                <span className="text-red-200">・</span>
                 <span>{s}</span>
               </li>
             ))}
@@ -189,6 +217,22 @@ export default async function DiseasePage({
           </div>
           <p className="text-xs text-slate-400 mt-3">點科別可查詢各縣市診所與醫院</p>
         </section>
+
+        {disease.faqs && disease.faqs.length > 0 && (
+          <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
+            <h2 className="font-serif text-xl font-bold text-slate-900 mb-4">常見問題</h2>
+            <div className="space-y-4">
+              {disease.faqs.map((f, i) => (
+                <details key={i} className="border border-slate-200 rounded-lg p-3">
+                  <summary className="cursor-pointer font-bold text-slate-800">
+                    {f.q}
+                  </summary>
+                  <p className="mt-2 text-sm text-slate-600 leading-relaxed">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200 mb-6 text-sm text-slate-500">
           <p className="mb-2">
