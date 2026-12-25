@@ -1903,3 +1903,79 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - D 系列（資料品質）全部結案
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【46】v5.4：疾病知識庫 v1（50 個疾病頁）
+----------------------------------------------------------------
+【新增功能】
+  疾病 A–Z 知識庫，首批 50 個常見疾病頁面
+  路由：
+    /diseases                  A–Z 索引頁（依分類分組）
+    /diseases/[slug]           50 個疾病詳情頁
+  資料：
+    data/diseases.json         50 筆結構化資料（62 KB）
+
+【每個疾病頁的內容區塊】
+  1. 概述（summary）
+  2. 常見症狀（symptoms[]）
+  3. 成因與危險因子（causes[]）
+  4. 治療與照護（treatments[]）
+  5. 常見檢查（exams[]）
+  6. 🚨 就醫警訊（深紅背景白字）
+  7. 相關科別（連到 clinics 的 19 科別）
+  8. 常見問題（FAQ，摺疊 <details>）
+  9. 資料來源 + 最後更新 + 免責聲明
+
+【SEO 元素】
+  - MedicalWebPage JSON-LD（含 MedicalCondition about）
+  - FAQPage JSON-LD（含 3 個 Q&A）
+  - BreadcrumbList JSON-LD（首頁 → 疾病知識庫 → 疾病名）
+  - canonical
+  - og:image（1200×630）+ twitter:*（頁面自身值）
+  - Article 類型 OpenGraph
+
+【50 個疾病分類】
+  心血管疾病（5）：高血壓、冠狀動脈疾病、心律不整、心臟衰竭、高血脂
+  新陳代謝疾病（4）：糖尿病、甲狀腺亢進、甲狀腺低下、痛風、骨質疏鬆
+  呼吸道疾病（5）：感冒、氣喘、COPD、肺炎、肺結核、過敏性鼻炎
+  腸胃疾病（5）：胃食道逆流、消化性潰瘍、腸躁症、便秘、腹瀉
+  神經疾病（4）：偏頭痛、中風、癲癇、失智症
+  血液疾病（1）：貧血
+  精神疾病（3）：憂鬱症、焦慮症、失眠
+  感染疾病（4）：流感、COVID-19、水痘、帶狀皰疹
+  泌尿系統疾病（4）：泌尿道感染、腎結石、慢性腎臟病、攝護腺肥大
+  婦科疾病（2）：經痛、更年期
+  兒科疾病（2）：兒童發燒、兒童腸病毒
+  皮膚疾病（3）：異位性皮膚炎、乾癬、蕁麻疹
+  骨骼肌肉疾病（3）：退化性關節炎、椎間盤突出、五十肩
+  眼科疾病（3）：近視、乾眼症、白內障
+
+【修復（commits）】
+  09aaa7e  feat(diseases): 3 個範例頁（高血壓、糖尿病、感冒）
+  3bc2e84  feat(diseases): 加常見檢查 + FAQ + 深紅警訊框 + FAQPage JSON-LD
+  ee5addb  (rebase 後) 同上
+  c2f8003  feat(diseases): 第 1 輪 23 個疾病
+  (待加)   feat(diseases): 第 2 輪 24 個疾病，達 50 個
+
+【檔案數變化】
+  起始（2026-12-19）：2,912
+  疾病頁 v1（2026-12-26）：2,963（+51）
+    /diseases 索引頁：+1
+    /diseases/[slug]：+50
+
+【踩坑記錄】
+  1. app/diseases/page.tsx 的 import 路徑寫錯（../../components → ../components）
+     → build 失敗，修正後成功
+  2. git pull --rebase 前必須先 commit 或 stash（工作區有未提交改動）
+     → 先 commit 再 push 成功
+  3. PowerShell Test-Path / Select-String 對 [slug] 會失敗（通配符）
+     → 改用 -LiteralPath 或 Node.js 讀檔搜尋
+  4. out/diseases/index.html 不存在，實際是 out/diseases.html（Next.js 靜態導出規則）
+     → /diseases URL 線上 200 正確
+
+變更記錄 v5.4 (2026-12-26)
+  - 疾病知識庫 v1 完成（50 個疾病頁）
+  - 檔案數 2,912 → 2,963
+  - 待辦：sitemap 加入 50 個疾病頁
+
+----------------------------------------------------------------
