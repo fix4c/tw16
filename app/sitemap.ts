@@ -3,6 +3,7 @@ import rawData from "@/data/clinics.json";
 import rawDiseases from "@/data/diseases.json";
 import rawSpecialties from "@/data/specialties.json";
 import rawExams from "@/data/exams.json";
+import rawSymptomGuide from "@/data/symptom-guide.json";
 import {
   type Clinic,
   extractDepartments,
@@ -205,5 +206,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls]
+  // 症狀百科
+  const symptomGuide = rawSymptomGuide as { slug: string }[];
+  const symptomGuideUrls: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/symptoms`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...symptomGuide.map((s) => ({
+      url: `${baseUrl}/symptoms/${s.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+  ];
+
+return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls, ...symptomGuideUrls]
 }
