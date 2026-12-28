@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Header } from "../../components/Header";
 import rawData from "@/data/diseases.json";
+import { SPECIALTY_NAME_TO_SLUG } from "@/lib/institutions/specialty-alias";
 
 type Disease = {
   slug: string;
@@ -187,6 +188,12 @@ export default async function DiseasePage({
                 </li>
               ))}
             </ul>
+            <p className="text-xs text-slate-400 mt-3">
+              想了解各項檢查的目的、流程與判讀？{" "}
+              <Link href="/exams" className="text-teal-600 hover:underline">
+                查看完整檢查解讀 →
+              </Link>
+            </p>
           </section>
         )}
 
@@ -205,17 +212,25 @@ export default async function DiseasePage({
         <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
           <h2 className="font-serif text-xl font-bold text-slate-900 mb-3">相關科別</h2>
           <div className="flex flex-wrap gap-2">
-            {disease.relatedSpecialties.map((spec) => (
-              <Link
-                key={spec}
-                href={`/clinics/${encodeURIComponent("臺北市-" + spec)}`}
-                className="px-3 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-lg text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
-              >
-                {spec}
-              </Link>
-            ))}
+            {disease.relatedSpecialties.map((spec) => {
+              const specSlug = SPECIALTY_NAME_TO_SLUG[spec];
+              const href = specSlug
+                ? `/specialties/${specSlug}`
+                : `/clinics/${encodeURIComponent("臺北市-" + spec)}`;
+              const title = specSlug ? "查看科別導覽" : "查看臺北市診所";
+              return (
+                <Link
+                  key={spec}
+                  href={href}
+                  title={title}
+                  className="px-3 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-lg text-slate-600 hover:border-teal-400 hover:text-teal-700 transition-colors"
+                >
+                  {spec}
+                </Link>
+              );
+            })}
           </div>
-          <p className="text-xs text-slate-400 mt-3">點科別可查詢各縣市診所與醫院</p>
+          <p className="text-xs text-slate-400 mt-3">點科別可看科別導覽或查詢臺北市診所</p>
         </section>
 
         {disease.faqs && disease.faqs.length > 0 && (

@@ -161,6 +161,12 @@ export default async function SpecialtyPage({
               </li>
             ))}
           </ul>
+          <p className="text-xs text-slate-400 mt-3">
+            想了解各項檢查的目的、流程與判讀？{" "}
+            <Link href="/exams" className="text-teal-600 hover:underline">
+              查看完整檢查解讀 →
+            </Link>
+          </p>
         </section>
 
         <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
