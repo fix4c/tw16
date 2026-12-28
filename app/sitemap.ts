@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import rawData from "@/data/clinics.json";
 import rawDiseases from "@/data/diseases.json";
 import rawSpecialties from "@/data/specialties.json";
+import rawExams from "@/data/exams.json";
 import {
   type Clinic,
   extractDepartments,
@@ -187,5 +188,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls]
+  // 檢查解讀
+  const exams = rawExams as { slug: string }[];
+  const examUrls: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/exams`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...exams.map((e) => ({
+      url: `${baseUrl}/exams/${e.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+  ];
+
+return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls]
 }
