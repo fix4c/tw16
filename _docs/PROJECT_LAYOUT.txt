@@ -2143,3 +2143,63 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - sitemap 加入 20 個科別 URL
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【51】v5.7：B2 檢查解讀 25 檢查完成
+----------------------------------------------------------------
+【新增功能】
+  /exams                    檢查解讀索引頁（25 檢查）
+  /exams/[slug]             25 個檢查詳情頁
+  data/exams.json           25 筆資料（21 KB）
+
+【25 檢查清單】
+  血液檢查（6）：全套血液（CBC）、肝功能、腎功能、血糖、
+    糖化血色素（HbA1c）、血脂
+  尿液檢查（3）：尿液常規、尿液微量白蛋白、尿液培養
+  影像檢查（6）：胸部 X 光、腹部超音波、心臟超音波、
+    電腦斷層（CT）、磁振造影（MRI）、乳房攝影
+  心臟檢查（3）：心電圖（ECG）、運動心電圖、24 小時心電圖
+  內視鏡（3）：胃鏡、大腸鏡、支氣管鏡
+  其他（4）：肺功能檢查、骨密度（DXA）、腦電圖（EEG）、甲狀腺超音波
+
+【每檢查內容結構】
+  1. 概述（summary）
+  2. 檢查目的（purpose[]）
+  3. 適用情況（whenOrdered[]）
+  4. 檢查流程（procedure）
+  5. 正常值／判讀（normalValues[]）
+  6. ⚠️ 異常意義（abnormalMeaning[]，黃色區塊）
+  7. 注意事項（precautions[]）
+  8. 相關科別（relatedSpecialties[]，連到 /specialties/[slug]）
+  9. 相關疾病（relatedDiseases[]，連到 /diseases/[slug]）
+  10. 免責聲明
+
+【SEO 元素】
+  - MedicalWebPage JSON-LD（含 MedicalTest about）
+  - BreadcrumbList JSON-LD（首頁 → 檢查解讀 → 檢查名）
+  - canonical
+  - og:image（1200×630）+ twitter:*（頁面自身值）
+  - Article 類型 OpenGraph
+
+【檔案數變化】
+  3,033 → 3,059（+26）
+    /exams 索引頁：+1
+    /exams/[slug]：+25
+
+【sitemap】
+  sitemap 總 URL：2,953 → 2,979（+26）
+  /exams 索引：1
+  /exams/[slug]：25
+  /exams 相關合計：26
+
+【內部連結關係】
+  - exams 頁 → /specialties/[slug]（相關科別）
+  - exams 頁 → /diseases/[slug]（相關疾病）
+  - 形成「疾病 ↔ 檢查 ↔ 科別」三角互相連結
+
+變更記錄 v5.7 (2026-12-28)
+  - B2 檢查解讀 25 檢查完成
+  - 檔案數 3,033 → 3,059
+  - sitemap 加入 26 個檢查 URL
+
+----------------------------------------------------------------
