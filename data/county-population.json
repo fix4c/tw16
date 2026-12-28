@@ -1,0 +1,112 @@
+[
+  {
+    "county": "新北市",
+    "slug": "new-taipei",
+    "population": 4043220
+  },
+  {
+    "county": "臺北市",
+    "slug": "taipei",
+    "population": 2434479
+  },
+  {
+    "county": "桃園市",
+    "slug": "taoyuan",
+    "population": 2355512
+  },
+  {
+    "county": "臺中市",
+    "slug": "taichung",
+    "population": 2868409
+  },
+  {
+    "county": "臺南市",
+    "slug": "tainan",
+    "population": 1851244
+  },
+  {
+    "county": "高雄市",
+    "slug": "kaohsiung",
+    "population": 2715827
+  },
+  {
+    "county": "基隆市",
+    "slug": "keelung",
+    "population": 359309
+  },
+  {
+    "county": "新竹市",
+    "slug": "hsinchu-city",
+    "population": 456000
+  },
+  {
+    "county": "嘉義市",
+    "slug": "chiayi-city",
+    "population": 262000
+  },
+  {
+    "county": "新竹縣",
+    "slug": "hsinchu-county",
+    "population": 597224
+  },
+  {
+    "county": "苗栗縣",
+    "slug": "miaoli",
+    "population": 530591
+  },
+  {
+    "county": "彰化縣",
+    "slug": "changhua",
+    "population": 1208018
+  },
+  {
+    "county": "南投縣",
+    "slug": "nantou",
+    "population": 467487
+  },
+  {
+    "county": "雲林縣",
+    "slug": "yunlin",
+    "population": 649652
+  },
+  {
+    "county": "嘉義縣",
+    "slug": "chiayi-county",
+    "population": 472361
+  },
+  {
+    "county": "屏東縣",
+    "slug": "pingtung",
+    "population": 781129
+  },
+  {
+    "county": "宜蘭縣",
+    "slug": "yilan",
+    "population": 448865
+  },
+  {
+    "county": "花蓮縣",
+    "slug": "hualien",
+    "population": 312161
+  },
+  {
+    "county": "臺東縣",
+    "slug": "taitung",
+    "population": 208092
+  },
+  {
+    "county": "澎湖縣",
+    "slug": "penghu",
+    "population": 106669
+  },
+  {
+    "county": "金門縣",
+    "slug": "kinmen",
+    "population": 138903
+  },
+  {
+    "county": "連江縣",
+    "slug": "lienchiang",
+    "population": 13000
+  }
+]

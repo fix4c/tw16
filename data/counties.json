@@ -1,0 +1,453 @@
+[
+  {
+    "county": "新北市",
+    "slug": "new-taipei",
+    "population": 4043220,
+    "total": 17472,
+    "byCategory": {
+      "health-center": 29,
+      "pharmacy": 1673,
+      "long-term-care": 1266,
+      "animal-hospital": 425,
+      "nursing-home": 76,
+      "postpartum-care": 38,
+      "nursery": 355,
+      "smoking-cessation": 441,
+      "medical-device": 13014,
+      "home-nursing": 92,
+      "medical-lab": 25,
+      "mental-rehab": 38
+    },
+    "perTenThousand": 43.2
+  },
+  {
+    "county": "臺中市",
+    "slug": "taichung",
+    "population": 2868409,
+    "total": 13826,
+    "byCategory": {
+      "health-center": 30,
+      "pharmacy": 1299,
+      "long-term-care": 1640,
+      "animal-hospital": 328,
+      "nursing-home": 57,
+      "postpartum-care": 32,
+      "nursery": 205,
+      "blood-donation": 24,
+      "smoking-cessation": 429,
+      "medical-device": 9628,
+      "home-nursing": 85,
+      "medical-lab": 33,
+      "mental-rehab": 36
+    },
+    "perTenThousand": 48.2
+  },
+  {
+    "county": "高雄市",
+    "slug": "kaohsiung",
+    "population": 2715827,
+    "total": 10356,
+    "byCategory": {
+      "health-center": 24,
+      "pharmacy": 1137,
+      "long-term-care": 1353,
+      "animal-hospital": 257,
+      "nursing-home": 57,
+      "postpartum-care": 22,
+      "nursery": 114,
+      "smoking-cessation": 348,
+      "medical-device": 6896,
+      "home-nursing": 101,
+      "medical-lab": 22,
+      "mental-rehab": 25
+    },
+    "perTenThousand": 38.1
+  },
+  {
+    "county": "臺北市",
+    "slug": "taipei",
+    "population": 2434479,
+    "total": 14535,
+    "byCategory": {
+      "pharmacy": 1019,
+      "long-term-care": 877,
+      "animal-hospital": 408,
+      "nursing-home": 18,
+      "postpartum-care": 44,
+      "nursery": 422,
+      "blood-donation": 9,
+      "smoking-cessation": 252,
+      "medical-device": 11360,
+      "home-nursing": 50,
+      "medical-lab": 23,
+      "mental-rehab": 53
+    },
+    "perTenThousand": 59.7
+  },
+  {
+    "county": "桃園市",
+    "slug": "taoyuan",
+    "population": 2355512,
+    "total": 9063,
+    "byCategory": {
+      "health-center": 28,
+      "pharmacy": 961,
+      "long-term-care": 859,
+      "animal-hospital": 203,
+      "nursing-home": 44,
+      "postpartum-care": 31,
+      "nursery": 159,
+      "blood-donation": 5,
+      "smoking-cessation": 190,
+      "medical-device": 6466,
+      "home-nursing": 73,
+      "medical-lab": 14,
+      "mental-rehab": 30
+    },
+    "perTenThousand": 38.5
+  },
+  {
+    "county": "臺南市",
+    "slug": "tainan",
+    "population": 1851244,
+    "total": 7746,
+    "byCategory": {
+      "health-center": 37,
+      "pharmacy": 868,
+      "long-term-care": 936,
+      "animal-hospital": 226,
+      "nursing-home": 74,
+      "postpartum-care": 22,
+      "nursery": 246,
+      "blood-donation": 5,
+      "smoking-cessation": 251,
+      "medical-device": 5003,
+      "home-nursing": 36,
+      "medical-lab": 25,
+      "mental-rehab": 17
+    },
+    "perTenThousand": 41.8
+  },
+  {
+    "county": "彰化縣",
+    "slug": "changhua",
+    "population": 1208018,
+    "total": 4446,
+    "byCategory": {
+      "health-center": 27,
+      "pharmacy": 517,
+      "long-term-care": 717,
+      "animal-hospital": 93,
+      "nursing-home": 39,
+      "postpartum-care": 8,
+      "nursery": 47,
+      "smoking-cessation": 154,
+      "medical-device": 2776,
+      "home-nursing": 40,
+      "medical-lab": 14,
+      "mental-rehab": 14
+    },
+    "perTenThousand": 36.8
+  },
+  {
+    "county": "屏東縣",
+    "slug": "pingtung",
+    "population": 781129,
+    "total": 3125,
+    "byCategory": {
+      "health-center": 33,
+      "pharmacy": 373,
+      "long-term-care": 665,
+      "animal-hospital": 78,
+      "nursing-home": 17,
+      "postpartum-care": 3,
+      "nursery": 20,
+      "smoking-cessation": 122,
+      "medical-device": 1743,
+      "home-nursing": 45,
+      "medical-lab": 7,
+      "mental-rehab": 19
+    },
+    "perTenThousand": 40
+  },
+  {
+    "county": "雲林縣",
+    "slug": "yunlin",
+    "population": 649652,
+    "total": 2248,
+    "byCategory": {
+      "health-center": 20,
+      "pharmacy": 343,
+      "long-term-care": 463,
+      "animal-hospital": 74,
+      "nursing-home": 13,
+      "postpartum-care": 2,
+      "nursery": 18,
+      "smoking-cessation": 80,
+      "medical-device": 1196,
+      "home-nursing": 25,
+      "medical-lab": 10,
+      "mental-rehab": 4
+    },
+    "perTenThousand": 34.6
+  },
+  {
+    "county": "新竹縣",
+    "slug": "hsinchu-county",
+    "population": 597224,
+    "total": 2584,
+    "byCategory": {
+      "health-center": 13,
+      "pharmacy": 227,
+      "long-term-care": 284,
+      "animal-hospital": 48,
+      "nursing-home": 16,
+      "postpartum-care": 8,
+      "nursery": 145,
+      "smoking-cessation": 48,
+      "medical-device": 1766,
+      "home-nursing": 20,
+      "medical-lab": 1,
+      "mental-rehab": 8
+    },
+    "perTenThousand": 43.3
+  },
+  {
+    "county": "苗栗縣",
+    "slug": "miaoli",
+    "population": 530591,
+    "total": 1581,
+    "byCategory": {
+      "health-center": 18,
+      "pharmacy": 234,
+      "long-term-care": 310,
+      "animal-hospital": 38,
+      "nursing-home": 13,
+      "postpartum-care": 4,
+      "nursery": 21,
+      "smoking-cessation": 65,
+      "medical-device": 837,
+      "home-nursing": 22,
+      "medical-lab": 3,
+      "mental-rehab": 16
+    },
+    "perTenThousand": 29.8
+  },
+  {
+    "county": "嘉義縣",
+    "slug": "chiayi-county",
+    "population": 472361,
+    "total": 1806,
+    "byCategory": {
+      "health-center": 18,
+      "pharmacy": 206,
+      "long-term-care": 436,
+      "animal-hospital": 45,
+      "nursing-home": 15,
+      "postpartum-care": 2,
+      "nursery": 14,
+      "smoking-cessation": 63,
+      "medical-device": 995,
+      "home-nursing": 8,
+      "medical-lab": 2,
+      "mental-rehab": 2
+    },
+    "perTenThousand": 38.2
+  },
+  {
+    "county": "南投縣",
+    "slug": "nantou",
+    "population": 467487,
+    "total": 1936,
+    "byCategory": {
+      "health-center": 13,
+      "pharmacy": 244,
+      "long-term-care": 355,
+      "animal-hospital": 26,
+      "nursing-home": 14,
+      "nursery": 7,
+      "smoking-cessation": 60,
+      "medical-device": 1186,
+      "home-nursing": 19,
+      "medical-lab": 3,
+      "mental-rehab": 9
+    },
+    "perTenThousand": 41.4
+  },
+  {
+    "county": "新竹市",
+    "slug": "hsinchu-city",
+    "population": 456000,
+    "total": 2274,
+    "byCategory": {
+      "health-center": 3,
+      "pharmacy": 184,
+      "long-term-care": 150,
+      "animal-hospital": 44,
+      "nursing-home": 8,
+      "postpartum-care": 10,
+      "nursery": 138,
+      "smoking-cessation": 45,
+      "medical-device": 1663,
+      "home-nursing": 15,
+      "medical-lab": 6,
+      "mental-rehab": 8
+    },
+    "perTenThousand": 49.9
+  },
+  {
+    "county": "宜蘭縣",
+    "slug": "yilan",
+    "population": 448865,
+    "total": 1735,
+    "byCategory": {
+      "health-center": 12,
+      "pharmacy": 201,
+      "long-term-care": 374,
+      "animal-hospital": 32,
+      "nursing-home": 6,
+      "postpartum-care": 6,
+      "nursery": 22,
+      "smoking-cessation": 65,
+      "medical-device": 970,
+      "home-nursing": 33,
+      "medical-lab": 6,
+      "mental-rehab": 8
+    },
+    "perTenThousand": 38.7
+  },
+  {
+    "county": "基隆市",
+    "slug": "keelung",
+    "population": 359309,
+    "total": 1217,
+    "byCategory": {
+      "health-center": 7,
+      "pharmacy": 146,
+      "long-term-care": 156,
+      "animal-hospital": 20,
+      "nursing-home": 9,
+      "postpartum-care": 1,
+      "nursery": 10,
+      "smoking-cessation": 63,
+      "medical-device": 790,
+      "home-nursing": 12,
+      "medical-lab": 1,
+      "mental-rehab": 2
+    },
+    "perTenThousand": 33.9
+  },
+  {
+    "county": "花蓮縣",
+    "slug": "hualien",
+    "population": 312161,
+    "total": 1169,
+    "byCategory": {
+      "health-center": 13,
+      "pharmacy": 121,
+      "long-term-care": 278,
+      "animal-hospital": 28,
+      "nursing-home": 5,
+      "postpartum-care": 2,
+      "nursery": 9,
+      "smoking-cessation": 41,
+      "medical-device": 641,
+      "home-nursing": 25,
+      "medical-lab": 3,
+      "mental-rehab": 3
+    },
+    "perTenThousand": 37.4
+  },
+  {
+    "county": "嘉義市",
+    "slug": "chiayi-city",
+    "population": 262000,
+    "total": 1339,
+    "byCategory": {
+      "health-center": 2,
+      "pharmacy": 150,
+      "long-term-care": 157,
+      "animal-hospital": 49,
+      "nursing-home": 14,
+      "postpartum-care": 6,
+      "nursery": 18,
+      "smoking-cessation": 54,
+      "medical-device": 862,
+      "home-nursing": 13,
+      "medical-lab": 6,
+      "mental-rehab": 8
+    },
+    "perTenThousand": 51.1
+  },
+  {
+    "county": "臺東縣",
+    "slug": "taitung",
+    "population": 208092,
+    "total": 852,
+    "byCategory": {
+      "health-center": 16,
+      "pharmacy": 68,
+      "long-term-care": 295,
+      "animal-hospital": 18,
+      "nursing-home": 3,
+      "nursery": 9,
+      "smoking-cessation": 34,
+      "medical-device": 381,
+      "home-nursing": 27,
+      "medical-lab": 1
+    },
+    "perTenThousand": 40.9
+  },
+  {
+    "county": "金門縣",
+    "slug": "kinmen",
+    "population": 138903,
+    "total": 259,
+    "byCategory": {
+      "health-center": 5,
+      "pharmacy": 12,
+      "long-term-care": 52,
+      "animal-hospital": 5,
+      "nursery": 6,
+      "smoking-cessation": 12,
+      "medical-device": 162,
+      "home-nursing": 3,
+      "medical-lab": 2
+    },
+    "perTenThousand": 18.6
+  },
+  {
+    "county": "澎湖縣",
+    "slug": "penghu",
+    "population": 106669,
+    "total": 347,
+    "byCategory": {
+      "health-center": 11,
+      "pharmacy": 17,
+      "long-term-care": 101,
+      "animal-hospital": 4,
+      "nursing-home": 2,
+      "nursery": 5,
+      "smoking-cessation": 16,
+      "medical-device": 184,
+      "home-nursing": 7
+    },
+    "perTenThousand": 32.5
+  },
+  {
+    "county": "連江縣",
+    "slug": "lienchiang",
+    "population": 13000,
+    "total": 55,
+    "byCategory": {
+      "health-center": 4,
+      "long-term-care": 12,
+      "nursing-home": 1,
+      "nursery": 5,
+      "smoking-cessation": 5,
+      "medical-device": 27,
+      "home-nursing": 1
+    },
+    "perTenThousand": 42.3
+  }
+]
