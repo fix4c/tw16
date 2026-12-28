@@ -2458,4 +2458,61 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 檔案數 3,113 不變
   - C 系列全部結案（C1 說明、C3 相關類別、C4 醫材頁瘦身、C5 縣市摘要）
 
+
+----------------------------------------------------------------
+【56】v5.12：D 系列全量掃描結案（已知資料層不一致，不動 JSON）
+----------------------------------------------------------------
+【掃描範圍】
+  data/institutions/ 13 個 JSON，共 99,971 筆機構。
+  檢查 5 種 district 異常模式（district===city、無行政區字尾、
+  直轄市舊格式、address 與 city 不一致、district 為空）。
+
+【掃描結果（三類真異常，皆不影響頁面）】
+  A. 直轄市舊格式：1,414 筆
+     district 缺「區」字尾（如 city=高雄市 district=前鎮，
+     address 含「前鎮區」）。v4.7 修過 parseFromAddress 的
+     特判後，render 時已動態補「區」。
+  B. district === city：60 筆
+     多為 address 重複城市名（如「新竹市新竹市東區...」）。
+     render 時 parseFromAddress 從 address 解析出正確區。
+     （smoking-cessation 55 筆為「桃園市桃園市XX路」，
+       address 缺行政區，但 render 層仍正確解析為桃園區。）
+  C. emptyDistrict：1,357 筆
+     分布：long-term-care 851、nursery 184、animal-hospital 180、
+     home-nursing 53、medical-lab 33、mental-rehab 29、
+     health-center 14、blood-donation 7、medical-device 6。
+     address 皆含行政區（抽樣 15 筆全數），render 時解析正常。
+
+【關鍵驗證：render 層已修正】
+  抽查 out/ 頁面生成結果：
+    health-center/桃園市/平鎮區.html 存在、平鎮.html 不存在
+    pharmacy/高雄市/前鎮區.html 存在、前鎮.html 不存在
+    health-center/臺南市/左鎮區.html 存在、左鎮.html 不存在
+    animal-hospital/新竹市/東區.html 存在、新竹市.html 不存在
+    smoking-cessation/桃園市/桃園區.html 存在、桃園市.html 不存在
+  → resolveDistrict 在 render 時從 address 動態重算，
+    JSON district 欄位舊值不影響頁面生成、SEO、使用者體驗。
+
+【決定（選項 2：不動 JSON，記錄為已知事項）】
+  1. 不修改 data/institutions/*.json 的 district 欄位。
+  2. 記錄為「已知資料層不一致」：
+     - JSON district 欄位是原始資料殘留
+     - resolveDistrict 動態修正運作正常
+     - 對外行為零影響
+  3. 未來若重構 lib/institutions/districts.ts 的
+     resolveDistrict / parseFromAddress，須注意：
+     - 目前頁面生成依賴 address 解析，不可改為直接讀 JSON district
+     - 若 fallback 改讀 JSON district，會暴露這 2,831 筆舊值
+     - 重構前先跑本次掃描腳本確認三類筆數
+
+【未修的資料觀察（低優先）】
+  blood-donation 8 筆 address 用「台北市」（台）而 city 用
+  「臺北市」（臺），district 正確，僅異體字不一致，不影響功能。
+
+變更記錄 v5.12 (2026-12-29)
+  - D 系列全量掃描結案（99,971 筆）
+  - 三類異常（1,414 + 60 + 1,357 = 2,831 筆）確認不影響頁面
+  - 決定不動 JSON，記錄為已知資料層不一致
+  - 未來重構 resolveDistrict 的注意事項已記錄
+
 ----------------------------------------------------------------
