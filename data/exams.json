@@ -1,0 +1,1067 @@
+[
+  {
+    "slug": "cbc",
+    "name": "全套血液檢查（CBC）",
+    "englishName": "Complete blood count",
+    "summary": "最基本的血液檢查，評估紅血球、白血球、血小板等。可篩檢貧血、感染、血液疾病。",
+    "purpose": [
+      "評估貧血、感染、發炎",
+      "評估血液疾病（白血病等）",
+      "監測治療效果（化療、藥物）"
+    ],
+    "whenOrdered": [
+      "疲倦、頭暈（懷疑貧血）",
+      "發燒、感染",
+      "定期健康檢查",
+      "術前評估"
+    ],
+    "procedure": "抽靜脈血約 2–3 mL，送至檢驗室分析。檢查時間約數分鐘，無需空腹。",
+    "normalValues": [
+      "血紅素（Hb）：男性 13–17 g/dL，女性 12–15 g/dL",
+      "白血球（WBC）：4,000–10,000 /μL",
+      "血小板（Platelet）：150,000–400,000 /μL",
+      "血球容積比（Hct）：男性 40–50%，女性 36–46%"
+    ],
+    "abnormalMeaning": [
+      "血紅素低：貧血（缺鐵性、地中海型、慢性病等）",
+      "白血球高：感染、發炎、白血病",
+      "白血球低：病毒感染、藥物、免疫疾病",
+      "血小板低：出血風險增加（免疫性、藥物、骨髓疾病）"
+    ],
+    "precautions": [
+      "無需空腹",
+      "抽血後加壓止血 5 分鐘",
+      "若有暈針史請先告知"
+    ],
+    "relatedSpecialties": [
+      "general",
+      "family-medicine",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "anemia"
+    ]
+  },
+  {
+    "slug": "liver-function-test",
+    "name": "肝功能檢查（GOT/GPT）",
+    "englishName": "Liver function test",
+    "summary": "評估肝臟健康，包括 GOT（AST）、GPT（ALT）、膽紅素、白蛋白等。可篩檢肝炎、脂肪肝、肝硬化。",
+    "purpose": [
+      "評估肝臟發炎",
+      "篩檢 B/C 肝炎",
+      "監測藥物肝毒性",
+      "評估肝硬化"
+    ],
+    "whenOrdered": [
+      "疲倦、食慾不振",
+      "黃疸",
+      "B/C 肝炎帶原者追蹤",
+      "長期服藥監測"
+    ],
+    "procedure": "抽靜脈血約 3–5 mL。檢查時間約數分鐘。建議空腹 8 小時（部分項目）。",
+    "normalValues": [
+      "GOT（AST）：男性 <40 U/L，女性 <32 U/L",
+      "GPT（ALT）：男性 <41 U/L，女性 <31 U/L",
+      "總膽紅素：0.2–1.2 mg/dL",
+      "白蛋白：3.5–5.0 g/dL"
+    ],
+    "abnormalMeaning": [
+      "GOT/GPT 升高：肝發炎（肝炎、脂肪肝、酒精性肝病）",
+      "膽紅素升高：黃疸（肝病、膽道阻塞、溶血）",
+      "白蛋白低：肝硬化、營養不良",
+      "GOT/GPT 比值 >2：酒精性肝病（可能）"
+    ],
+    "precautions": [
+      "空腹 8 小時（部分項目）",
+      "避免抽血前大量飲酒",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "hepatitis-b",
+      "hepatitis-c",
+      "alcoholic-hepatitis"
+    ]
+  },
+  {
+    "slug": "renal-function-test",
+    "name": "腎功能檢查（BUN/Cr）",
+    "englishName": "Renal function test",
+    "summary": "評估腎臟過濾功能，包括 BUN（尿素氮）、Cr（肌酸酐）、eGFR。可篩檢慢性腎臟病。",
+    "purpose": [
+      "評估腎功能",
+      "監測藥物腎毒性",
+      "評估電解質平衡",
+      "慢性腎臟病分期"
+    ],
+    "whenOrdered": [
+      "水腫、尿量減少",
+      "糖尿病、高血壓追蹤",
+      "長期服藥監測",
+      "定期健康檢查"
+    ],
+    "procedure": "抽靜脈血約 3 mL。無需空腹（但建議空腹以同時測血糖）。",
+    "normalValues": [
+      "BUN：7–20 mg/dL",
+      "Cr：男性 0.6–1.2 mg/dL，女性 0.5–1.1 mg/dL",
+      "eGFR：>90 mL/min/1.73m² 為正常",
+      "eGFR 60–89：輕度下降",
+      "eGFR <60：慢性腎臟病"
+    ],
+    "abnormalMeaning": [
+      "BUN/Cr 升高：腎功能下降（急性或慢性腎衰竭）",
+      "eGFR <60：慢性腎臟病（需追蹤）",
+      "BUN/Cr 比值 >20：脫水、心臟衰竭",
+      "Cr 突然升高：急性腎損傷（藥物、感染、脫水）"
+    ],
+    "precautions": [
+      "空腹（建議）",
+      "避免劇烈運動前抽血",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "dialysis",
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "chronic-kidney-disease",
+      "kidney-stones"
+    ]
+  },
+  {
+    "slug": "blood-glucose",
+    "name": "血糖檢查（AC/PC）",
+    "englishName": "Blood glucose test",
+    "summary": "測量血液中葡萄糖濃度，分為空腹（AC）與飯後（PC）。可篩檢糖尿病與血糖異常。",
+    "purpose": [
+      "篩檢糖尿病",
+      "監測糖尿病控制",
+      "評估低血糖",
+      "評估胰島素阻抗"
+    ],
+    "whenOrdered": [
+      "多吃、多喝、多尿",
+      "體重減輕",
+      "糖尿病家族史",
+      "糖尿病治療追蹤"
+    ],
+    "procedure": "空腹血糖需空腹 8 小時。飯後血糖於進食後 2 小時抽血。各抽靜脈血約 2 mL。",
+    "normalValues": [
+      "空腹血糖（AC）：70–99 mg/dL（正常）",
+      "100–125 mg/dL：糖尿病前期",
+      "≥126 mg/dL：糖尿病（需複檢確認）",
+      "飯後 2 小時血糖（PC）：<140 mg/dL（正常）"
+    ],
+    "abnormalMeaning": [
+      "空腹血糖 ≥126：糖尿病",
+      "空腹血糖 100–125：糖尿病前期",
+      "低血糖 <70：頭暈、心悸、冒冷汗（需立即處理）",
+      "飯後血糖 ≥200：糖尿病（可能）"
+    ],
+    "precautions": [
+      "空腹血糖需空腹 8 小時",
+      "飯後血糖從進食第一口算起 2 小時",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "diabetes"
+    ]
+  },
+  {
+    "slug": "hba1c",
+    "name": "糖化血色素（HbA1c）",
+    "englishName": "Glycated hemoglobin",
+    "summary": "反映過去 2–3 個月平均血糖。是糖尿病診斷與監測控制的黃金標準，不受單次飲食影響。",
+    "purpose": [
+      "糖尿病診斷",
+      "糖尿病控制評估",
+      "調整治療"
+    ],
+    "whenOrdered": [
+      "糖尿病診斷",
+      "糖尿病定期追蹤（每 3 個月）",
+      "糖尿病前期評估"
+    ],
+    "procedure": "抽靜脈血約 2–3 mL，無需空腹。檢查時間數分鐘。",
+    "normalValues": [
+      "正常：<5.7%",
+      "糖尿病前期：5.7–6.4%",
+      "糖尿病：≥6.5%",
+      "糖尿病控制目標：一般 <7%（個人化目標依醫師評估）"
+    ],
+    "abnormalMeaning": [
+      "HbA1c ≥6.5%：糖尿病（需複檢）",
+      "HbA1c 5.7–6.4%：糖尿病前期",
+      "HbA1c >9%：血糖控制不佳（需調整治療）",
+      "HbA1c <7%：控制良好（多數糖尿病病人目標）"
+    ],
+    "precautions": [
+      "無需空腹",
+      "貧血、血紅素變異疾病可能影響結果",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "diabetes"
+    ]
+  },
+  {
+    "slug": "lipid-profile",
+    "name": "血脂檢查（Total/LDL/HDL/TG）",
+    "englishName": "Lipid profile",
+    "summary": "測量膽固醇與三酸甘油酯，評估心血管疾病風險。包括總膽固醇、LDL、HDL、三酸甘油酯。",
+    "purpose": [
+      "評估心血管風險",
+      "高血脂診斷",
+      "監測降血脂藥效果"
+    ],
+    "whenOrdered": [
+      "健康檢查",
+      "高血壓、糖尿病追蹤",
+      "心血管疾病家族史",
+      "降血脂藥追蹤"
+    ],
+    "procedure": "空腹 8–12 小時後抽靜脈血約 3 mL。",
+    "normalValues": [
+      "總膽固醇：<200 mg/dL",
+      "LDL（壞膽固醇）：<130 mg/dL（一般人）",
+      "HDL（好膽固醇）：男性 >40，女性 >50 mg/dL",
+      "三酸甘油酯（TG）：<150 mg/dL"
+    ],
+    "abnormalMeaning": [
+      "LDL ≥130：心血管風險增加",
+      "LDL ≥190：可能為家族性高膽固醇血症",
+      "HDL 低：心血管風險增加",
+      "TG ≥500：胰臟炎風險增加（需立即處理）"
+    ],
+    "precautions": [
+      "空腹 8–12 小時",
+      "抽血前避免大量飲酒",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "hyperlipidemia"
+    ]
+  },
+  {
+    "slug": "urinalysis",
+    "name": "尿液常規檢查",
+    "englishName": "Urinalysis",
+    "summary": "檢查尿液中的蛋白質、糖、白血球、紅血球、細菌等。可篩檢泌尿道感染、腎臟疾病、糖尿病。",
+    "purpose": [
+      "篩檢泌尿道感染",
+      "評估腎臟疾病",
+      "篩檢糖尿病",
+      "評估肝膽疾病"
+    ],
+    "whenOrdered": [
+      "頻尿、排尿疼痛",
+      "水腫、尿液混濁",
+      "糖尿病追蹤",
+      "健康檢查"
+    ],
+    "procedure": "收集清潔中段尿約 10–20 mL。需避免月經期間檢查。",
+    "normalValues": [
+      "蛋白質：陰性（或 <15 mg/dL）",
+      "糖：陰性",
+      "白血球：<5 /高倍視野",
+      "紅血球：<5 /高倍視野",
+      "細菌：無"
+    ],
+    "abnormalMeaning": [
+      "白血球、細菌陽性：泌尿道感染",
+      "蛋白質陽性：腎臟疾病（腎絲球腎炎、糖尿病腎病變）",
+      "糖陽性：糖尿病（血糖控制不佳）",
+      "潛血陽性：結石、感染、腫瘤"
+    ],
+    "precautions": [
+      "清潔中段尿",
+      "避免月經期間",
+      "收集後盡速送檢"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "urology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "urinary-tract-infection",
+      "chronic-kidney-disease",
+      "kidney-stones"
+    ]
+  },
+  {
+    "slug": "urine-microalbumin",
+    "name": "尿液微量白蛋白",
+    "englishName": "Urine microalbumin",
+    "summary": "檢測尿中微量白蛋白，評估糖尿病腎病變早期。是糖尿病與高血壓病人腎臟篩檢的重要指標。",
+    "purpose": [
+      "糖尿病腎病變早期篩檢",
+      "高血壓腎病變評估",
+      "慢性腎臟病早期發現"
+    ],
+    "whenOrdered": [
+      "糖尿病追蹤（每年）",
+      "高血壓追蹤",
+      "腎功能異常"
+    ],
+    "procedure": "收集隨機尿或 24 小時尿。檢查時間數分鐘。",
+    "normalValues": [
+      "白蛋白/肌酸酐比（UACR）：<30 mg/g（正常）",
+      "30–300 mg/g：微量白蛋白尿（需追蹤）",
+      ">300 mg/g：巨量白蛋白尿（需治療）"
+    ],
+    "abnormalMeaning": [
+      "UACR 30–300：微量白蛋白尿（糖尿病腎病變早期）",
+      "UACR >300：糖尿病腎病變（需積極治療）",
+      "UACR 升高：腎臟病風險增加（需控制血糖、血壓）"
+    ],
+    "precautions": [
+      "避免劇烈運動、感染、發燒時檢查",
+      "重複檢查確認"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "dialysis",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "diabetes",
+      "chronic-kidney-disease",
+      "hypertension"
+    ]
+  },
+  {
+    "slug": "urine-culture",
+    "name": "尿液培養",
+    "englishName": "Urine culture",
+    "summary": "培養尿液中的細菌，確認泌尿道感染的病原體與抗生素敏感性。",
+    "purpose": [
+      "確認泌尿道感染病原體",
+      "評估抗生素敏感性",
+      "反覆泌尿道感染評估"
+    ],
+    "whenOrdered": [
+      "泌尿道感染治療失敗",
+      "反覆感染",
+      "懷孕期間泌尿道感染",
+      "腎盂腎炎"
+    ],
+    "procedure": "收集清潔中段尿（或導尿）。檢體送至微生物實驗室培養，約需 48–72 小時。",
+    "normalValues": [
+      "正常尿液應無細菌生長"
+    ],
+    "abnormalMeaning": [
+      "細菌生長：泌尿道感染（需抗生素治療）",
+      "可依抗生素敏感性試驗選擇合適抗生素",
+      "菌落數 >10^5 CFU/mL：顯著感染"
+    ],
+    "precautions": [
+      "清潔中段尿",
+      "使用無菌容器",
+      "使用抗生素前收集"
+    ],
+    "relatedSpecialties": [
+      "urology",
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "urinary-tract-infection",
+      "cystitis"
+    ]
+  },
+  {
+    "slug": "chest-xray",
+    "name": "胸部 X 光",
+    "englishName": "Chest X-ray",
+    "summary": "評估肺部、心臟、胸廓結構的影像檢查。可篩檢肺炎、肺結核、肺癌、心臟擴大。",
+    "purpose": [
+      "評估肺部疾病",
+      "評估心臟大小",
+      "篩檢肺結核、肺癌",
+      "評估胸廓結構"
+    ],
+    "whenOrdered": [
+      "咳嗽超過 3 週",
+      "胸痛、呼吸困難",
+      "發燒、肺炎",
+      "健康檢查",
+      "肺癌篩檢"
+    ],
+    "procedure": "站立於 X 光機前，深吸氣後屏氣數秒。檢查時間約數分鐘，輻射劑量低。",
+    "normalValues": [
+      "肺部清晰、心臟大小正常、胸廓結構正常"
+    ],
+    "abnormalMeaning": [
+      "肺浸潤：肺炎、肺結核",
+      "肺結節、腫塊：肺癌（需進一步檢查）",
+      "心臟擴大：心臟衰竭、心包膜積液",
+      "肋膜積液：感染、腫瘤、心臟衰竭"
+    ],
+    "precautions": [
+      "孕婦需告知（可能需延後）",
+      "去除金屬物品",
+      "移除項鍊、胸罩等"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "chest-surgery",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "pneumonia",
+      "tuberculosis",
+      "lung-cancer"
+    ]
+  },
+  {
+    "slug": "abdominal-ultrasound",
+    "name": "腹部超音波",
+    "englishName": "Abdominal ultrasound",
+    "summary": "非侵入性影像檢查，評估肝、膽、胰、脾、腎等腹部器官。無輻射，可重複檢查。",
+    "purpose": [
+      "評估肝臟（肝硬化、脂肪肝、肝癌）",
+      "評估膽囊（膽結石、發炎）",
+      "評估腎臟（結石、囊腫）",
+      "評估脾臟、胰臟"
+    ],
+    "whenOrdered": [
+      "腹痛",
+      "肝功能異常",
+      "疑似膽結石",
+      "B/C 肝炎追蹤",
+      "腎功能異常"
+    ],
+    "procedure": "空腹 6–8 小時（減少胃腸氣體）。醫師用超音波探頭掃描腹部，約 10–20 分鐘。",
+    "normalValues": [
+      "肝、膽、胰、脾、腎大小與結構正常"
+    ],
+    "abnormalMeaning": [
+      "肝臟：脂肪肝、肝硬化、肝腫瘤",
+      "膽囊：膽結石、膽囊炎、息肉",
+      "腎臟：腎結石、腎囊腫、腎積水",
+      "胰脾：腫大、腫瘤"
+    ],
+    "precautions": [
+      "空腹 6–8 小時",
+      "穿著寬鬆衣物",
+      "檢查前勿吸菸"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "gallstones",
+      "liver-cancer",
+      "kidney-stones",
+      "chronic-kidney-disease"
+    ]
+  },
+  {
+    "slug": "echocardiogram",
+    "name": "心臟超音波",
+    "englishName": "Echocardiogram",
+    "summary": "評估心臟結構、瓣膜、收縮功能的超音波檢查。無輻射、非侵入性。",
+    "purpose": [
+      "評估心臟結構與功能",
+      "評估瓣膜疾病",
+      "評估心臟衰竭",
+      "評估心肌病變"
+    ],
+    "whenOrdered": [
+      "心雜音",
+      "呼吸困難、水腫",
+      "心臟衰竭評估",
+      "心臟瓣膜疾病追蹤",
+      "心肌梗塞後評估"
+    ],
+    "procedure": "醫師用超音波探頭置於胸前，從不同角度觀察心臟。約 20–30 分鐘，無痛。",
+    "normalValues": [
+      "心臟結構、瓣膜、收縮功能正常（LVEF ≥50%）"
+    ],
+    "abnormalMeaning": [
+      "LVEF <50%：心臟收縮功能下降",
+      "瓣膜逆流、狹窄：瓣膜疾病",
+      "心室肥厚：高血壓、心肌病變",
+      "心包膜積液：發炎、腫瘤、心臟衰竭"
+    ],
+    "precautions": [
+      "無需空腹",
+      "穿著寬鬆衣物",
+      "檢查前無需特別準備"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "heart-failure",
+      "arrhythmia",
+      "coronary-artery-disease"
+    ]
+  },
+  {
+    "slug": "ct-scan",
+    "name": "電腦斷層（CT）",
+    "englishName": "Computed tomography",
+    "summary": "利用 X 光與電腦重組影像，提供身體各部位的橫切面。解析度高，可評估腫瘤、發炎、出血。",
+    "purpose": [
+      "評估腫瘤（大小、位置、侵犯）",
+      "評估發炎、感染",
+      "評估外傷、出血",
+      "評估腦中風、腦出血"
+    ],
+    "whenOrdered": [
+      "不明原因胸痛、腹痛",
+      "疑似腫瘤",
+      "腦中風評估",
+      "外傷評估"
+    ],
+    "procedure": "躺在檢查台上，檢查時間數分鐘（部分需注射顯影劑）。顯影劑過敏者需先告知。",
+    "normalValues": [
+      "各器官結構正常、無異常腫塊或發炎"
+    ],
+    "abnormalMeaning": [
+      "腫瘤：良性或惡性（需切片確認）",
+      "發炎：肺炎、腹腔內感染",
+      "出血：腦出血、內出血",
+      "血管疾病：主動脈瘤、栓塞"
+    ],
+    "precautions": [
+      "顯影劑過敏者需告知",
+      "腎功能不佳者需評估顯影劑使用",
+      "孕婦需告知"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery",
+      "neurology"
+    ],
+    "relatedDiseases": [
+      "stroke",
+      "lung-cancer",
+      "pancreatitis"
+    ]
+  },
+  {
+    "slug": "mri",
+    "name": "磁振造影（MRI）",
+    "englishName": "Magnetic resonance imaging",
+    "summary": "利用磁場與無線電波產生軟組織高解析度影像。無輻射，但檢查時間較長。",
+    "purpose": [
+      "評估腦部（中風、腫瘤、退化）",
+      "評估脊椎（椎間盤、神經）",
+      "評估關節（韌帶、軟骨）",
+      "評估腹部器官"
+    ],
+    "whenOrdered": [
+      "頭痛、頭暈",
+      "神經症狀",
+      "關節疼痛、運動傷害",
+      "背痛、坐骨神經痛"
+    ],
+    "procedure": "躺在 MRI 檢查台上，約 20–60 分鐘。機器噪音較大，需保持不動。部分需注射顯影劑。",
+    "normalValues": [
+      "各器官結構正常"
+    ],
+    "abnormalMeaning": [
+      "腦部：中風、腫瘤、退化性疾病",
+      "脊椎：椎間盤突出、脊髓壓迫",
+      "關節：韌帶撕裂、軟骨損傷",
+      "其他：肝臟、胰臟腫瘤"
+    ],
+    "precautions": [
+      "體內金屬植入物（心律調節器、金屬假牙）需告知",
+      "幽閉恐懼症患者需先告知",
+      "檢查時間長需配合保持不動"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "orthopedics",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "stroke",
+      "herniated-disc",
+      "alzheimers-disease",
+      "parkinsons-disease"
+    ]
+  },
+  {
+    "slug": "mammography",
+    "name": "乳房攝影",
+    "englishName": "Mammography",
+    "summary": "利用低劑量 X 光拍攝乳房影像，可早期發現乳癌。台灣 45–69 歲女性每 2 年免費篩檢。",
+    "purpose": [
+      "乳癌篩檢",
+      "評估乳房腫塊",
+      "評估乳房疼痛",
+      "乳癌治療追蹤"
+    ],
+    "whenOrdered": [
+      "45–69 歲女性每 2 年篩檢",
+      "乳房腫塊、乳頭分泌物",
+      "乳癌家族史",
+      "乳癌治療後追蹤"
+    ],
+    "procedure": "站立於乳房攝影機前，乳房被輕壓後拍攝。約 10–15 分鐘。輕微不適，但時間短。",
+    "normalValues": [
+      "乳房組織正常、無異常腫塊或鈣化"
+    ],
+    "abnormalMeaning": [
+      "腫塊：需進一步超音波、切片",
+      "微鈣化：需評估（部分為乳癌早期）",
+      "不對稱：需進一步檢查",
+      "結構扭曲：需進一步檢查"
+    ],
+    "precautions": [
+      "避開月經期間（乳房較不敏感）",
+      "不塗抹爽身粉、乳液",
+      "告知懷孕或可能懷孕"
+    ],
+    "relatedSpecialties": [
+      "obstetrics-gynecology",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "breast-cancer"
+    ]
+  },
+  {
+    "slug": "ecg",
+    "name": "心電圖（ECG）",
+    "englishName": "Electrocardiography",
+    "summary": "記錄心臟電氣活動，評估心律、心肌缺氧、心肌梗塞。快速、無痛、非侵入性。",
+    "purpose": [
+      "評估心律不整",
+      "評估心肌缺氧、心肌梗塞",
+      "評估電解質異常",
+      "術前評估"
+    ],
+    "whenOrdered": [
+      "心悸、胸悶",
+      "暈厥",
+      "高血壓、糖尿病追蹤",
+      "健康檢查",
+      "術前評估"
+    ],
+    "procedure": "躺著，胸前與四肢黏貼電極，記錄約 10 秒。無痛，約 5 分鐘。",
+    "normalValues": [
+      "心律規則、無 ST 段變化、無異常波"
+    ],
+    "abnormalMeaning": [
+      "心律不整：心房顫動、心室早期收縮",
+      "ST 段上升：急性心肌梗塞（立即就醫）",
+      "ST 段下降：心肌缺氧",
+      "左心室肥厚：高血壓長期控制不佳"
+    ],
+    "precautions": [
+      "檢查前休息 5 分鐘",
+      "勿使用乳液（影響電極黏貼）",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "arrhythmia",
+      "coronary-artery-disease",
+      "heart-failure"
+    ]
+  },
+  {
+    "slug": "stress-ecg",
+    "name": "運動心電圖",
+    "englishName": "Stress ECG",
+    "summary": "運動時記錄心電圖，評估運動誘發的心律不整或心肌缺氧。常用於冠狀動脈疾病診斷。",
+    "purpose": [
+      "評估運動誘發的心肌缺氧",
+      "評估運動誘發的心律不整",
+      "冠狀動脈疾病診斷",
+      "運動能力評估"
+    ],
+    "whenOrdered": [
+      "運動時胸悶",
+      "疑似冠狀動脈疾病",
+      "冠狀動脈疾病治療追蹤",
+      "運動前評估"
+    ],
+    "procedure": "在跑步機上運動（依 Protocol 逐步增加強度），同時記錄心電圖、血壓。約 20–30 分鐘。",
+    "normalValues": [
+      "運動時心電圖正常、無心肌缺氧表現、血壓反應正常"
+    ],
+    "abnormalMeaning": [
+      "ST 段下降：心肌缺氧（可能冠狀動脈疾病）",
+      "心律不整：運動誘發心律不整",
+      "血壓不升反降：嚴重心肌缺氧",
+      "無法完成運動：可能心肌缺氧或其他問題"
+    ],
+    "precautions": [
+      "空腹 3 小時",
+      "穿著運動鞋與寬鬆衣物",
+      "告知用藥史",
+      "急性心肌梗塞、嚴重心律不整者不適合"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "coronary-artery-disease",
+      "arrhythmia"
+    ]
+  },
+  {
+    "slug": "holter",
+    "name": "24 小時心電圖（Holter）",
+    "englishName": "Holter monitor",
+    "summary": "連續記錄 24 小時心電圖，可捕捉間歇性心律不整或心肌缺氧。",
+    "purpose": [
+      "評估間歇性心律不整",
+      "評估間歇性心肌缺氧",
+      "評估暈厥原因",
+      "評估心悸原因"
+    ],
+    "whenOrdered": [
+      "間歇性心悸、暈厥",
+      "間歇性胸悶",
+      "不明原因暈倒",
+      "心律不整治療追蹤"
+    ],
+    "procedure": "胸前黏貼電極，連接隨身記錄器，記錄 24 小時。期間可正常活動，但避免洗澡。",
+    "normalValues": [
+      "24 小時心律正常，無異常心律不整或心肌缺氧"
+    ],
+    "abnormalMeaning": [
+      "心房顫動：需抗凝血治療",
+      "心室早期收縮：依頻率評估",
+      "心室上心搏過速：可能需燒灼術",
+      "竇性心律不整：多為良性"
+    ],
+    "precautions": [
+      "避免洗澡、游泳",
+      "避免接觸高壓電",
+      "記錄症狀與活動日誌"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "arrhythmia",
+      "heart-failure"
+    ]
+  },
+  {
+    "slug": "upper-endoscopy",
+    "name": "胃鏡（上消化道內視鏡）",
+    "englishName": "Upper endoscopy",
+    "summary": "以內視鏡檢查食道、胃、十二指腸黏膜。可診斷胃食道逆流、潰瘍、胃癌，並可切片。",
+    "purpose": [
+      "診斷胃食道逆流",
+      "診斷消化性潰瘍",
+      "診斷胃癌",
+      "切片檢查"
+    ],
+    "whenOrdered": [
+      "上腹痛、胃灼熱",
+      "吞嚥困難",
+      "體重減輕",
+      "黑便、吐血",
+      "胃癌篩檢（高風險）"
+    ],
+    "procedure": "空腹 8 小時。可選擇局部麻醉或無痛麻醉。約 10–20 分鐘。可能輕微不適。",
+    "normalValues": [
+      "食道、胃、十二指腸黏膜正常"
+    ],
+    "abnormalMeaning": [
+      "食道發炎：胃食道逆流",
+      "胃或十二指腸潰瘍：消化性潰瘍",
+      "幽門螺旋桿菌：需除菌治療",
+      "胃腫瘤：胃癌（需切片確認）"
+    ],
+    "precautions": [
+      "空腹 8 小時",
+      "告知用藥史（抗凝血藥）",
+      "無痛麻醉需家屬陪同"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "gerd",
+      "peptic-ulcer",
+      "gastric-cancer"
+    ]
+  },
+  {
+    "slug": "colonoscopy",
+    "name": "大腸鏡",
+    "englishName": "Colonoscopy",
+    "summary": "以內視鏡檢查大腸黏膜，可診斷大腸癌、息肉、發炎性腸道疾病，並可切除息肉。",
+    "purpose": [
+      "大腸癌篩檢",
+      "診斷大腸息肉",
+      "診斷發炎性腸道疾病",
+      "評估血便、排便習慣改變"
+    ],
+    "whenOrdered": [
+      "50 歲以上篩檢",
+      "血便",
+      "排便習慣改變",
+      "大腸癌家族史",
+      "糞便潛血陽性"
+    ],
+    "procedure": "清腸準備（低渣飲食 + 瀉藥），空腹。可選擇無痛麻醉。約 20–40 分鐘。",
+    "normalValues": [
+      "大腸黏膜正常、無息肉、無腫瘤"
+    ],
+    "abnormalMeaning": [
+      "息肉：腺瘤性息肉（癌前病變，需切除）",
+      "大腸癌：需手術治療",
+      "發炎性腸道疾病：潰瘍性大腸炎、克隆氏症",
+      "憩室：多數無症狀"
+    ],
+    "precautions": [
+      "清腸準備確實",
+      "告知用藥史（抗凝血藥）",
+      "無痛麻醉需家屬陪同"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "colorectal-cancer",
+      "irritable-bowel-syndrome"
+    ]
+  },
+  {
+    "slug": "bronchoscopy",
+    "name": "支氣管鏡",
+    "englishName": "Bronchoscopy",
+    "summary": "以內視鏡檢查氣管與支氣管，可診斷肺部疾病、切片、清除氣道異物。",
+    "purpose": [
+      "診斷肺部腫瘤",
+      "診斷肺部感染",
+      "切片檢查",
+      "清除氣道異物"
+    ],
+    "whenOrdered": [
+      "不明原因咳血",
+      "肺部腫塊",
+      "反覆肺炎",
+      "肺結核診斷"
+    ],
+    "procedure": "局部麻醉或無痛麻醉。內視鏡經鼻或口進入氣管。約 20–30 分鐘。",
+    "normalValues": [
+      "氣管、支氣管黏膜正常、無異常腫塊"
+    ],
+    "abnormalMeaning": [
+      "腫瘤：肺癌（需切片確認）",
+      "發炎：感染（結核、黴菌等）",
+      "出血：需評估原因",
+      "異物：需清除"
+    ],
+    "precautions": [
+      "空腹 6–8 小時",
+      "告知用藥史（抗凝血藥）",
+      "無痛麻醉需家屬陪同"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "lung-cancer",
+      "tuberculosis",
+      "pneumonia"
+    ]
+  },
+  {
+    "slug": "pulmonary-function-test",
+    "name": "肺功能檢查",
+    "englishName": "Pulmonary function test",
+    "summary": "評估肺活量、氣道阻塞、氣體交換功能。可診斷氣喘、COPD、間質性肺病。",
+    "purpose": [
+      "診斷氣喘",
+      "診斷 COPD",
+      "評估肺功能",
+      "術前評估",
+      "評估間質性肺病"
+    ],
+    "whenOrdered": [
+      "慢性咳嗽",
+      "呼吸困難",
+      "氣喘診斷",
+      "COPD 追蹤",
+      "術前評估"
+    ],
+    "procedure": "對著肺量計用力吸氣、吐氣。約 20–30 分鐘。可能需做支氣管擴張試驗。",
+    "normalValues": [
+      "肺活量、FEV1、FVC 正常（≥80% 預測值）",
+      "FEV1/FVC ≥0.7"
+    ],
+    "abnormalMeaning": [
+      "FEV1/FVC <0.7：氣道阻塞（COPD、氣喘）",
+      "支氣管擴張試驗陽性：氣喘（可逆性）",
+      "FVC <80%：限制性肺病",
+      "DLCO 下降：氣體交換功能受損"
+    ],
+    "precautions": [
+      "空腹 2 小時",
+      "避免抽菸 1 小時前",
+      "告知用藥史（氣喘藥可能需暫停）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "occupational-medicine"
+    ],
+    "relatedDiseases": [
+      "asthma",
+      "copd"
+    ]
+  },
+  {
+    "slug": "dxa",
+    "name": "骨密度檢查（DXA）",
+    "englishName": "Dual-energy X-ray absorptiometry",
+    "summary": "以低劑量 X 光測量骨密度，診斷骨質疏鬆、評估骨折風險。",
+    "purpose": [
+      "診斷骨質疏鬆",
+      "評估骨折風險",
+      "監測骨質疏鬆治療效果"
+    ],
+    "whenOrdered": [
+      "65 歲以上女性",
+      "70 歲以上男性",
+      "停經後女性",
+      "長期類固醇使用",
+      "骨折病史"
+    ],
+    "procedure": "躺在檢查台上，DXA 機器掃描腰椎與髖部。約 10–15 分鐘。無痛，輻射劑量極低。",
+    "normalValues": [
+      "T 值 ≥-1.0：正常",
+      "T 值 -1.0 到 -2.5：骨質缺乏（Osteopenia）",
+      "T 值 ≤-2.5：骨質疏鬆（Osteoporosis）"
+    ],
+    "abnormalMeaning": [
+      "T 值 ≤-2.5：骨質疏鬆（需治療）",
+      "T 值 -1.0 到 -2.5：骨質缺乏（需追蹤、補鈣）",
+      "Z 值 < -2.0（年輕人族群）：需評估次發性原因"
+    ],
+    "precautions": [
+      "檢查前不需空腹",
+      "告知懷孕",
+      "去除金屬物品"
+    ],
+    "relatedSpecialties": [
+      "orthopedics",
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "osteoporosis"
+    ]
+  },
+  {
+    "slug": "eeg",
+    "name": "腦電圖（EEG）",
+    "englishName": "Electroencephalography",
+    "summary": "記錄腦部電氣活動，評估癲癇、腦炎、腦病變、睡眠障礙。",
+    "purpose": [
+      "診斷癲癇",
+      "評估腦炎、腦病變",
+      "評估意識障礙",
+      "睡眠障礙評估"
+    ],
+    "whenOrdered": [
+      "抽搐、癲癇",
+      "意識喪失",
+      "懷疑腦炎",
+      "睡眠障礙"
+    ],
+    "procedure": "頭皮黏貼電極，記錄腦電波。約 30–60 分鐘。可能需睡眠剝奪或閃光刺激。",
+    "normalValues": [
+      "腦電波正常，無異常放電"
+    ],
+    "abnormalMeaning": [
+      "異常放電：癲癇",
+      "慢波：腦病變、腦炎、退化性疾病",
+      "週期性放電：特定腦病變",
+      "正常（癲癇病人可能間歇性正常）"
+    ],
+    "precautions": [
+      "檢查前洗頭（勿用髮膠）",
+      "睡眠剝奪 EEG 需配合",
+      "告知用藥史"
+    ],
+    "relatedSpecialties": [
+      "neurology"
+    ],
+    "relatedDiseases": [
+      "epilepsy",
+      "dementia"
+    ]
+  },
+  {
+    "slug": "thyroid-ultrasound",
+    "name": "甲狀腺超音波",
+    "englishName": "Thyroid ultrasound",
+    "summary": "評估甲狀腺結構、結節、腫大的超音波檢查。可區分良性與惡性結節。",
+    "purpose": [
+      "評估甲狀腺結節",
+      "評估甲狀腺腫大",
+      "評估甲狀腺癌",
+      "引導細針穿刺"
+    ],
+    "whenOrdered": [
+      "甲狀腺腫大",
+      "甲狀腺結節",
+      "甲狀腺功能異常",
+      "甲狀腺癌追蹤"
+    ],
+    "procedure": "躺著，醫師以超音波探頭掃描頸部甲狀腺。約 10–15 分鐘。無痛。",
+    "normalValues": [
+      "甲狀腺大小正常、無結節"
+    ],
+    "abnormalMeaning": [
+      "結節：良性（多數）或惡性（需穿刺）",
+      "甲狀腺腫大：甲狀腺炎、甲狀腺亢進",
+      "結節特徵：邊緣、回音、鈣化（評估惡性風險）",
+      "甲狀腺癌：需手術治療"
+    ],
+    "precautions": [
+      "無需空腹",
+      "穿著寬鬆衣物",
+      "檢查前無需特別準備"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery"
+    ],
+    "relatedDiseases": [
+      "hyperthyroidism",
+      "hypothyroidism"
+    ]
+  }
+]
