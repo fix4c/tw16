@@ -1,0 +1,1068 @@
+[
+  {
+    "slug": "fever",
+    "name": "發燒",
+    "englishName": "Fever",
+    "category": "全身性",
+    "summary": "體溫超過 38°C。多為感染引起，是身體對抗病原的自然反應。兒童與成人處置原則不同。",
+    "commonCauses": [
+      "病毒感染（感冒、流感、腸病毒）",
+      "細菌感染（肺炎、泌尿道感染、中耳炎）",
+      "疫苗接種後",
+      "發炎性疾病、腫瘤",
+      "環境過熱（熱衰竭、中暑）"
+    ],
+    "relatedSpecialties": [
+      "family-medicine",
+      "internal-medicine",
+      "pediatrics"
+    ],
+    "relatedDiseases": [
+      "common-cold",
+      "influenza",
+      "pneumonia",
+      "covid-19"
+    ],
+    "whenToSeeDoctor": [
+      "發燒超過 3 天",
+      "高燒（>39°C）伴隨不適",
+      "免疫力低下者發燒",
+      "持續發燒不退"
+    ],
+    "redFlags": [
+      "3 個月以下嬰兒發燒",
+      "抽搐、意識改變",
+      "呼吸困難、嘴唇發紫",
+      "頸部僵硬、劇烈頭痛"
+    ]
+  },
+  {
+    "slug": "fatigue",
+    "name": "疲倦",
+    "englishName": "Fatigue",
+    "category": "全身性",
+    "summary": "持續性無力、活動力下降。可能來自睡眠不足、貧血、慢性病、心理因素等。短暫疲倦常見，持續疲倦需評估。",
+    "commonCauses": [
+      "睡眠不足、睡眠品質不佳",
+      "貧血、營養不良",
+      "慢性疾病（糖尿病、肝腎病、甲狀腺低下）",
+      "心理因素（憂鬱、焦慮）",
+      "藥物、酒精"
+    ],
+    "relatedSpecialties": [
+      "family-medicine",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "anemia",
+      "diabetes",
+      "depression",
+      "hypothyroidism"
+    ],
+    "whenToSeeDoctor": [
+      "疲倦超過 2 週",
+      "伴隨體重減輕、發燒",
+      "影響日常生活、工作",
+      "伴隨其他症狀（貧血、水腫）"
+    ],
+    "redFlags": [
+      "極度疲倦伴隨胸痛、呼吸困難",
+      "意識改變、無法醒來",
+      "合併其他嚴重症狀（吐血、黑便）"
+    ]
+  },
+  {
+    "slug": "weight-loss",
+    "name": "體重減輕",
+    "englishName": "Weight loss",
+    "category": "全身性",
+    "summary": "非預期的體重下降（6 個月內減輕超過 5%）。可能為甲狀腺亢進、糖尿病、憂鬱症、癌症等。需評估原因。",
+    "commonCauses": [
+      "飲食改變、營養不良",
+      "甲狀腺亢進、糖尿病",
+      "憂鬱症、焦慮症",
+      "慢性疾病（肝病、腎病、心臟病）",
+      "癌症（特別是胰臟、肺、胃腸）"
+    ],
+    "relatedSpecialties": [
+      "family-medicine",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "hyperthyroidism",
+      "diabetes",
+      "depression",
+      "gastric-cancer",
+      "lung-cancer"
+    ],
+    "whenToSeeDoctor": [
+      "非預期體重減輕 >5%",
+      "伴隨其他症狀（疲倦、發燒、腹痛）",
+      "食慾不振",
+      "吞嚥困難"
+    ],
+    "redFlags": [
+      "快速體重減輕（數週內）",
+      "伴隨黃疸、腹痛、血便",
+      "合併嚴重吞嚥困難"
+    ]
+  },
+  {
+    "slug": "edema",
+    "name": "水腫",
+    "englishName": "Edema",
+    "category": "全身性",
+    "summary": "組織間液體過多，常見於下肢、眼瞼。可能來自心臟、腎臟、肝臟疾病、靜脈回流不良、藥物。",
+    "commonCauses": [
+      "心臟衰竭、腎臟病（蛋白尿）、肝硬化",
+      "靜脈回流不良（久站、懷孕）",
+      "藥物（降血壓藥、類固醇）",
+      "甲狀腺低下",
+      "營養不良"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "dialysis",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "heart-failure",
+      "chronic-kidney-disease",
+      "hypothyroidism"
+    ],
+    "whenToSeeDoctor": [
+      "水腫持續或加重",
+      "伴隨呼吸困難",
+      "單側下肢腫脹",
+      "伴隨體重增加、尿量減少"
+    ],
+    "redFlags": [
+      "呼吸困難（可能肺水腫）",
+      "單側下肢紅腫熱痛（可能深靜脈血栓）",
+      "突然尿量減少、意識改變"
+    ]
+  },
+  {
+    "slug": "headache",
+    "name": "頭痛",
+    "englishName": "Headache",
+    "category": "頭頸",
+    "summary": "常見症狀，可能為張力型頭痛、偏頭痛、叢發性頭痛，或次發性（腦出血、腦膜炎、腫瘤）。",
+    "commonCauses": [
+      "張力型頭痛（壓力、肌肉緊繃）",
+      "偏頭痛",
+      "睡眠不足、脫水",
+      "感冒、發燒",
+      "藥物過度使用"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "migraine",
+      "stroke",
+      "dementia"
+    ],
+    "whenToSeeDoctor": [
+      "頭痛突然劇烈（雷擊性頭痛）",
+      "頭痛型態改變",
+      "伴隨發燒、頸部僵硬",
+      "伴隨肢體無力、言語不清"
+    ],
+    "redFlags": [
+      "突發性劇烈頭痛（雷擊性）",
+      "伴隨神經症狀（肢體無力、言語不清）",
+      "伴隨意識改變、抽搐",
+      "頭部外傷後頭痛"
+    ]
+  },
+  {
+    "slug": "dizziness",
+    "name": "頭暈",
+    "englishName": "Dizziness",
+    "category": "頭頸",
+    "summary": "感覺頭重腳輕、旋轉、失衡。可能為姿勢性低血壓、貧血、內耳問題、腦部疾病。",
+    "commonCauses": [
+      "姿勢性低血壓（站起時頭暈）",
+      "貧血",
+      "內耳問題（BPPV、前庭神經炎、梅尼爾氏症）",
+      "心律不整、脫水",
+      "腦部疾病（中風、腦瘤）"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "otolaryngology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "vertigo",
+      "anemia",
+      "arrhythmia",
+      "stroke"
+    ],
+    "whenToSeeDoctor": [
+      "頭暈反覆發作",
+      "伴隨旋轉感、噁心嘔吐",
+      "伴隨聽力減退、耳鳴",
+      "伴隨心悸、貧血"
+    ],
+    "redFlags": [
+      "突發性眩暈伴隨神經症狀（肢體無力、言語不清）",
+      "頭暈伴隨胸痛、呼吸困難",
+      "頭暈伴隨意識喪失"
+    ]
+  },
+  {
+    "slug": "tinnitus",
+    "name": "耳鳴",
+    "englishName": "Tinnitus",
+    "category": "頭頸",
+    "summary": "無外界聲音時聽到聲響（嗡嗡、嘶嘶、鈴聲）。多為主觀性。與聽力損失、噪音暴露、藥物、壓力相關。",
+    "commonCauses": [
+      "聽力損失（老化、噪音暴露）",
+      "耳垢栓塞",
+      "藥物（阿斯匹靈、部分抗生素、利尿劑）",
+      "梅尼爾氏症",
+      "壓力、咖啡因、酒精"
+    ],
+    "relatedSpecialties": [
+      "otolaryngology",
+      "neurology"
+    ],
+    "relatedDiseases": [
+      "tinnitus",
+      "vertigo"
+    ],
+    "whenToSeeDoctor": [
+      "單側耳鳴合併聽力減退",
+      "耳鳴持續或加劇",
+      "伴隨眩暈、頭痛",
+      "影響睡眠、生活品質"
+    ],
+    "redFlags": [
+      "單側耳鳴合併聽力突然減退（需排除聽神經瘤）",
+      "耳鳴突然加劇",
+      "伴隨劇烈頭痛、眩暈"
+    ]
+  },
+  {
+    "slug": "sore-throat",
+    "name": "喉嚨痛",
+    "englishName": "Sore throat",
+    "category": "頭頸",
+    "summary": "喉嚨疼痛、吞嚥痛。多為病毒感染（感冒）引起，少數為細菌感染（鏈球菌）。",
+    "commonCauses": [
+      "病毒感染（感冒、流感、COVID-19）",
+      "細菌感染（鏈球菌咽喉炎）",
+      "胃食道逆流",
+      "乾燥、過度使用聲帶",
+      "過敏"
+    ],
+    "relatedSpecialties": [
+      "otolaryngology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "common-cold",
+      "influenza",
+      "gerd"
+    ],
+    "whenToSeeDoctor": [
+      "喉嚨痛超過 1 週未改善",
+      "吞嚥困難、呼吸困難",
+      "高燒、頸部淋巴結腫大",
+      "反覆發作"
+    ],
+    "redFlags": [
+      "呼吸困難（可能呼吸道阻塞）",
+      "吞嚥困難、無法進食",
+      "高燒不退、頸部腫脹"
+    ]
+  },
+  {
+    "slug": "neck-mass",
+    "name": "頸部腫塊",
+    "englishName": "Neck mass",
+    "category": "頭頸",
+    "summary": "頸部出現腫塊或腫大。可能為淋巴結腫大、甲狀腺結節、唾液腺腫大、頸部囊腫、腫瘤。",
+    "commonCauses": [
+      "淋巴結腫大（感染、發炎）",
+      "甲狀腺結節、甲狀腺腫大",
+      "唾液腺疾病",
+      "頸部囊腫",
+      "惡性腫瘤（淋巴瘤、轉移癌）"
+    ],
+    "relatedSpecialties": [
+      "otolaryngology",
+      "surgery",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "hyperthyroidism",
+      "hypothyroidism"
+    ],
+    "whenToSeeDoctor": [
+      "腫塊持續超過 2 週",
+      "腫塊快速長大",
+      "伴隨聲音沙啞、吞嚥困難",
+      "伴隨發燒、體重減輕"
+    ],
+    "redFlags": [
+      "腫塊快速長大",
+      "伴隨呼吸困難、吞嚥困難",
+      "伴隨聲音沙啞持續超過 2 週"
+    ]
+  },
+  {
+    "slug": "chest-pain",
+    "name": "胸痛",
+    "englishName": "Chest pain",
+    "category": "胸腔",
+    "summary": "胸部疼痛或不適。可能為心臟問題（心肌梗塞、心絞痛）、胃食道逆流、肌肉骨骼、焦慮等。心臟問題需緊急處理。",
+    "commonCauses": [
+      "心臟（心絞痛、心肌梗塞）",
+      "胃食道逆流",
+      "肌肉骨骼（胸壁疼痛）",
+      "焦慮、恐慌發作",
+      "肺栓塞、主動脈剝離（少見但嚴重）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "coronary-artery-disease",
+      "gerd",
+      "anxiety-disorder"
+    ],
+    "whenToSeeDoctor": [
+      "胸痛持續或反覆發作",
+      "胸痛伴隨呼吸困難",
+      "胸痛輻射到手臂、下巴、背部",
+      "運動時胸痛"
+    ],
+    "redFlags": [
+      "胸痛持續超過 20 分鐘且休息無效",
+      "胸痛伴隨冒冷汗、噁心、呼吸困難",
+      "突發性劇烈胸痛（主動脈剝離可能）"
+    ]
+  },
+  {
+    "slug": "dyspnea",
+    "name": "呼吸困難",
+    "englishName": "Dyspnea",
+    "category": "胸腔",
+    "summary": "感覺呼吸不順、空氣不足。可能為心臟、肺部疾病、貧血、焦慮等。突發性呼吸困難需立即就醫。",
+    "commonCauses": [
+      "心臟（心臟衰竭、心肌梗塞）",
+      "肺部（氣喘、COPD、肺炎、肺栓塞）",
+      "貧血",
+      "焦慮、恐慌",
+      "肥胖、缺乏運動"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "heart-failure",
+      "asthma",
+      "copd",
+      "pneumonia",
+      "anemia"
+    ],
+    "whenToSeeDoctor": [
+      "呼吸困難持續或加重",
+      "伴隨胸痛、咳嗽",
+      "伴隨下肢水腫",
+      "夜間呼吸困難"
+    ],
+    "redFlags": [
+      "突發性嚴重呼吸困難",
+      "嘴唇發紫、無法說話",
+      "伴隨胸痛、咳血",
+      "伴隨意識改變"
+    ]
+  },
+  {
+    "slug": "cough",
+    "name": "咳嗽",
+    "englishName": "Cough",
+    "category": "胸腔",
+    "summary": "呼吸道受刺激的自然反應。急性（<3 週）多為感染，慢性（>3 週）需評估原因（氣喘、COPD、胃食道逆流、藥物）。",
+    "commonCauses": [
+      "病毒感染（感冒、流感）",
+      "過敏性鼻炎、氣喘",
+      "胃食道逆流",
+      "藥物（ACEI 降血壓藥）",
+      "抽菸、空氣污染"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "otolaryngology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "common-cold",
+      "asthma",
+      "gerd",
+      "copd",
+      "pneumonia"
+    ],
+    "whenToSeeDoctor": [
+      "咳嗽超過 3 週",
+      "伴隨咳血、體重減輕",
+      "伴隨呼吸困難、胸痛",
+      "夜間咳嗽影響睡眠"
+    ],
+    "redFlags": [
+      "咳血",
+      "呼吸困難加劇",
+      "伴隨高燒、胸痛",
+      "咳嗽突然嚴重發作"
+    ]
+  },
+  {
+    "slug": "wheezing",
+    "name": "喘鳴",
+    "englishName": "Wheezing",
+    "category": "胸腔",
+    "summary": "呼吸時發出咻咻聲，表示氣道狹窄。常見於氣喘、COPD、過敏、異物吸入。",
+    "commonCauses": [
+      "氣喘",
+      "COPD",
+      "過敏反應",
+      "異物吸入",
+      "心臟衰竭（心因性氣喘）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "pediatrics",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "asthma",
+      "copd",
+      "heart-failure"
+    ],
+    "whenToSeeDoctor": [
+      "喘鳴反覆發作",
+      "伴隨呼吸困難",
+      "伴隨咳嗽、胸悶",
+      "夜間加重"
+    ],
+    "redFlags": [
+      "呼吸困難加劇、說話困難",
+      "嘴唇發紫",
+      "緩解型藥物無效",
+      "伴隨意識改變"
+    ]
+  },
+  {
+    "slug": "hemoptysis",
+    "name": "咳血",
+    "englishName": "Hemoptysis",
+    "category": "胸腔",
+    "summary": "咳嗽時咳出血液。可能來自呼吸道（肺結核、肺癌、支氣管擴張）或口腔、鼻腔出血。",
+    "commonCauses": [
+      "呼吸道感染（肺炎、肺結核）",
+      "肺癌",
+      "支氣管擴張症",
+      "肺栓塞",
+      "口腔、鼻腔出血（鼻咽癌、牙齦出血）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "otolaryngology"
+    ],
+    "relatedDiseases": [
+      "lung-cancer",
+      "tuberculosis",
+      "pneumonia",
+      "bronchiectasis"
+    ],
+    "whenToSeeDoctor": [
+      "咳血任何情況都應就醫",
+      "咳血伴隨體重減輕、疲倦",
+      "反覆咳血",
+      "咳血量增加"
+    ],
+    "redFlags": [
+      "大量咳血（>100 mL/次）",
+      "呼吸困難",
+      "伴隨胸痛、意識改變",
+      "咳血合併休克"
+    ]
+  },
+  {
+    "slug": "abdominal-pain",
+    "name": "腹痛",
+    "englishName": "Abdominal pain",
+    "category": "腹部",
+    "summary": "腹部疼痛或不適。可能為腸胃問題（胃炎、腸胃炎、便秘）、泌尿問題（結石、感染）、婦科問題、外科急症（盲腸炎）。",
+    "commonCauses": [
+      "腸胃炎（病毒、細菌）",
+      "胃食道逆流、消化性潰瘍",
+      "便秘、腸躁症",
+      "泌尿系統（結石、感染）",
+      "婦科（經痛、骨盆腔發炎）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "gerd",
+      "peptic-ulcer",
+      "irritable-bowel-syndrome",
+      "constipation",
+      "kidney-stones"
+    ],
+    "whenToSeeDoctor": [
+      "腹痛持續或加劇",
+      "伴隨發燒、嘔吐",
+      "伴隨血便、黑便",
+      "腹痛位置轉移"
+    ],
+    "redFlags": [
+      "劇烈腹痛、腹部僵硬",
+      "伴隨高燒、寒顫",
+      "吐血、黑便",
+      "腹痛合併休克（血壓低）"
+    ]
+  },
+  {
+    "slug": "bloating",
+    "name": "腹脹",
+    "englishName": "Bloating",
+    "category": "腹部",
+    "summary": "腹部脹滿感，常與腸胃氣體、便秘、腸躁症相關。少數為腹水、腫瘤、腸阻塞。",
+    "commonCauses": [
+      "腸胃氣體（飲食、吞氣）",
+      "便秘",
+      "腸躁症",
+      "乳糖不耐症、FODMAP 敏感",
+      "腹水（肝病、心臟衰竭、腎病）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "constipation",
+      "irritable-bowel-syndrome",
+      "gerd"
+    ],
+    "whenToSeeDoctor": [
+      "腹脹持續或加重",
+      "伴隨體重減輕",
+      "伴隨腹痛、便秘",
+      "伴隨下肢水腫"
+    ],
+    "redFlags": [
+      "腹脹合併劇烈腹痛、嘔吐",
+      "腹脹合併無法排氣、排便",
+      "腹脹合併呼吸困難（大量腹水）"
+    ]
+  },
+  {
+    "slug": "nausea-vomiting",
+    "name": "噁心嘔吐",
+    "englishName": "Nausea and vomiting",
+    "category": "腹部",
+    "summary": "噁心感與嘔吐。可能為腸胃炎、食物中毒、懷孕、藥物、腦部問題。持續嘔吐需評估原因。",
+    "commonCauses": [
+      "腸胃炎（病毒、細菌）",
+      "食物中毒",
+      "懷孕",
+      "藥物副作用",
+      "腦部問題（偏頭痛、腦壓升高）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "common-cold",
+      "influenza",
+      "migraine",
+      "gallstones"
+    ],
+    "whenToSeeDoctor": [
+      "嘔吐持續超過 24 小時",
+      "無法進食、飲水",
+      "伴隨腹痛、發燒",
+      "伴隨頭痛、意識改變"
+    ],
+    "redFlags": [
+      "嘔吐物帶血或咖啡色",
+      "伴隨劇烈腹痛、腹部僵硬",
+      "伴隨意識改變、抽搐",
+      "嚴重脫水（尿少、皮膚乾）"
+    ]
+  },
+  {
+    "slug": "diarrhea",
+    "name": "腹瀉",
+    "englishName": "Diarrhea",
+    "category": "腹部",
+    "summary": "排便次數增加或糞便稀軟。多為急性（感染、食物中毒），少數為慢性（腸躁症、發炎性腸道疾病）。",
+    "commonCauses": [
+      "病毒感染（諾羅、輪狀病毒）",
+      "細菌感染（食物中毒）",
+      "藥物（抗生素）",
+      "腸躁症",
+      "乳糖不耐症、飲食"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "irritable-bowel-syndrome",
+      "diarrhea"
+    ],
+    "whenToSeeDoctor": [
+      "腹瀉超過 3 天未改善",
+      "伴隨血便、高燒",
+      "伴隨嚴重脫水",
+      "慢性腹瀉（>4 週）"
+    ],
+    "redFlags": [
+      "嚴重脫水（尿少、意識改變、皮膚乾燥）",
+      "血便、高燒不退",
+      "腹瀉合併劇烈腹痛",
+      "長者、幼兒、慢性病患者腹瀉"
+    ]
+  },
+  {
+    "slug": "constipation",
+    "name": "便祕",
+    "englishName": "Constipation",
+    "category": "腹部",
+    "summary": "排便頻率減少或排便困難。定義依個人習慣而異，一般每週少於 3 次。",
+    "commonCauses": [
+      "纖維不足、水分不足",
+      "缺乏運動",
+      "藥物（止痛藥、降血壓藥、抗憂鬱藥）",
+      "腸道功能（老年人蠕動變慢）",
+      "甲狀腺低下、糖尿病"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "constipation",
+      "hypothyroidism",
+      "diabetes"
+    ],
+    "whenToSeeDoctor": [
+      "便祕持續或加重",
+      "伴隨血便、體重減輕",
+      "排便習慣突然改變",
+      "伴隨腹痛、嘔吐"
+    ],
+    "redFlags": [
+      "血便、黑便",
+      "體重減輕",
+      "排便習慣突然改變（特別是長者）",
+      "劇烈腹痛、嘔吐"
+    ]
+  },
+  {
+    "slug": "limb-weakness",
+    "name": "肢體無力",
+    "englishName": "Limb weakness",
+    "category": "神經",
+    "summary": "手腳無力、力量減弱。可能為神經問題（中風、周邊神經病變）、肌肉疾病、電解質異常、心理因素。",
+    "commonCauses": [
+      "腦中風（突發性單側無力）",
+      "周邊神經病變（糖尿病、椎間盤壓迫）",
+      "肌肉疾病（肌無力症）",
+      "電解質異常（低血鉀、低血鎂）",
+      "心理因素（焦慮、轉化症）"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "orthopedics",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "stroke",
+      "herniated-disc",
+      "sciatica",
+      "epilepsy"
+    ],
+    "whenToSeeDoctor": [
+      "無力持續或加重",
+      "伴隨麻木、刺痛",
+      "伴隨言語不清、臉部不對稱",
+      "反覆發作"
+    ],
+    "redFlags": [
+      "突發性單側肢體無力（中風警訊）",
+      "伴隨言語不清、臉歪",
+      "呼吸困難（可能呼吸肌無力）",
+      "迅速惡化的無力"
+    ]
+  },
+  {
+    "slug": "numbness",
+    "name": "麻木",
+    "englishName": "Numbness",
+    "category": "神經",
+    "summary": "感覺減退、刺痛、針刺感。可能為神經壓迫、周邊神經病變、循環不良、心理因素。",
+    "commonCauses": [
+      "神經壓迫（椎間盤突出、腕隧道症候群）",
+      "周邊神經病變（糖尿病、缺乏 B12）",
+      "循環不良（雷諾氏症、周邊動脈疾病）",
+      "姿勢壓迫（暫時性）",
+      "焦慮、過度換氣"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "orthopedics",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "herniated-disc",
+      "diabetes",
+      "sciatica"
+    ],
+    "whenToSeeDoctor": [
+      "麻木持續或加重",
+      "伴隨無力",
+      "影響日常生活",
+      "範圍擴大"
+    ],
+    "redFlags": [
+      "突發性麻木伴隨無力（中風警訊）",
+      "麻木伴隨癱瘓",
+      "麻木合併大小便失禁（馬尾症候群）"
+    ]
+  },
+  {
+    "slug": "cramp",
+    "name": "抽筋",
+    "englishName": "Muscle cramp",
+    "category": "神經",
+    "summary": "肌肉不自主收縮，常見於小腿。可能為電解質失衡、脫水、過度使用、藥物、神經疾病。",
+    "commonCauses": [
+      "電解質不平衡（鉀、鈣、鎂）",
+      "脫水、過度運動",
+      "藥物（利尿劑、statin）",
+      "血液循環不良",
+      "神經疾病（周邊神經病變）"
+    ],
+    "relatedSpecialties": [
+      "family-medicine",
+      "neurology",
+      "rehabilitation"
+    ],
+    "relatedDiseases": [
+      "diabetes",
+      "chronic-kidney-disease",
+      "peripheral-artery-disease"
+    ],
+    "whenToSeeDoctor": [
+      "抽筋頻繁發作",
+      "伴隨麻木、無力",
+      "影響睡眠、生活",
+      "抽筋持續不緩解"
+    ],
+    "redFlags": [
+      "抽筋伴隨肌肉無力、麻木",
+      "抽筋伴隨尿量減少（可能腎衰竭）",
+      "抽筋合併意識改變"
+    ]
+  },
+  {
+    "slug": "altered-consciousness",
+    "name": "意識改變",
+    "englishName": "Altered consciousness",
+    "category": "神經",
+    "summary": "意識混亂、嗜睡、昏迷。可能為腦部問題（中風、腦炎、腦出血）、代謝異常（低血糖、電解質）、藥物、感染。需緊急處理。",
+    "commonCauses": [
+      "低血糖、電解質異常",
+      "腦中風、腦出血",
+      "感染（腦膜炎、敗血症）",
+      "藥物、酒精、毒物",
+      "肝昏迷、尿毒症"
+    ],
+    "relatedSpecialties": [
+      "neurology",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "stroke",
+      "diabetes",
+      "epilepsy",
+      "dementia"
+    ],
+    "whenToSeeDoctor": [
+      "任何意識改變都應立即就醫",
+      "嗜睡、無法叫醒",
+      "混亂、言語不清",
+      "突發性行為改變"
+    ],
+    "redFlags": [
+      "意識喪失、昏迷",
+      "伴隨抽搐",
+      "伴隨呼吸困難、嘴唇發紫",
+      "伴隨劇烈頭痛、頸部僵硬"
+    ]
+  },
+  {
+    "slug": "rash",
+    "name": "皮膚紅疹",
+    "englishName": "Skin rash",
+    "category": "皮膚",
+    "summary": "皮膚出現紅斑、丘疹、水泡等。可能為過敏、感染、藥物反應、自體免疫疾病。",
+    "commonCauses": [
+      "過敏（食物、藥物、接觸）",
+      "病毒感染（麻疹、水痘、腸病毒）",
+      "細菌感染（蜂窩性組織炎、猩紅熱）",
+      "藥物疹",
+      "自體免疫（乾癬、紅斑性狼瘡）"
+    ],
+    "relatedSpecialties": [
+      "dermatology",
+      "family-medicine",
+      "pediatrics"
+    ],
+    "relatedDiseases": [
+      "urticaria",
+      "atopic-dermatitis",
+      "psoriasis",
+      "chickenpox"
+    ],
+    "whenToSeeDoctor": [
+      "紅疹持續或擴大",
+      "伴隨發燒",
+      "伴隨水泡、膿疱",
+      "伴隨關節痛、全身不適"
+    ],
+    "redFlags": [
+      "紅疹伴隨呼吸困難、喉嚨腫（過敏性休克）",
+      "紅疹快速擴散伴隨高燒",
+      "紅疹伴隨黏膜潰瘍（史蒂芬強森症候群）"
+    ]
+  },
+  {
+    "slug": "pruritus",
+    "name": "皮膚搔癢",
+    "englishName": "Pruritus",
+    "category": "皮膚",
+    "summary": "皮膚癢，可能為皮膚乾燥、過敏、肝腎疾病、藥物、心理因素。慢性搔癢需評估原因。",
+    "commonCauses": [
+      "皮膚乾燥（冬季癢）",
+      "過敏（異位性皮膚炎、蕁麻疹）",
+      "肝病（膽汁淤積）、腎病（尿毒症）",
+      "藥物（部分降血壓藥、抗生素）",
+      "心理因素（壓力、焦慮）"
+    ],
+    "relatedSpecialties": [
+      "dermatology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "atopic-dermatitis",
+      "urticaria",
+      "psoriasis",
+      "chronic-kidney-disease"
+    ],
+    "whenToSeeDoctor": [
+      "搔癢持續超過 2 週",
+      "伴隨皮疹、黃疸",
+      "影響睡眠、生活",
+      "伴隨體重減輕"
+    ],
+    "redFlags": [
+      "搔癢伴隨黃疸、體重減輕",
+      "搔癢伴隨全身皮疹、發燒",
+      "搔癢影響睡眠嚴重"
+    ]
+  },
+  {
+    "slug": "jaundice",
+    "name": "黃疸",
+    "englishName": "Jaundice",
+    "category": "皮膚",
+    "summary": "皮膚、眼白變黃，表示膽紅素過高。可能為肝病、膽道阻塞、溶血。需評估原因。",
+    "commonCauses": [
+      "肝炎（B 肝、C 肝、酒精性）",
+      "膽道阻塞（膽結石、胰臟癌）",
+      "肝硬化",
+      "溶血性貧血",
+      "新生兒黃疸（生理性、母乳性、病理性）"
+    ],
+    "relatedSpecialties": [
+      "internal-medicine",
+      "surgery",
+      "pediatrics"
+    ],
+    "relatedDiseases": [
+      "hepatitis-b",
+      "hepatitis-c",
+      "alcoholic-hepatitis",
+      "gallstones",
+      "pancreatitis"
+    ],
+    "whenToSeeDoctor": [
+      "黃疸任何情況都應就醫",
+      "伴隨腹痛、發燒",
+      "伴隨體重減輕",
+      "伴隨小便深色、大便變淺"
+    ],
+    "redFlags": [
+      "黃疸快速加重",
+      "伴隨意識改變（肝昏迷）",
+      "伴隨吐血、黑便",
+      "伴隨高燒、寒顫（膽管炎）"
+    ]
+  },
+  {
+    "slug": "frequency",
+    "name": "頻尿",
+    "englishName": "Urinary frequency",
+    "category": "泌尿生殖",
+    "summary": "排尿次數增加，可能為泌尿道感染、膀胱過動、攝護腺肥大、糖尿病、心理因素。",
+    "commonCauses": [
+      "泌尿道感染",
+      "膀胱過動症",
+      "攝護腺肥大（男性）",
+      "糖尿病",
+      "利尿劑、咖啡因、酒精"
+    ],
+    "relatedSpecialties": [
+      "urology",
+      "family-medicine",
+      "obstetrics-gynecology"
+    ],
+    "relatedDiseases": [
+      "urinary-tract-infection",
+      "cystitis",
+      "benign-prostatic-hyperplasia",
+      "diabetes"
+    ],
+    "whenToSeeDoctor": [
+      "頻尿影響生活、睡眠",
+      "伴隨排尿疼痛",
+      "伴隨血尿",
+      "伴隨發燒、腰痛"
+    ],
+    "redFlags": [
+      "頻尿伴隨發燒、腰痛（可能腎盂腎炎）",
+      "頻尿伴隨無法排尿（尿滯留）",
+      "頻尿伴隨血尿嚴重"
+    ]
+  },
+  {
+    "slug": "hematuria",
+    "name": "血尿",
+    "englishName": "Hematuria",
+    "category": "泌尿生殖",
+    "summary": "尿液中有血液（肉眼或顯微）。可能為泌尿道感染、結石、腫瘤、腎臟疾病。",
+    "commonCauses": [
+      "泌尿道感染",
+      "泌尿道結石",
+      "泌尿道腫瘤（膀胱癌、腎癌）",
+      "腎絲球腎炎",
+      "外傷、劇烈運動"
+    ],
+    "relatedSpecialties": [
+      "urology",
+      "internal-medicine"
+    ],
+    "relatedDiseases": [
+      "urinary-tract-infection",
+      "kidney-stones",
+      "cystitis",
+      "chronic-kidney-disease"
+    ],
+    "whenToSeeDoctor": [
+      "任何血尿都應就醫",
+      "伴隨腰痛、排尿疼痛",
+      "伴隨血塊",
+      "伴隨體重減輕"
+    ],
+    "redFlags": [
+      "大量血尿伴隨血塊、無法排尿",
+      "血尿伴隨腰痛、發燒",
+      "血尿伴隨體重減輕（需排除腫瘤）"
+    ]
+  },
+  {
+    "slug": "anxiety",
+    "name": "焦慮",
+    "englishName": "Anxiety",
+    "category": "情緒行為",
+    "summary": "過度擔憂、緊張、不安。可能為壓力反應或焦慮症。伴隨心悸、出汗、手抖等身體症狀。",
+    "commonCauses": [
+      "壓力（生活、工作、學業）",
+      "焦慮症（廣泛性焦慮、恐慌症、社交焦慮）",
+      "身體疾病（甲狀腺亢進、心律不整）",
+      "咖啡因、酒精、藥物",
+      "憂鬱症"
+    ],
+    "relatedSpecialties": [
+      "psychiatry",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "anxiety-disorder",
+      "depression",
+      "insomnia"
+    ],
+    "whenToSeeDoctor": [
+      "焦慮持續超過 6 個月",
+      "影響日常生活、工作",
+      "伴隨恐慌發作",
+      "伴隨憂鬱、失眠"
+    ],
+    "redFlags": [
+      "焦慮伴隨自殺意念",
+      "焦慮伴隨胸痛、呼吸困難（需排除心臟問題）",
+      "恐慌發作頻繁、無法控制"
+    ]
+  },
+  {
+    "slug": "insomnia",
+    "name": "失眠",
+    "englishName": "Insomnia",
+    "category": "情緒行為",
+    "summary": "難以入睡、維持睡眠困難或早醒。可能為壓力、焦慮、憂鬱、藥物、身體疾病。慢性失眠需評估原因。",
+    "commonCauses": [
+      "壓力、焦慮、憂鬱",
+      "生活型態（作息不規律、睡前使用手機）",
+      "咖啡因、酒精",
+      "身體疾病（疼痛、睡眠呼吸中止症）",
+      "藥物（部分抗憂鬱藥、類固醇）"
+    ],
+    "relatedSpecialties": [
+      "psychiatry",
+      "neurology",
+      "family-medicine"
+    ],
+    "relatedDiseases": [
+      "insomnia",
+      "depression",
+      "anxiety-disorder",
+      "sleep-apnea"
+    ],
+    "whenToSeeDoctor": [
+      "失眠持續超過 1 個月",
+      "影響白天功能",
+      "伴隨情緒低落、焦慮",
+      "長期服用安眠藥"
+    ],
+    "redFlags": [
+      "失眠伴隨自殺意念",
+      "失眠伴隨嚴重情緒低落",
+      "失眠合併白天嗜睡、打呼（可能睡眠呼吸中止症）"
+    ]
+  }
+]
