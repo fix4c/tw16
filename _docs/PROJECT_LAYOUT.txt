@@ -2086,3 +2086,60 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - A 階段完成
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【50】v5.6：B1 科別導覽 19 科完成
+----------------------------------------------------------------
+【新增功能】
+  /specialties                 科別導覽索引頁（19 科）
+  /specialties/[slug]          19 個科別詳情頁
+  data/specialties.json        19 筆資料（12 KB）
+
+【19 科別（對應 clinics 的 DEPT_ORDER）】
+  不分科、家醫科、內科、外科、兒科、婦產科、骨科、泌尿科、
+  耳鼻喉科、眼科、皮膚科、神經科、精神科、復健科、
+  整形外科、職業醫學科、洗腎科（腎臟科）、牙科、中醫一般科
+
+【每科內容結構】
+  1. 概述（summary）
+  2. 這科看什麼（scope[]）
+  3. 常見疾病（commonDiseases[]，連到 /diseases/[slug]）
+  4. 常見檢查（commonExams[]）
+  5. 醫師專長（doctorFocus）
+  6. 📋 什麼時候該看這科（whenToVisit[]，黃色區塊）
+  7. 免責聲明
+
+【SEO 元素】
+  - MedicalWebPage JSON-LD（含 MedicalSpecialty about）
+  - BreadcrumbList JSON-LD（首頁 → 科別導覽 → 科別名）
+  - canonical
+  - og:image（1200×630）+ twitter:*（頁面自身值）
+  - Article 類型 OpenGraph
+
+【檔案數變化】
+  3,013 → 3,033（+20）
+    /specialties 索引頁：+1
+    /specialties/[slug]：+19
+
+【sitemap】
+  sitemap 總 URL：2,933 → 2,953（+20）
+  /specialties 索引：1
+  /specialties/[slug]：19
+  /specialties 相關合計：20
+
+【內部連結關係】
+  - specialties 頁 → /diseases/[slug]（常見疾病）
+  - diseases 頁 → 沒有直接連 specialties（可後續加）
+  - specialties 頁 ↔ clinics（可後續加「查這科的診所」連結）
+
+【踩坑記錄】
+  app/specialties/page.tsx 的 Header import 用 ../components/Header
+  （一層，正確）；app/specialties/[slug]/page.tsx 用 ../../components/Header
+  （兩層，正確）。上次 app/diseases/page.tsx 的錯誤路徑問題沒有重演。
+
+變更記錄 v5.6 (2026-12-28)
+  - B1 科別導覽 19 科完成
+  - 檔案數 3,013 → 3,033
+  - sitemap 加入 20 個科別 URL
+
+----------------------------------------------------------------
