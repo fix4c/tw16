@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import rawData from "@/data/clinics.json";
 import rawDiseases from "@/data/diseases.json";
+import rawSpecialties from "@/data/specialties.json";
 import {
   type Clinic,
   extractDepartments,
@@ -169,5 +170,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls]
+  // 科別導覽
+  const specialties = rawSpecialties as { slug: string }[];
+  const specialtyUrls: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/specialties`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...specialties.map((s) => ({
+      url: `${baseUrl}/specialties/${s.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+  ];
+
+return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls]
 }
