@@ -4,6 +4,7 @@ import rawDiseases from "@/data/diseases.json";
 import rawSpecialties from "@/data/specialties.json";
 import rawExams from "@/data/exams.json";
 import rawSymptomGuide from "@/data/symptom-guide.json";
+import rawCounties from "@/data/counties.json";
 import {
   type Clinic,
   extractDepartments,
@@ -223,5 +224,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls, ...symptomGuideUrls]
+  // 縣市醫療資源報告
+  const counties = rawCounties as { slug: string }[];
+  const countyUrls: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/counties`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...counties.map((c) => ({
+      url: `${baseUrl}/counties/${c.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+  ];
+
+return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls, ...symptomGuideUrls, ...countyUrls]
 }
