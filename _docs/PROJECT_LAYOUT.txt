@@ -2342,4 +2342,120 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - sitemap 加入 23 個縣市 URL
   - B 階段（相關內容擴充）全部結案
 
+
+----------------------------------------------------------------
+【54】v5.10：category 頁「相關類別」區塊（C3 完成）
+----------------------------------------------------------------
+【新增功能】
+  app/institutions/[category]/page.tsx 在縣市卡片區塊之後、
+  </section> 之前，插入「🔗 相關類別」區塊，13 個 category 頁
+  互相連結。
+
+【設計：獨立 CATEGORY_RELATED Map】
+  lib/institutions/categories.ts 末尾新增：
+    export const CATEGORY_RELATED: Record<string, string[]> = { ... }
+  13 個條目，例如：
+    "pharmacy": ["health-center", "medical-device", "smoking-cessation"]
+    "long-term-care": ["home-nursing", "nursing-home", "postpartum-care"]
+
+  為什麼不用 CATEGORIES 每筆加 related 欄位？
+  ・保留現有 13 筆單行格式可讀性（每行不超過 120 字元）
+  ・與 CATEGORY_RELATED 分離，未來改相關性邏輯不動主資料
+  CategoryMeta 型別仍加 related?: string[]（預留彈性，未來可改用）。
+
+【page.tsx 變更】
+  1. import 加 CATEGORY_RELATED
+  2. import type 加 CategoryMeta（型別守衛 (c): c is CategoryMeta 需要）
+  3. JSX 插入相關類別區塊：
+     {(() => {
+       const relatedSlugs = CATEGORY_RELATED[category] || [];
+       const related = relatedSlugs
+         .map((s) => CATEGORY_MAP.get(s))
+         .filter((c): c is CategoryMeta => !!c);
+       if (related.length === 0) return null;
+       return ( /* grid 卡片，每張顯示 icon + shortLabel + 筆數 */ );
+     })()}
+
+【驗證】
+  ・本地 build：13/13 category 頁含「相關類別」
+  ・檔案總數：3,113（不變，純 HTML 內容變化）
+  ・各 category 頁 +4–7 KB（含 2–3 個相關類別連結 + RSC payload）
+  ・線上 3 頁抽查（pharmacy / long-term-care / blood-donation）全 200
+
+【踩坑記錄】
+  1. categories.ts 是 CRLF，第一版腳本用 \n 模板字串比對失敗
+     → content.includes(oldType) 返回 false，步驟 1 中止。
+     修正：先 content.replace(/\r\n/g, '\n') 正規化再比對，
+     型別區塊用 indexOf 錨點 + replace(/\n\};\n$/...)。
+     （同 §v4.6、§v5.1 家族陷阱）
+  2. 型別守衛 (c): c is CategoryMeta 需要 import type CategoryMeta；
+     只用值 import { CATEGORY_MAP } 不夠，tsc 會報
+     「Cannot find name 'CategoryMeta'」。
+     修正：補 import type { CategoryMeta } from "@/lib/institutions/categories";
+  3. 部署時序：push 後立刻驗證會看到舊版（關於=false），需等
+     Cloudflare build+deploy 完成（約 5–10 分鐘）再驗證。
+     （同 §v4.9 教訓）
+
+【commit】
+  0ef8ae5  feat(seo): add related categories block on category pages
+           with internal links
+
+變更記錄 v5.10 (2026-12-29)
+  - C3 完成：category 頁「相關類別」區塊
+  - 檔案數 3,113 不變
+  - sitemap 不變（相關類別為頁內連結，不影響 sitemap）
+
+----------------------------------------------------------------
+【55】v5.11：C1 category 頁說明文字豐富度
+----------------------------------------------------------------
+【新增功能】
+  app/institutions/[category]/page.tsx 在筆數統計 + partial 提示
+  之後、list.length === 0 ? 之前，插入「📖 關於{meta.label}」
+  說明區塊，13 個 category 頁各一段 142–163 字的長說明。
+
+【設計：獨立 CATEGORY_INTRO Map】
+  lib/institutions/categories.ts 末尾新增：
+    export const CATEGORY_INTRO: Record<string, string> = { ... }
+  13 個條目，每段 142–163 字，全部落在 100–200 範圍。
+  不寫死機構數量（改用動態插值），避免資料更新後文字過時。
+
+  為什麼直接顯示而非 <details> 收合？
+  ・C1 目的是 SEO 內容豐富度，Google 雖索引 <details> 內文字，
+     但使用者預設看不到，內容豐富體感降低
+  ・142–163 字不算長，直接顯示扮演「導言」角色，不打斷導航
+  ・樣式用 bg-teal-50/60 與縣市導航的白卡區分，視覺不混淆
+
+【page.tsx 變更】
+  1. import 加 CATEGORY_INTRO
+  2. JSX 插入說明區塊：
+     {CATEGORY_INTRO[category] && (
+       <div className="mb-8 bg-teal-50/60 border border-teal-100 rounded-2xl p-6">
+         <p className="text-xs font-bold text-teal-700 mb-2">📖 關於{meta.label}</p>
+         <p className="text-sm text-slate-700 leading-relaxed">{CATEGORY_INTRO[category]}</p>
+       </div>
+     )}
+
+【驗證】
+  ・本地 build：13/13 category 頁含「📖 關於」說明區塊
+  ・說明區塊位置正確：在「📍 依縣市瀏覽」之前
+  ・檔案總數：3,113（不變）
+  ・各 category 頁 +1,990~+2,076 bytes（約 2 KB）
+  ・線上 3 頁抽查（pharmacy / nursery / medical-device）：
+    關於=true、相關類別=true（兩區塊共存）、全 200
+
+【踩坑記錄】
+  1. nursery 段初稿誤打簡體「婴幼儿」（應為「幼兒」），
+     修正為「零至二歲幼兒的托育照顧服務」。
+     簡體字檢查清單含「幼」（繁簡同形）屬假陽性，可忽略。
+  2. 部署時序：push 後立刻驗證看到 關於=false，
+     等幾分鐘後重跑即 關於=true。（同 §v4.9 教訓）
+
+【commit】
+  85ce602  feat(seo): add category intro paragraph on category pages (C1)
+
+變更記錄 v5.11 (2026-12-29)
+  - C1 完成：category 頁說明文字豐富度（13 段 142–163 字）
+  - 檔案數 3,113 不變
+  - C 系列全部結案（C1 說明、C3 相關類別、C4 醫材頁瘦身、C5 縣市摘要）
+
 ----------------------------------------------------------------
