@@ -5,6 +5,7 @@ export type CategoryMeta = {
   icon: string;
   description: string;
   source: string;
+  related?: string[];
 };
 
 export const CATEGORIES: CategoryMeta[] = [
@@ -24,3 +25,20 @@ export const CATEGORIES: CategoryMeta[] = [
 ];
 
 export const CATEGORY_MAP = new Map(CATEGORIES.map((c) => [c.slug, c]));
+
+// 相關類別對照表（供 /institutions/[category] 頁顯示「相關類別」區塊）
+export const CATEGORY_RELATED: Record<string, string[]> = {
+  "health-center": ["pharmacy", "medical-lab", "smoking-cessation"],
+  "pharmacy": ["health-center", "medical-device", "smoking-cessation"],
+  "long-term-care": ["home-nursing", "nursing-home", "postpartum-care"],
+  "animal-hospital": ["health-center", "medical-lab"],
+  "nursing-home": ["long-term-care", "home-nursing", "postpartum-care"],
+  "postpartum-care": ["nursery", "long-term-care", "nursing-home"],
+  "nursery": ["postpartum-care", "health-center"],
+  "blood-donation": ["health-center", "medical-lab"],
+  "smoking-cessation": ["health-center", "pharmacy", "medical-device"],
+  "medical-device": ["pharmacy", "health-center", "medical-lab"],
+  "home-nursing": ["long-term-care", "nursing-home"],
+  "medical-lab": ["health-center", "pharmacy"],
+  "mental-rehab": ["long-term-care", "home-nursing"],
+};

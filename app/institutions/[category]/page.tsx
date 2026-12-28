@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Header } from "../../components/Header";
-import { CATEGORIES, CATEGORY_MAP } from "@/lib/institutions/categories";
+import { CATEGORIES, CATEGORY_MAP, CATEGORY_RELATED } from "@/lib/institutions/categories";
+import type { CategoryMeta } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
 import { districtCounts, shouldHaveDistrictPage } from "@/lib/institutions/districts";
@@ -219,7 +220,40 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
             )}
           </div>
         )}
-      </section>
+      
+        {/* 相關類別 */}
+        {(() => {
+          const relatedSlugs = CATEGORY_RELATED[category] || [];
+          const related = relatedSlugs
+            .map((s) => CATEGORY_MAP.get(s))
+            .filter((c): c is CategoryMeta => !!c);
+          if (related.length === 0) return null;
+          return (
+            <div className="mt-8 bg-white rounded-2xl p-6 border border-slate-100 shadow-sm">
+              <p className="text-sm font-bold text-slate-500 mb-3">🔗 相關類別</p>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+                {related.map((rc) => {
+                  const rcList = loadCategory(rc.slug);
+                  return (
+                    <Link
+                      key={rc.slug}
+                      href={`/institutions/${rc.slug}`}
+                      className="block p-3 bg-slate-50 border border-slate-200 rounded-xl hover:border-teal-400 transition-colors group"
+                    >
+                      <span className="block font-bold text-slate-900 group-hover:text-teal-700">
+                        {rc.icon} {rc.shortLabel}
+                      </span>
+                      <span className="block text-xs text-slate-500 mt-1">
+                        共 {rcList.length.toLocaleString("zh-TW")} 筆
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })()}
+</section>
     </main>
   );
 }
