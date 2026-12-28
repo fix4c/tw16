@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Header } from "../../components/Header";
-import { CATEGORIES, CATEGORY_MAP, CATEGORY_RELATED } from "@/lib/institutions/categories";
+import { CATEGORIES, CATEGORY_MAP, CATEGORY_RELATED, CATEGORY_INTRO } from "@/lib/institutions/categories";
 import type { CategoryMeta } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory, filterByCity } from "@/lib/institutions/loader";
@@ -115,6 +115,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
             </p>
           )}
         </div>
+
+        {CATEGORY_INTRO[category] && (
+          <div className="mb-8 bg-teal-50/60 border border-teal-100 rounded-2xl p-6">
+            <p className="text-xs font-bold text-teal-700 mb-2">📖 關於{meta.label}</p>
+            <p className="text-sm text-slate-700 leading-relaxed">{CATEGORY_INTRO[category]}</p>
+          </div>
+        )}
 
         {list.length === 0 ? (
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-800">
