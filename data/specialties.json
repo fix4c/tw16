@@ -1,0 +1,628 @@
+[
+  {
+    "slug": "general",
+    "name": "不分科",
+    "englishName": "General medicine",
+    "summary": "未分專科的醫療服務，常見於基層診所。提供一般常見疾病的診斷與治療，作為就醫的第一線。",
+    "scope": [
+      "一般感冒、發燒、腸胃炎",
+      "慢性病初步評估（高血壓、糖尿病）",
+      "健康檢查與諮詢",
+      "輕微外傷處理",
+      "必要時轉診至專科"
+    ],
+    "commonDiseases": [
+      "common-cold",
+      "influenza",
+      "hypertension",
+      "diabetes"
+    ],
+    "commonExams": [
+      "血壓測量",
+      "血糖檢測",
+      "基本理學檢查",
+      "必要時轉介專科檢查"
+    ],
+    "doctorFocus": "不分科醫師處理各年齡層的常見健康問題，是家庭就醫的第一站。若病情需要專科處理，會協助轉診。",
+    "whenToVisit": [
+      "症狀不明確、不知該看哪一科",
+      "輕微感冒、腸胃不適",
+      "慢性病初步評估",
+      "健康諮詢"
+    ]
+  },
+  {
+    "slug": "family-medicine",
+    "name": "家醫科",
+    "englishName": "Family medicine",
+    "summary": "以家庭為單位提供持續性、整合性的醫療照護。涵蓋各年齡層的常見疾病、慢性病管理與預防保健。",
+    "scope": [
+      "常見疾病診治（感冒、腸胃炎、皮膚問題）",
+      "慢性病管理（高血壓、糖尿病、高血脂）",
+      "預防保健（成人健檢、癌症篩檢）",
+      "疫苗接種",
+      "家庭成員健康諮詢"
+    ],
+    "commonDiseases": [
+      "hypertension",
+      "diabetes",
+      "hyperlipidemia",
+      "obesity",
+      "common-cold"
+    ],
+    "commonExams": [
+      "血壓、血糖、血脂",
+      "成人健檢",
+      "癌症篩檢（糞便潛血、子宮頸抹片）",
+      "心電圖"
+    ],
+    "doctorFocus": "家醫科醫師強調「全人照護」，適合全家大小、慢性病患者長期追蹤。可減少轉診奔波。",
+    "whenToVisit": [
+      "全家人的健康問題",
+      "慢性病定期追蹤",
+      "健康檢查與諮詢",
+      "不知該看哪一科"
+    ]
+  },
+  {
+    "slug": "internal-medicine",
+    "name": "內科",
+    "englishName": "Internal medicine",
+    "summary": "處理成人內科疾病的專科，涵蓋心血管、呼吸、腸胃、腎臟、內分泌、感染等。是成人疾病的主要科別。",
+    "scope": [
+      "心血管疾病（高血壓、冠心病、心律不整）",
+      "呼吸系統疾病（肺炎、氣喘、COPD）",
+      "腸胃疾病（胃食道逆流、肝病）",
+      "腎臟疾病、內分泌疾病",
+      "感染症"
+    ],
+    "commonDiseases": [
+      "hypertension",
+      "diabetes",
+      "pneumonia",
+      "gerd",
+      "chronic-kidney-disease"
+    ],
+    "commonExams": [
+      "抽血檢查",
+      "心電圖",
+      "胸部 X 光",
+      "腹部超音波",
+      "內視鏡"
+    ],
+    "doctorFocus": "內科醫師處理成人的複雜疾病，常需整合多項檢查與長期用藥。部分內科會再分次專科（心臟、腸胃、腎臟等）。",
+    "whenToVisit": [
+      "不明原因發燒、疲倦",
+      "慢性病（高血壓、糖尿病）",
+      "胸悶、腹痛、呼吸困難",
+      "肝腎疾病、內分泌異常"
+    ]
+  },
+  {
+    "slug": "surgery",
+    "name": "外科",
+    "englishName": "Surgery",
+    "summary": "處理需要手術治療的疾病，包括一般外科、消化外科、胸腔外科、心臟血管外科等。",
+    "scope": [
+      "一般外科（盲腸炎、疝氣、甲狀腺）",
+      "消化外科（膽結石、胃癌、大腸癌）",
+      "胸腔外科（肺癌、氣胸）",
+      "心臟血管外科",
+      "外傷處理"
+    ],
+    "commonDiseases": [
+      "gallstones",
+      "colorectal-cancer",
+      "gastric-cancer",
+      "lung-cancer"
+    ],
+    "commonExams": [
+      "電腦斷層",
+      "超音波",
+      "內視鏡",
+      "術前評估"
+    ],
+    "doctorFocus": "外科醫師評估手術必要性、風險與術後照護。部分手術可微創（腹腔鏡、內視鏡）進行。",
+    "whenToVisit": [
+      "需要手術治療的疾病",
+      "腹痛合併發燒（可能盲腸炎）",
+      "外傷、傷口處理",
+      "腫瘤評估手術"
+    ]
+  },
+  {
+    "slug": "pediatrics",
+    "name": "兒科",
+    "englishName": "Pediatrics",
+    "summary": "處理 0–18 歲兒童與青少年的健康問題，包括生長發育、常見疾病、疫苗接種與預防保健。",
+    "scope": [
+      "兒童常見疾病（感冒、腸病毒、中耳炎）",
+      "新生兒照護、疫苗接種",
+      "生長發育評估",
+      "兒童過敏、氣喘",
+      "兒童意外傷害"
+    ],
+    "commonDiseases": [
+      "common-cold",
+      "childhood-fever",
+      "enterovirus",
+      "otitis-media",
+      "asthma"
+    ],
+    "commonExams": [
+      "生長發育評估",
+      "兒童健康檢查",
+      "疫苗接種",
+      "過敏原檢測"
+    ],
+    "doctorFocus": "兒科醫師需依兒童年齡調整診斷與用藥。與家長充分溝通，部分兒科分次專科（小兒心臟、小兒神經、新生兒科等）。",
+    "whenToVisit": [
+      "兒童發燒、感冒、腸胃炎",
+      "疫苗接種",
+      "生長發育問題",
+      "3 個月以下嬰兒發燒（立即就醫）"
+    ]
+  },
+  {
+    "slug": "obstetrics-gynecology",
+    "name": "婦產科",
+    "englishName": "Obstetrics and gynecology",
+    "summary": "處理女性生殖系統疾病、懷孕生產與相關保健。涵蓋產科、婦科、生殖醫學等。",
+    "scope": [
+      "懷孕產檢、生產",
+      "婦科疾病（月經不規則、子宮肌瘤、內膜異位）",
+      "更年期保健",
+      "不孕症評估與治療",
+      "子宮頸抹片、乳房篩檢"
+    ],
+    "commonDiseases": [
+      "dysmenorrhea",
+      "menopause",
+      "uterine-fibroids",
+      "endometriosis",
+      "pcos"
+    ],
+    "commonExams": [
+      "骨盆腔超音波",
+      "子宮頸抹片",
+      "乳房攝影",
+      "荷爾蒙檢查",
+      "腹腔鏡"
+    ],
+    "doctorFocus": "婦產科醫師同時處理產科與婦科問題。部分醫師專精不孕症、婦科腫瘤、更年期等次專科。",
+    "whenToVisit": [
+      "懷孕相關（產檢、不適）",
+      "月經不規則、經痛、異常出血",
+      "更年期症狀",
+      "不孕症評估",
+      "定期子宮頸抹片"
+    ]
+  },
+  {
+    "slug": "orthopedics",
+    "name": "骨科",
+    "englishName": "Orthopedics",
+    "summary": "處理骨骼、關節、肌肉、肌腱、韌帶等運動系統疾病與外傷。包含脊椎、關節、運動醫學等次專科。",
+    "scope": [
+      "骨折、外傷",
+      "關節疾病（退化性關節炎、五十肩）",
+      "脊椎疾病（椎間盤突出、坐骨神經痛）",
+      "運動傷害、肌腱炎",
+      "骨質疏鬆"
+    ],
+    "commonDiseases": [
+      "fracture",
+      "osteoarthritis",
+      "herniated-disc",
+      "frozen-shoulder",
+      "osteoporosis",
+      "tennis-elbow"
+    ],
+    "commonExams": [
+      "X 光",
+      "磁振造影（MRI）",
+      "骨密度檢查（DXA）",
+      "超音波"
+    ],
+    "doctorFocus": "骨科醫師可透過復健、藥物或手術治療。部分專精運動醫學、脊椎、關節置換等。",
+    "whenToVisit": [
+      "骨折、扭傷、運動傷害",
+      "關節疼痛、僵硬",
+      "背痛、坐骨神經痛",
+      "骨質疏鬆評估"
+    ]
+  },
+  {
+    "slug": "urology",
+    "name": "泌尿科",
+    "englishName": "Urology",
+    "summary": "處理泌尿系統（腎臟、輸尿管、膀胱、尿道）與男性生殖系統疾病。",
+    "scope": [
+      "泌尿系統感染（膀胱炎、腎盂腎炎）",
+      "泌尿系統結石",
+      "攝護腺疾病（肥大、癌症）",
+      "尿失禁",
+      "男性不孕、性功能障礙"
+    ],
+    "commonDiseases": [
+      "urinary-tract-infection",
+      "kidney-stones",
+      "benign-prostatic-hyperplasia",
+      "cystitis",
+      "urinary-incontinence"
+    ],
+    "commonExams": [
+      "尿液檢查",
+      "泌尿系統超音波",
+      "尿流率檢查",
+      "膀胱鏡",
+      "PSA"
+    ],
+    "doctorFocus": "泌尿科醫師處理男女泌尿問題與男性生殖系統。部分專精泌尿腫瘤、結石、排尿障礙等。",
+    "whenToVisit": [
+      "頻尿、排尿困難、血尿",
+      "腰痛、可能結石",
+      "男性排尿問題",
+      "尿失禁"
+    ]
+  },
+  {
+    "slug": "otolaryngology",
+    "name": "耳鼻喉科",
+    "englishName": "Otolaryngology",
+    "summary": "處理耳、鼻、喉（頭頸部）相關疾病。包含過敏性鼻炎、中耳炎、眩暈、聽力問題、頭頸腫瘤等。",
+    "scope": [
+      "耳部疾病（中耳炎、耳鳴、眩暈）",
+      "鼻部疾病（過敏性鼻炎、鼻竇炎）",
+      "喉部疾病（喉嚨痛、聲音沙啞）",
+      "頭頸部腫瘤",
+      "睡眠呼吸中止症評估"
+    ],
+    "commonDiseases": [
+      "allergic-rhinitis",
+      "sinusitis",
+      "otitis-media",
+      "tinnitus",
+      "vertigo",
+      "influenza"
+    ],
+    "commonExams": [
+      "耳鏡",
+      "鼻內視鏡",
+      "聽力檢查",
+      "鼓室圖",
+      "頭頸部影像"
+    ],
+    "doctorFocus": "耳鼻喉科醫師處理頭頸部各器官疾病。部分專精耳科（聽力、眩暈）、鼻科、頭頸腫瘤。",
+    "whenToVisit": [
+      "感冒久不癒、鼻竇炎症狀",
+      "耳朵疼痛、聽力減退、眩暈",
+      "喉嚨痛、聲音沙啞超過 2 週",
+      "打鼾、睡眠呼吸中止"
+    ]
+  },
+  {
+    "slug": "ophthalmology",
+    "name": "眼科",
+    "englishName": "Ophthalmology",
+    "summary": "處理眼睛與視覺系統疾病。包含近視、白內障、青光眼、視網膜疾病等。",
+    "scope": [
+      "視力問題（近視、老花）",
+      "白內障、青光眼",
+      "視網膜疾病（剝離、黃斑部病變）",
+      "乾眼症、結膜炎",
+      "眼外傷"
+    ],
+    "commonDiseases": [
+      "myopia",
+      "cataract",
+      "glaucoma",
+      "dry-eye-syndrome",
+      "floaters",
+      "conjunctivitis"
+    ],
+    "commonExams": [
+      "視力檢查",
+      "眼壓測量",
+      "眼底檢查",
+      "視野檢查",
+      "OCT"
+    ],
+    "doctorFocus": "眼科醫師處理各類眼部疾病，部分專精視網膜、青光眼、角膜、眼整形等。",
+    "whenToVisit": [
+      "視力模糊、度數變化",
+      "眼睛紅、癢、分泌物",
+      "眼睛痛、頭痛（可能急性青光眼）",
+      "飛蚊症突然增加、閃光"
+    ]
+  },
+  {
+    "slug": "dermatology",
+    "name": "皮膚科",
+    "englishName": "Dermatology",
+    "summary": "處理皮膚、毛髮、指甲疾病。包含青春痘、濕疹、乾癬、黴菌感染、皮膚腫瘤等。",
+    "scope": [
+      "皮膚發炎（異位性皮膚炎、乾癬）",
+      "感染（黴菌、蜂窩性組織炎）",
+      "青春痘、酒糟",
+      "皮膚腫瘤（良性、惡性）",
+      "掉髮、指甲疾病"
+    ],
+    "commonDiseases": [
+      "atopic-dermatitis",
+      "psoriasis",
+      "acne",
+      "urticaria",
+      "cellulitis",
+      "tinea-capitis"
+    ],
+    "commonExams": [
+      "皮膚檢查",
+      "皮膚切片",
+      "黴菌檢查",
+      "過敏原檢測"
+    ],
+    "doctorFocus": "皮膚科醫師處理各類皮膚問題，部分專精皮膚外科、皮膚美容、小兒皮膚。",
+    "whenToVisit": [
+      "皮膚紅疹、癢、脫屑",
+      "青春痘嚴重、影響外觀",
+      "皮膚腫塊、變化",
+      "掉髮、指甲異常"
+    ]
+  },
+  {
+    "slug": "neurology",
+    "name": "神經科",
+    "englishName": "Neurology",
+    "summary": "處理腦、脊髓、神經、肌肉疾病。包含頭痛、中風、癲癇、失智症、周邊神經病變等。",
+    "scope": [
+      "頭痛（偏頭痛、緊縮性頭痛）",
+      "腦血管疾病（中風）",
+      "癲癇、動作障礙（巴金森氏症）",
+      "失智症",
+      "周邊神經病變、肌肉疾病"
+    ],
+    "commonDiseases": [
+      "migraine",
+      "stroke",
+      "epilepsy",
+      "dementia",
+      "alzheimers-disease",
+      "parkinsons-disease"
+    ],
+    "commonExams": [
+      "神經學檢查",
+      "腦電圖（EEG）",
+      "腦部影像（CT、MRI）",
+      "神經傳導檢查"
+    ],
+    "doctorFocus": "神經科醫師透過詳細的神經學檢查定位病灶。部分專精腦中風、癲癇、動作障礙、失智等。",
+    "whenToVisit": [
+      "頭痛、頭暈、肢體無力",
+      "突然言語不清、臉歪（立即就醫）",
+      "抽搐、意識喪失",
+      "記憶力減退、行為改變"
+    ]
+  },
+  {
+    "slug": "psychiatry",
+    "name": "精神科",
+    "englishName": "Psychiatry",
+    "summary": "處理心理、情緒、行為與精神疾病。包含憂鬱症、焦慮症、思覺失調症、躁鬱症、失眠等。",
+    "scope": [
+      "情緒障礙（憂鬱症、躁鬱症）",
+      "焦慮症、恐慌症",
+      "思覺失調症",
+      "睡眠障礙",
+      "成癮問題、失智症行為症狀"
+    ],
+    "commonDiseases": [
+      "depression",
+      "anxiety-disorder",
+      "insomnia",
+      "bipolar-disorder",
+      "schizophrenia",
+      "adhd"
+    ],
+    "commonExams": [
+      "臨床會談",
+      "精神狀態檢查",
+      "量表評估",
+      "必要時抽血、腦部影像"
+    ],
+    "doctorFocus": "精神科醫師透過會談與觀察診斷，整合藥物與心理治療。部分專精兒童青少年、老年精神、成癮等。",
+    "whenToVisit": [
+      "情緒低落、失去興趣超過 2 週",
+      "嚴重焦慮、影響生活",
+      "失眠、睡眠障礙",
+      "幻覺、妄想、行為異常",
+      "自殺意念（立即就醫或撥打 1925）"
+    ]
+  },
+  {
+    "slug": "rehabilitation",
+    "name": "復健科",
+    "englishName": "Rehabilitation",
+    "summary": "透過物理治療、職能治療、語言治療等，協助病人恢復功能、減輕疼痛。涵蓋神經、骨骼肌肉、心肺復健等。",
+    "scope": [
+      "骨骼肌肉復健（關節炎、肌腱炎、下背痛）",
+      "神經復健（中風、腦傷、脊髓損傷）",
+      "心肺復健",
+      "兒童發展遲緩",
+      "運動傷害復健"
+    ],
+    "commonDiseases": [
+      "osteoarthritis",
+      "herniated-disc",
+      "stroke",
+      "frozen-shoulder",
+      "plantar-fasciitis"
+    ],
+    "commonExams": [
+      "理學檢查",
+      "肌力評估",
+      "步態分析",
+      "神經傳導檢查"
+    ],
+    "doctorFocus": "復健科醫師評估功能障礙，安排物理、職能、語言治療。強調非藥物與非手術的恢復方式。",
+    "whenToVisit": [
+      "關節疼痛、肌腱炎、下背痛",
+      "中風後功能恢復",
+      "運動傷害復健",
+      "兒童發展遲緩"
+    ]
+  },
+  {
+    "slug": "plastic-surgery",
+    "name": "整形外科",
+    "englishName": "Plastic surgery",
+    "summary": "處理外傷重建、先天畸形、燒燙傷、美容手術等。分為重建整形與美容整形。",
+    "scope": [
+      "外傷重建（骨折、傷口）",
+      "燒燙傷治療",
+      "先天畸形（唇顎裂、併指）",
+      "美容手術（雙眼皮、隆鼻、抽脂）",
+      "疤痕治療"
+    ],
+    "commonDiseases": [
+      "fracture",
+      "acne"
+    ],
+    "commonExams": [
+      "術前評估",
+      "影像檢查",
+      "傷口評估"
+    ],
+    "doctorFocus": "整形外科醫師結合外科技術與美感，處理重建與美容。部分專精顯微重建、燒燙傷、美容手術。",
+    "whenToVisit": [
+      "外傷後疤痕、變形",
+      "燒燙傷",
+      "先天畸形",
+      "美容手術諮詢"
+    ]
+  },
+  {
+    "slug": "occupational-medicine",
+    "name": "職業醫學科",
+    "englishName": "Occupational medicine",
+    "summary": "處理工作相關疾病與傷害，評估職業暴露、職業病診斷、復工評估。",
+    "scope": [
+      "職業病診斷（塵肺症、職業性皮膚病）",
+      "職業傷害評估",
+      "工作場所健康風險評估",
+      "復工評估",
+      "勞工健康檢查"
+    ],
+    "commonDiseases": [
+      "copd",
+      "asthma",
+      "tennis-elbow"
+    ],
+    "commonExams": [
+      "職業暴露評估",
+      "肺功能檢查",
+      "聽力檢查",
+      "勞工健檢"
+    ],
+    "doctorFocus": "職業醫學科醫師連結工作與健康，處理職業病認定、復工評估。台灣各大醫院多設有職業醫學科。",
+    "whenToVisit": [
+      "懷疑工作相關疾病",
+      "職業傷害評估",
+      "復工評估",
+      "勞工健康檢查異常"
+    ]
+  },
+  {
+    "slug": "dialysis",
+    "name": "洗腎科（腎臟科）",
+    "englishName": "Nephrology / Dialysis",
+    "summary": "處理腎臟疾病與透析治療。涵蓋慢性腎臟病、腎衰竭、電解質異常、透析照護等。",
+    "scope": [
+      "慢性腎臟病管理",
+      "腎衰竭、透析（血液、腹膜）",
+      "腎臟移植評估",
+      "電解質異常",
+      "腎性高血壓"
+    ],
+    "commonDiseases": [
+      "chronic-kidney-disease",
+      "kidney-stones",
+      "hypertension",
+      "diabetes"
+    ],
+    "commonExams": [
+      "腎功能（肌酸酐、eGFR）",
+      "尿液檢查（蛋白尿）",
+      "腎臟超音波",
+      "腎臟切片"
+    ],
+    "doctorFocus": "腎臟科醫師處理腎臟疾病與透析。台灣洗腎人口多，腎臟科也負責透析中心照護。",
+    "whenToVisit": [
+      "腎功能異常、蛋白尿",
+      "慢性腎臟病追蹤",
+      "透析相關問題",
+      "電解質異常"
+    ]
+  },
+  {
+    "slug": "dentistry",
+    "name": "牙科",
+    "englishName": "Dentistry",
+    "summary": "處理牙齒與口腔疾病。包含蛀牙、牙周病、根管治療、假牙、矯正、植牙等。",
+    "scope": [
+      "蛀牙、根管治療",
+      "牙周病",
+      "假牙、植牙",
+      "牙齒矯正",
+      "兒童牙科"
+    ],
+    "commonDiseases": [
+      "dental-caries",
+      "periodontitis"
+    ],
+    "commonExams": [
+      "口腔檢查",
+      "X 光",
+      "牙周探測"
+    ],
+    "doctorFocus": "牙科醫師分次專科（牙周病科、兒童牙科、矯正科、口腔外科等）。定期檢查可預防蛀牙與牙周病。",
+    "whenToVisit": [
+      "牙痛、牙齦腫痛",
+      "定期洗牙、檢查",
+      "牙齒矯正、美白",
+      "假牙、植牙評估"
+    ]
+  },
+  {
+    "slug": "traditional-chinese-medicine",
+    "name": "中醫一般科",
+    "englishName": "Traditional Chinese medicine",
+    "summary": "傳統中醫療法，包含中藥、針灸、推拿、傷科等。處理慢性疼痛、調理體質、過敏、婦科調理等。",
+    "scope": [
+      "慢性疼痛（針灸、推拿）",
+      "體質調理、慢性病輔助",
+      "過敏性疾病（過敏性鼻炎、氣喘）",
+      "婦科調理（經痛、更年期）",
+      "傷科（扭傷、挫傷）"
+    ],
+    "commonDiseases": [
+      "allergic-rhinitis",
+      "dysmenorrhea",
+      "menopause",
+      "insomnia",
+      "constipation"
+    ],
+    "commonExams": [
+      "望聞問切（中醫診斷）",
+      "脈診",
+      "舌診"
+    ],
+    "doctorFocus": "中醫師透過辨證論治調理體質。可與西醫整合治療（中西醫結合）。",
+    "whenToVisit": [
+      "慢性疼痛、體質調理",
+      "過敏性疾病輔助治療",
+      "月經不規則、更年期不適",
+      "失眠、腸胃功能失調"
+    ]
+  }
+]
