@@ -2203,3 +2203,81 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - sitemap 加入 26 個檢查 URL
 
 ----------------------------------------------------------------
+
+----------------------------------------------------------------
+【52】v5.8：B3 症狀百科 30 症狀完成
+----------------------------------------------------------------
+【新增功能】
+  /symptoms                    症狀百科索引頁（30 症狀，依身體系統分組）
+  /symptoms/[slug]             30 個症狀詳情頁
+  data/symptom-guide.json      30 筆資料（20 KB）
+
+【重要：與現有 data/symptoms.json 的區分】
+  既有 data/symptoms.json（未被動到）：
+    - 結構：{ categories: [...] }
+    - 23 個分類，每分類含問答（question + options）
+    - 用途：tools/symptoms 症狀導航工具
+    - commit 歷史：86387cb 起存在
+
+  新增 data/symptom-guide.json：
+    - 結構：[ { slug, name, ... } ]（陣列）
+    - 30 個症狀，每症狀含衛教內容
+    - 用途：/symptoms 症狀百科頁
+
+  兩者並存，互不干擾。
+
+【30 症狀清單（按身體系統分組）】
+  全身性（4）：發燒、疲倦、體重減輕、水腫
+  頭頸（5）：頭痛、頭暈、耳鳴、喉嚨痛、頸部腫塊
+  胸腔（5）：胸痛、呼吸困難、咳嗽、喘鳴、咳血
+  腹部（5）：腹痛、腹脹、噁心嘔吐、腹瀉、便祕
+  神經（4）：肢體無力、麻木、抽筋、意識改變
+  皮膚（3）：皮膚紅疹、皮膚搔癢、黃疸
+  泌尿生殖（2）：頻尿、血尿
+  情緒行為（2）：焦慮、失眠
+
+【每症狀內容結構】
+  1. 概述（summary）
+  2. 常見原因（commonCauses[]）
+  3. 對應科別（relatedSpecialties[]，連到 /specialties/[slug]）
+  4. 可能疾病（relatedDiseases[]，連到 /diseases/[slug]）
+  5. 📋 就醫時機（whenToSeeDoctor[]）
+  6. 🚨 警訊（redFlags[]，深紅背景白字）
+  7. 免責聲明
+
+【SEO 元素】
+  - MedicalWebPage JSON-LD（含 MedicalSignOrSymptom about）
+  - BreadcrumbList JSON-LD（首頁 → 症狀百科 → 症狀名）
+  - canonical
+  - og:image（1200×630）+ twitter:*（頁面自身值）
+  - Article 類型 OpenGraph
+
+【檔案數變化】
+  3,059 → 3,090（+31）
+    /symptoms 索引頁：+1
+    /symptoms/[slug]：+30
+
+【sitemap】
+  sitemap 總 URL：2,979 → 3,010（+31）
+  /symptoms 索引：1
+  /symptoms/[slug]：30
+  /symptoms 相關合計：31
+
+【內部連結關係（形成完整網絡）】
+  - /symptoms → /specialties/[slug]（對應科別）
+  - /symptoms → /diseases/[slug]（可能疾病）
+  - /exams → /specialties/[slug]（相關科別）
+  - /exams → /diseases/[slug]（相關疾病）
+  - /specialties → /diseases/[slug]（常見疾病）
+
+  完整醫療知識網絡：
+    症狀 ↔ 疾病 ↔ 檢查 ↔ 科別
+    四者互相連結
+
+【變更記錄 v5.8 (2026-12-29)
+  - B3 症狀百科 30 症狀完成
+  - 檔案數 3,059 → 3,090
+  - sitemap 加入 31 個症狀 URL
+  - 新增 data/symptom-guide.json（不影響現有 symptoms.json）
+
+----------------------------------------------------------------
