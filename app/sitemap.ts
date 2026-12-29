@@ -53,6 +53,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   '/guides/asthma-management-guide',
   '/guides/lipid-profile-guide',
   '/guides/thyroid-function-guide',
+  '/guides/foreigner-medical-guide',
+  '/guides/disability-medical-guide',
+  '/guides/rural-medical-guide',
+  '/guides/hospitalization-prep-guide',
+  '/guides/discharge-prep-guide',
     '/tools/assistant', '/tools/bmi',
     '/tools/health-tracker', '/tools/symptoms', '/tools/water',
     '/about', '/privacy', '/disclaimer'

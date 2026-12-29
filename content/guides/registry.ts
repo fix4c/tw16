@@ -25,6 +25,11 @@ import { content as chronicKidneyDiseaseGuide } from './chronic-kidney-disease-g
 import { content as asthmaManagementGuide } from './asthma-management-guide';
 import { content as lipidProfileGuide } from './lipid-profile-guide';
 import { content as thyroidFunctionGuide } from './thyroid-function-guide';
+import { content as foreignerMedicalGuide } from './foreigner-medical-guide';
+import { content as disabilityMedicalGuide } from './disability-medical-guide';
+import { content as ruralMedicalGuide } from './rural-medical-guide';
+import { content as hospitalizationPrepGuide } from './hospitalization-prep-guide';
+import { content as dischargePrepGuide } from './discharge-prep-guide';
 
 export const guideContent: Record<string, GuideContent> = {
   'hospital-level-guide': hospitalLevelGuide,
@@ -53,6 +58,11 @@ export const guideContent: Record<string, GuideContent> = {
   'asthma-management-guide': asthmaManagementGuide,
   'lipid-profile-guide': lipidProfileGuide,
   'thyroid-function-guide': thyroidFunctionGuide,
+  'foreigner-medical-guide': foreignerMedicalGuide,
+  'disability-medical-guide': disabilityMedicalGuide,
+  'rural-medical-guide': ruralMedicalGuide,
+  'hospitalization-prep-guide': hospitalizationPrepGuide,
+  'discharge-prep-guide': dischargePrepGuide,
 };
 
 export function getGuideContent(slug: string): GuideContent | undefined {
