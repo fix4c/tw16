@@ -146,12 +146,17 @@ export default async function CountyPage({
 
         <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
           <h2 className="font-serif text-xl font-bold text-slate-900 mb-3">各類機構分布</h2>
+          <p className="text-xs text-slate-400 mb-3">點類別可看該縣市各類機構的完整清單</p>
           <div className="space-y-2">
             {catEntries.map(([cat, count]) => (
-              <div key={cat} className="flex items-center justify-between py-2 border-b border-slate-100 last:border-0">
-                <span className="text-slate-700">{catLabels[cat] || cat}</span>
-                <span className="font-bold text-slate-900">{count.toLocaleString()} 家</span>
-              </div>
+              <Link
+                key={cat}
+                href={`/institutions/${cat}/${encodeURIComponent(county.county)}`}
+                className="flex items-center justify-between py-2 px-2 -mx-2 rounded-lg border-b border-slate-100 last:border-0 hover:bg-teal-50 transition-colors group"
+              >
+                <span className="text-slate-700 group-hover:text-teal-700">{catLabels[cat] || cat}</span>
+                <span className="font-bold text-slate-900">{count.toLocaleString()} 家 →</span>
+              </Link>
             ))}
           </div>
         </section>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "../components/Header";
+import { ContentHubLinks } from "../components/ContentHubLinks";
 import rawData from "@/data/counties.json";
 
 type County = {
@@ -83,7 +84,8 @@ export default function CountiesIndexPage() {
             </Link>
           ))}
         </div>
-      </section>
+              <ContentHubLinks current="counties" />
+</section>
     </main>
   );
 }

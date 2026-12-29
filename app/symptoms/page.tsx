@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "../components/Header";
+import { ContentHubLinks } from "../components/ContentHubLinks";
 import rawData from "@/data/symptom-guide.json";
 
 type Symptom = {
@@ -94,7 +95,8 @@ export default function SymptomsIndexPage() {
             </div>
           </section>
         ))}
-      </section>
+              <ContentHubLinks current="symptoms" />
+</section>
     </main>
   );
 }

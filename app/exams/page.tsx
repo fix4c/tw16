@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "../components/Header";
+import { ContentHubLinks } from "../components/ContentHubLinks";
 import rawData from "@/data/exams.json";
 
 type Exam = {
@@ -80,7 +81,8 @@ export default function ExamsIndexPage() {
             </Link>
           ))}
         </div>
-      </section>
+              <ContentHubLinks current="exams" />
+</section>
     </main>
   );
 }
