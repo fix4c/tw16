@@ -2515,4 +2515,154 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 決定不動 JSON，記錄為已知資料層不一致
   - 未來重構 resolveDistrict 的注意事項已記錄
 
+
+----------------------------------------------------------------
+【57】v5.13：方向 2 第一批（五維網絡內部連結強化）
+----------------------------------------------------------------
+【新增檔案】
+  lib/institutions/specialty-alias.ts
+    SPECIALTY_NAME_TO_SLUG：科別中文名稱 → specialties.json slug
+    38 鍵：19 精確（specialties.json 的 name）+ 19 語意 alias
+    語意 alias 範例：
+      神經內科 → neurology
+      內分泌新陳代謝科、心臟內科、胸腔內科、腎臟內科、
+      腸胃內科、肝膽腸胃科 → internal-medicine
+      神經外科、胸腔外科、大腸直腸外科、胃腸外科、血管外科、
+      乳房外科、減重外科 → surgery
+      小兒眼科、小兒神經科、小兒過敏免疫科 → pediatrics
+      兒童牙科 → dentistry、兒童精神科 → psychiatry
+
+【對照率】
+  diseases.json 的 relatedSpecialties 出現 45 個不同科別名稱
+    可對上：32 個（255 次對應）
+    對不上：13 個（保留 /clinics 連結）
+  對不上的 13 個：急診科、感染科、牙周病科、生殖醫學科、
+    睡眠醫學科、社工、聽力學、腫瘤科、臨床心理、血液科、
+    視網膜專科、過敏免疫科、風濕免疫科
+  （皆為 19 健保科別無合理對應的細分專科或非醫師職類）
+
+【page.tsx 變更】
+  app/diseases/[slug]/page.tsx：
+    1. import SPECIALTY_NAME_TO_SLUG
+    2. 「相關科別」區塊改混合連結：
+       對照表有 → /specialties/{slug}（title「查看科別導覽」）
+       無 → 保留 /clinics/臺北市-{科別}（title「查看臺北市診所」）
+    3. 「常見檢查」區塊底部加「查看完整檢查解讀 → /exams」
+       （因 disease.exams 值是描述性中文如「心電圖（評估心臟狀況）」，
+        無法可靠對應 exams.json 的 25 個標準檢查，不做逐項連結）
+  app/specialties/[slug]/page.tsx：
+    「常見檢查」區塊底部加「查看完整檢查解讀 → /exams」
+       （同理，commonExams 值是短中文如「血壓測量」，對不上標準名）
+
+【驗證】
+  檔案總數：3,113（不變）
+  hypertension / diabetes / common-cold 三頁：
+    →/specialties/ = 3（原 0）
+    →/clinics/ = 0（原 3，全數對上 alias 表）
+    查看完整檢查解讀 = true
+  specialties 頁（family-medicine/internal-medicine/pediatrics）：
+    查看完整檢查解讀 = true
+
+【commit】
+  b0cf988  feat(seo): strengthen five-dimension internal links
+           (diseases→specialties/exams, specialties→exams)
+
+變更記錄 v5.13 (2026-12-29)
+  - 方向 2 第一批完成（diseases→specialties、diseases/specialties→exams）
+  - specialty-alias.ts 新檔（38 鍵）
+  - 檔案數 3,113 不變
+
+----------------------------------------------------------------
+【58】v5.14：方向 2 第二批（索引頁橫向導覽 + counties→institutions）
+----------------------------------------------------------------
+【新增檔案】
+  app/components/ContentHubLinks.tsx
+    共用元件，顯示「🔗 相關內容庫」區塊。
+    HUBS 陣列：diseases / specialties / exams / symptoms / counties
+    傳入 current prop 排除自身，顯示其他四個索引頁卡片。
+    樣式沿用 C3 相關類別卡片（grid grid-cols-1 sm:grid-cols-2
+    md:grid-cols-4 gap-3，bg-slate-50 border rounded-xl）。
+
+【五個索引頁變更】
+  app/diseases/page.tsx
+  app/specialties/page.tsx
+  app/exams/page.tsx
+  app/symptoms/page.tsx
+  app/counties/page.tsx
+    各加 import ContentHubLinks + 在 </section> 前插入
+    <ContentHubLinks current="..." />。
+    區塊位置：列表之後、外層 </section> 之前（用 lastIndexOf
+    定位，避免誤插內層 section）。
+
+【counties/[slug] 變更】
+  app/counties/[slug]/page.tsx「各類機構分布」區塊：
+    原本：<div> 每列顯示 catLabels[cat] + count 家（純文字）
+    改成：<Link href={/institutions/ + cat + / + encodeURIComponent(county.county)}>
+          含 hover:bg-teal-50 與「家 →」提示
+    新增提示文字「點類別可看該縣市各類機構的完整清單」
+    byCategory 鍵是 category slug（如 pharmacy），
+    catLabels 對照表已有（slug→中文名）。
+
+【驗證】
+  檔案總數：3,113（不變）
+  五索引頁：相關內容庫=true，互連矩陣對稱
+    （每個索引頁連其他四個各 1 次）
+  counties 頁：
+    new-taipei → /institutions/ = 12（byCategory 12 類）
+    taichung → /institutions/ = 13（byCategory 13 類）
+    kaohsiung → /institutions/ = 12
+
+【commit】
+  de34ce1  feat(seo): add cross-hub navigation on index pages and
+           county→institutions links
+           （rebase 前為 24de8de）
+
+變更記錄 v5.14 (2026-12-29)
+  - 方向 2 第二批完成（索引頁橫向導覽 + counties→institutions）
+  - ContentHubLinks.tsx 新檔
+  - 檔案數 3,113 不變
+  - 方向 2 五維網絡內部連結強化全部結案
+
+----------------------------------------------------------------
+【59】v5.15：git push 前先 fetch 的操作教訓
+----------------------------------------------------------------
+【現象】
+  git push 被拒絕：
+    ! [rejected] main -> main (fetch first)
+    error: failed to push some refs
+    hint: Updates were rejected because the remote contains work
+          that you do not have locally.
+
+【根因】
+  每日自動化在我們工作期間推了 commit 到遠端：
+    f88d617  chore: 每日自動更新醫療資訊（GitHub Actions headlines）
+    4222d43  chore: daily clinics data update (local)（本機排程）
+  本地沒有這兩個 commit，push 時被 Git 拒絕（非 fast-forward）。
+
+【解法（已驗證）】
+  1. git fetch origin
+  2. git log --oneline HEAD..origin/main   （看遠端多了什麼）
+  3. git pull --rebase origin main
+     自動化 commit 只動 data/headlines.json、data/clinics.json，
+     與程式碼變更無重疊 → rebase 無衝突
+  4. git push
+  本次 rebase 後 commit hash：24de8de → de34ce1
+
+【建議（可寫進 §15 常用操作指令）】
+  每次 git push 前先執行：
+    git fetch origin
+    git log --oneline HEAD..origin/main
+  若遠端有新 commit，先 git pull --rebase origin main 再 push。
+  避免 push 被拒後再回頭處理。
+
+【相關背景】
+  文件 §24/§25/§27 記錄的兩套每日自動化：
+    06:00 台灣 GitHub Actions 推 headlines.json
+    07:30 台灣 本機 Windows 排程推 clinics.json
+  兩者皆會觸發 Cloudflare 部署（[skip ci] 已於 v3.6 移除）。
+
+變更記錄 v5.15 (2026-12-29)
+  - 記錄 push 被拒的根因與解法（fetch + rebase before push）
+  - 本次 rebase：24de8de → de34ce1
+
 ----------------------------------------------------------------
