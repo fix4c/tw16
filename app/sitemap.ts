@@ -48,6 +48,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guides/child-medical-guide',
     '/guides/pregnancy-checkup-guide',
     '/guides/diabetes-management-guide',
+  '/guides/hyperlipidemia-guide',
+  '/guides/chronic-kidney-disease-guide',
+  '/guides/asthma-management-guide',
+  '/guides/lipid-profile-guide',
+  '/guides/thyroid-function-guide',
     '/tools/assistant', '/tools/bmi',
     '/tools/health-tracker', '/tools/symptoms', '/tools/water',
     '/about', '/privacy', '/disclaimer'

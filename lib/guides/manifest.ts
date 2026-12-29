@@ -807,6 +807,91 @@ export const guides: GuideEntry[] = [
     existing: true,
     faqs: [],
   },
+  {
+    slug: 'hyperlipidemia-guide',
+    category: 'chronic-disease',
+    title: '高血脂管理指南：血脂檢查、飲食調整與用藥時機',
+    seoTitle: '高血脂管理指南：血脂檢查、飲食調整與用藥時機｜tw16.net',
+    metaDescription:
+      '整理高血脂的血脂四項指標、判讀原則、飲食與運動調整重點，以及什麼時候該由醫師評估用藥。',
+    priority: 2,
+    departmentSlugs: ['family-medicine', 'internal-medicine'],
+    relatedGuides: ['lipid-profile-guide', 'chronic-kidney-disease-guide'],
+    faqs: [
+      { q: '高血脂一定要吃藥嗎？', a: '不一定。醫師會先評估整體心血管風險；若風險不高，通常會先建議生活型態調整並在一段時間後重測。實際是否用藥依醫師評估。' },
+      { q: '高血脂有症狀嗎？', a: '多數高血脂沒有明顯症狀，常在健康檢查或就醫抽血時才發現，因此需要定期檢查。' },
+      { q: '吃素就不會高血脂嗎？', a: '不一定。素食若攝取過多精緻澱粉、油炸物或加工食品，仍可能血脂異常，重點是整體飲食組成。' },
+      { q: '血脂正常可以不用再檢查嗎？', a: '血脂會隨年齡、飲食與生活型態變化，仍建議依年齡與風險因子定期檢查，實際頻率與醫師討論。' },
+    ],
+  },
+  {
+    slug: 'chronic-kidney-disease-guide',
+    category: 'chronic-disease',
+    title: '慢性腎臟病管理指南：分期、成因與日常照護',
+    seoTitle: '慢性腎臟病管理指南：分期、成因與日常照護｜tw16.net',
+    metaDescription:
+      '整理慢性腎臟病的分期、常見成因、飲食與用藥注意事項，以及什麼時候該就醫追蹤。',
+    priority: 2,
+    departmentSlugs: ['internal-medicine', 'dialysis'],
+    relatedGuides: ['hyperlipidemia-guide', 'kidney-function-guide'],
+    faqs: [
+      { q: '腎功能不好一定要洗腎嗎？', a: '不一定。多數患者在早期至中期透過控制血糖血壓、飲食調整與規律追蹤可延緩惡化，是否需要透析由醫師評估。' },
+      { q: '腎臟病患者可以吃蛋白質嗎？', a: '可以，但需依期別與個人狀況調整攝取量，建議諮詢醫師或營養師。' },
+      { q: '腎臟病可以吃中藥嗎？', a: '部分中藥或保健食品可能含傷腎成分或與西藥交互作用，服用前請先告知醫師與藥師，勿自行購買來路不明產品。' },
+      { q: '慢性腎臟病有哪些常見原因？', a: '糖尿病與高血壓是台灣最常見的兩大原因，其他包括腎絲球腎炎、遺傳疾病與藥物傷害等。' },
+    ],
+  },
+  {
+    slug: 'asthma-management-guide',
+    category: 'chronic-disease',
+    title: '氣喘管理指南：誘發因素、日常控制與急性發作警訊',
+    seoTitle: '氣喘管理指南：誘發因素、日常控制與急性發作警訊｜tw16.net',
+    metaDescription:
+      '整理氣喘的常見誘發因素、控制型與緩解型藥物的用途差異、日常控制重點與急性發作就醫警訊。',
+    priority: 2,
+    departmentSlugs: ['internal-medicine', 'family-medicine'],
+    relatedGuides: ['child-medical-guide'],
+    faqs: [
+      { q: '氣喘會好嗎？', a: '氣喘是慢性疾病，多數人需長期控制；部分兒童隨年齡成長症狀可能改善，但仍需依醫師評估追蹤。' },
+      { q: '沒有症狀就可以停藥嗎？', a: '不建議自行停藥。控制型藥物針對氣道慢性發炎，停藥後發炎可能持續存在，增加急性發作風險。' },
+      { q: '氣喘可以運動嗎？', a: '多數氣喘患者可以運動，規律運動對健康有益；若運動會誘發症狀，可與醫師討論運動前用藥或調整方式。' },
+      { q: '氣喘急性發作該怎麼辦？', a: '若呼吸困難加劇、說話困難、緩解型藥物無效或唇色發紫，應立即就醫或撥打 119。' },
+    ],
+  },
+  {
+    slug: 'lipid-profile-guide',
+    category: 'report-reading',
+    title: '血脂報告判讀指南：四項指標與異常數值怎麼看',
+    seoTitle: '血脂報告判讀指南：四項指標與異常數值怎麼看｜tw16.net',
+    metaDescription:
+      '說明血脂四項指標的意義、報告數值判讀原則、影響判讀的因素，以及看到異常數值時的建議做法。',
+    priority: 2,
+    departmentSlugs: ['family-medicine', 'internal-medicine'],
+    relatedGuides: ['hyperlipidemia-guide'],
+    faqs: [
+      { q: '血脂檢查一定要空腹嗎？', a: '部分血脂項目（尤其三酸甘油酯）建議空腹受檢，實際要求依各院所與醫師指示。' },
+      { q: '膽固醇偏低有關係嗎？', a: '膽固醇過低較少見，可能與營養、甲狀腺或其他疾病有關，若明顯偏低建議由醫師評估。' },
+      { q: '吃保健食品可以降血脂嗎？', a: '部分保健食品可能影響血脂，但效果與安全性因產品而異，且可能與藥物交互作用，服用前請告知醫師或藥師。' },
+      { q: 'LDL 多少算高？', a: '理想範圍與治療目標依個人心血管風險而異，需由醫師綜合年齡、血壓、血糖、吸菸與家族史評估。' },
+    ],
+  },
+  {
+    slug: 'thyroid-function-guide',
+    category: 'report-reading',
+    title: '甲狀腺功能判讀指南：TSH、Free T4 與常見異常',
+    seoTitle: '甲狀腺功能判讀指南：TSH、Free T4 與常見異常｜tw16.net',
+    metaDescription:
+      '說明甲狀腺功能常見檢查項目、數值意義、影響判讀的因素，以及什麼時候該就醫進一步評估。',
+    priority: 2,
+    departmentSlugs: ['internal-medicine', 'family-medicine'],
+    relatedGuides: ['hyperlipidemia-guide'],
+    faqs: [
+      { q: 'TSH 偏高就一定是甲狀腺低下嗎？', a: '不一定。TSH 偏高需搭配 Free T4 與症狀綜合判讀，部分情形可能是暫時性變化，請由醫師確認。' },
+      { q: '甲狀腺檢查需要空腹嗎？', a: '一般甲狀腺功能抽血不要求空腹，若同時安排其他需空腹的檢查，依院所指示辦理。' },
+      { q: '甲狀腺結節一定要處理嗎？', a: '不一定。多數甲狀腺結節為良性，醫師會依超音波特徵與大小決定是否需進一步檢查或追蹤。' },
+      { q: '甲狀腺功能異常會有哪些症狀？', a: '亢進可能出現心悸、手抖、怕熱、體重減輕；低下可能出現疲倦、怕冷、水腫等，症狀不一定明顯，需抽血確認。' },
+    ],
+  },
 ];
 
 export const guideSlugs = guides.map((g) => g.slug);
