@@ -2665,4 +2665,79 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 記錄 push 被拒的根因與解法（fetch + rebase before push）
   - 本次 rebase：24de8de → de34ce1
 
+
+----------------------------------------------------------------
+【60】v5.16：方向 3（clinics 頁連結五維內容庫）
+----------------------------------------------------------------
+【背景】
+  /clinics/[slug] 452 頁（22 縣市 + 22×19 縣市-科別 ≈ 440+）
+  原本只連同層 /clinics/* 與 /tools/*，完全孤立於五維內容庫。
+  出站連結矩陣（抽樣 南投縣-不分科.html）：
+    /specialties=0、/diseases=0、/exams=0、/counties=0
+    /clinics=26（同層）、/institutions=1、/hospitals=1（Header）
+
+【三處新增連結】
+  P0-A：縣市-科別頁 → /specialties/{slug}
+    specialtyName 有值時，在「切換其他縣市」區塊之後顯示
+    「看{科別}科別導覽 →」按鈕（bg-teal-50 樣式）。
+    用 SPECIALTY_NAME_TO_SLUG 對照（39 鍵涵蓋 19 科）。
+
+  P0-B：所有 clinics 頁 → /counties/{slug}
+    「看{縣市}醫療資源報告 →」按鈕（bg-blue-50 樣式）。
+    用 counties.json 的 county→slug 對照：
+      countyName 經 normalizeCountyName（台→臺）後
+      與 counties.json 的 county 完全一致（22 筆）。
+      page 函式內加：
+        const countySlug = rawCounties.find(
+          (c) => c.county === countyName)?.slug;
+
+  P1：所有 clinics 頁頁尾加 <ContentHubLinks current="" />
+    current="" 時顯示五個內容庫全部（HUBS.filter 不排除任何）。
+    位置：診所列表 </section> 之後、</main> 之前，
+    包在 max-w-5xl 的 section 內。
+
+【alias 表補鍵】
+  lib/institutions/specialty-alias.ts 補「洗腎科」→ dialysis
+    （38 → 39 鍵）
+  原因：out/clinics 的科別名是無括號的「洗腎科」，
+    而 alias 表原本只有「洗腎科（腎臟科）」（specialties.json
+    的 name）。補上無括號版讓 clinics 頁對照能命中。
+  其餘 18 科（不分科、中醫一般科、兒科、內科、外科、婦產科、
+    家醫科、復健科、整形外科、泌尿科、牙科、皮膚科、眼科、
+    神經科、精神科、耳鼻喉科、職業醫學科、骨科）原本就一致。
+
+【page.tsx 變更】
+  app/clinics/[slug]/page.tsx：
+    1. import 加 3 行：
+       SPECIALTY_NAME_TO_SLUG、ContentHubLinks、rawCounties
+    2. page 函式內加 countySlug 計算（在 countyName/specialtyName
+       定義之後，用 lastIndexOf 定位 page 函式內的那一處）
+    3. 「切換其他縣市」區塊結尾錨點
+       （</div></div> + 空行 + </div></section>）後插入
+       P0-A + P0-B 兩個連結按鈕的 <div className="mt-4 ...">
+    4. 頁尾 </section></main> 之間插入 ContentHubLinks section
+  技術：content.replace(/\r\n/g, '\n') 正規化後處理；
+    多處錨點用 split().length-1 確認唯一出現才 replace。
+
+【驗證】
+  檔案總數：3,113（不變）
+  縣市-科別頁（南投縣-不分科、臺北市-內科、高雄市-耳鼻喉科）：
+    科別導覽=true、縣市報告=true、相關內容庫=true
+    →/specialties/ = 1、→/counties/ = 1
+    註：「耳鼻喉科」樣本命中（specialtyName 是無括號版）
+  縣市頁（南投縣、臺北市、高雄市）：
+    科別導覽=false（specialtyName 為空，正確不渲染）
+    縣市報告=true、相關內容庫=true
+  線上三頁抽查與本地一致。
+
+【commit】
+  18963ab  feat(seo): add specialties/counties/hub links on clinics
+           pages (direction 3)
+
+變更記錄 v5.16 (2026-12-29)
+  - 方向 3 完成（clinics 頁連結五維內容庫）
+  - specialty-alias.ts 補「洗腎科」（38 → 39 鍵）
+  - 檔案數 3,113 不變
+  - 四方向進度：方向 1/2/3 結案，方向 4（新內容擴充）待做
+
 ----------------------------------------------------------------
