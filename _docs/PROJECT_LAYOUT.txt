@@ -2874,4 +2874,116 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 檔案數 3,123 → 3,148
   - 四方向全部結案（方向 1/2/3 + 方向 4 B1/B2）
 
+
+----------------------------------------------------------------
+【63】v5.19：C 方向（疾病 ↔ guides 交叉連結）
+----------------------------------------------------------------
+【背景盤點】
+  疾病頁 → /guides：抽樣 5 頁各 1 個連結，但那是 Header 選單
+    的固定連結（非內容區塊）。
+  guide 頁 → /diseases：抽樣 5 頁各 0 個連結。
+  manifest 無 relatedDiseases 欄位。
+  → 疾病頁與 guide 頁之間雙向斷開，C 方向確認有缺口。
+
+【變更（6 個檔案）】
+  1. lib/guides/types.ts
+     GuideEntry 加 relatedDiseases?: string[]
+  2. lib/guides/manifest.ts
+     18 篇 guide 定義 relatedDiseases（對應 20+ 個疾病）
+     分兩次腳本：
+       第一次 10 篇（有 relatedGuides 的，在 relatedGuides 行後
+         插入 relatedDiseases）——成功 10 篇
+       第二次 8 篇（無 relatedGuides 的，改用 priority: 行後插入）
+         ——hypertension-guide、blood-sugar-guide、
+         liver-function-guide、kidney-function-guide、
+         urine-test-guide、blood-test-guide、child-medical-guide、
+         pregnancy-checkup-guide
+  3. components/guides/GuidePage.tsx（動態 guide 用）
+     - import rawDiseases from '@/data/diseases.json'
+     - 加 relatedDiseaseEntries 查詢
+     - 插「相關疾病」區塊於「延伸閱讀」之前
+       （連 /diseases/{slug}，含疾病名稱 + 摘要前 40 字）
+  4. app/guides/hypertension-guide/page.tsx（獨立 guide）
+     - import rawDiseases
+     - 加 relatedDiseases = ["hypertension"] 查詢
+     - 插「相關疾病」區塊於「返回就醫指南列表」之前
+  5. app/guides/blood-test-guide/page.tsx（獨立 guide）
+     - 同上，relatedDiseases = ["anemia", "iron-deficiency-anemia"]
+  6. app/diseases/[slug]/page.tsx
+     - import { guides } from "@/lib/guides/manifest"
+     - 加 relatedGuideEntries 查詢：
+       guides.filter((g) => g.relatedDiseases?.includes(disease.slug))
+     - 插「相關指南」區塊於「相關科別」section 之後
+       （連 /guides/{slug}，顯示 guide title）
+
+【guide → 疾病對照表（18 篇）】
+  hypertension-guide → hypertension
+  diabetes-management-guide → diabetes
+  asthma-management-guide → asthma, pediatric-asthma
+  chronic-kidney-disease-guide → chronic-kidney-disease
+  hyperlipidemia-guide → hyperlipidemia
+  lipid-profile-guide → hyperlipidemia
+  thyroid-function-guide → hyperthyroidism, hypothyroidism
+  blood-sugar-guide → diabetes
+  liver-function-guide → fatty-liver-disease, hepatitis-b,
+    hepatitis-c
+  kidney-function-guide → chronic-kidney-disease, kidney-stones
+  urine-test-guide → urinary-tract-infection, chronic-kidney-disease
+  blood-test-guide → anemia, iron-deficiency-anemia
+  elderly-medical-guide → dementia, alzheimers-disease,
+    parkinsons-disease
+  child-medical-guide → childhood-fever, enterovirus,
+    pediatric-asthma
+  pregnancy-checkup-guide → preeclampsia
+  discharge-prep-guide → stroke, heart-failure
+  hospitalization-prep-guide → pneumonia, appendicitis
+  emergency-guide → stroke, heart-failure
+
+【驗證】
+  檔案總數：3,148（不變，純 HTML 內容變化）
+  guide 頁（抽樣 + 獨立 2 篇）：
+    hypertension-guide：相關疾病=true、→/diseases/=1
+    blood-test-guide：相關疾病=true、→/diseases/=2
+    diabetes-management-guide：true、1
+    asthma-management-guide：true、2
+    hyperlipidemia-guide：true、1
+    liver-function-guide：true、3
+  疾病頁（反向查詢）：
+    hypertension：相關指南=true、→/guides/=1
+    diabetes：true、2（diabetes-management-guide +
+      blood-sugar-guide）
+    asthma：true、1
+    chronic-kidney-disease：true、3（chronic-kidney-disease-guide
+      + kidney-function-guide + urine-test-guide）
+    hyperlipidemia：true、2（hyperlipidemia-guide +
+      lipid-profile-guide）
+  無 relatedDiseases 的 guide（nhi-copayment、prescription、
+    registration）：相關疾病=false（正確不渲染）
+  線上 6 頁抽查通過（guide 3 頁 + disease 3 頁，全 200）
+
+【commit】
+  8d00f91  feat(seo): add disease↔guide cross-links (C direction)
+
+【踩坑記錄】
+  1. 兩個 GuidePage.tsx 同名：
+     content/guides/GuidePage.tsx（5,182 chars）——未被 import
+     components/guides/GuidePage.tsx（4,967 chars）——實際使用
+       （app/guides/[slug]/page.tsx import
+        '@/components/guides/GuidePage'）
+     先改錯檔案（content/guides/），build 驗證 guide 頁
+     相關疾病=false 才發現，修正後 git checkout 還原誤改的。
+     → 教訓：改元件前先確認 import 路徑，不要只看目錄找到
+       的第一個同名檔案。
+  2. 8 篇 guide 的 manifest 條目無 relatedGuides 欄位
+     （existing: true 的獨立 guide 或後期新增的），
+     第一次腳本以 relatedGuides 行為錨點失敗（跳過 8 篇），
+     改用 priority: 行作錨點補齊。
+
+變更記錄 v5.19 (2026-12-30)
+  - C 方向完成（疾病 ↔ guides 雙向交叉連結）
+  - 18 篇 guide 定義 relatedDiseases（對應 20+ 疾病）
+  - 16 動態 guide + 2 獨立 guide 的「相關疾病」區塊
+  - 全部疾病頁的「相關指南」區塊（反向查詢）
+  - 檔案數 3,148 不變
+
 ----------------------------------------------------------------
