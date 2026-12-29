@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { GuideContent, GuideEntry } from '@/lib/guides/types';
 import { guideCategories, guides } from '@/lib/guides/manifest';
+import rawDiseases from '@/data/diseases.json';
 import { TableOfContents } from './TableOfContents';
 
 const departmentLabels: Record<string, string> = {
@@ -29,6 +30,11 @@ export function GuidePage({
     entry.relatedGuides
       ?.map((slug) => guides.find((g) => g.slug === slug))
       .filter((g): g is GuideEntry => Boolean(g)) ?? [];
+  const allDiseases = rawDiseases as { slug: string; name: string; summary: string }[];
+  const relatedDiseaseEntries =
+    entry.relatedDiseases
+      ?.map((slug) => allDiseases.find((d) => d.slug === slug))
+      .filter((d): d is { slug: string; name: string; summary: string } => Boolean(d)) ?? [];
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-10">
@@ -118,6 +124,25 @@ export function GuidePage({
           >
             → 或到醫院搜尋頁
           </Link>
+        </section>
+      )}
+
+      {relatedDiseaseEntries.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-3 text-xl font-bold text-slate-900">相關疾病</h2>
+          <ul className="space-y-2">
+            {relatedDiseaseEntries.map((d) => (
+              <li key={d.slug}>
+                <Link
+                  href={`/diseases/${d.slug}`}
+                  className="text-blue-700 hover:underline font-medium"
+                >
+                  {d.name}
+                </Link>
+                <span className="text-sm text-slate-500 ml-2">— {d.summary.slice(0, 40)}…</span>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

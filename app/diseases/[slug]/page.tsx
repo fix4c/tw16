@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Header } from "../../components/Header";
 import rawData from "@/data/diseases.json";
 import { SPECIALTY_NAME_TO_SLUG } from "@/lib/institutions/specialty-alias";
+import { guides } from "@/lib/guides/manifest";
 
 type Disease = {
   slug: string;
@@ -76,6 +77,9 @@ export default async function DiseasePage({
   const { slug } = await params;
   const disease = diseaseMap.get(slug);
   if (!disease) notFound();
+  const relatedGuideEntries = guides.filter((g) =>
+    g.relatedDiseases?.includes(disease.slug)
+  );
 
   const url = `https://tw16.net/diseases/${disease.slug}`;
 
@@ -232,6 +236,24 @@ export default async function DiseasePage({
           </div>
           <p className="text-xs text-slate-400 mt-3">點科別可看科別導覽或查詢臺北市診所</p>
         </section>
+
+        {relatedGuideEntries.length > 0 && (
+          <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">
+            <h2 className="font-serif text-xl font-bold text-slate-900 mb-3">相關指南</h2>
+            <ul className="space-y-2">
+              {relatedGuideEntries.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={`/guides/${g.slug}`}
+                    className="text-teal-600 hover:underline font-medium"
+                  >
+                    {g.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {disease.faqs && disease.faqs.length > 0 && (
           <section className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm mb-6">

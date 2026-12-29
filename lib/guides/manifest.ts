@@ -138,6 +138,7 @@ export const guides: GuideEntry[] = [
       '哪些症狀應立即送急診？急診五級檢傷分類的等待時間與非緊急就醫的替代選擇，幫助你判斷正確的就醫路徑。',
     priority: 2,
     relatedGuides: ['hospital-level-guide', 'medical-department-guide'],
+    relatedDiseases: ['stroke', 'heart-failure'],
     faqs: [
       {
         q: '急診可以現場掛號嗎？還是要預約？',
@@ -473,6 +474,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '尿液檢查報告中的尿蛋白、尿糖、潛血分別代表什麼？數值異常時應該看哪一科、何時需要進一步檢查。',
     priority: 3,
+    relatedDiseases: ['urinary-tract-infection', 'chronic-kidney-disease'],
     departmentSlugs: ['nephrology', 'urology'],
     faqs: [
       {
@@ -505,6 +507,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       'AST、ALT、GGT 偏高代表什麼？肝功能檢查常見指標的意義、可能原因與就醫科別選擇。',
     priority: 3,
+    relatedDiseases: ['fatty-liver-disease', 'hepatitis-b', 'hepatitis-c'],
     departmentSlugs: ['gastroenterology'],
     faqs: [
       {
@@ -537,6 +540,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '肌酸酐與 eGFR 怎麼解讀？腎功能檢查常見指標、慢性腎臟病分期概念與何時該看腎臟科。',
     priority: 3,
+    relatedDiseases: ['chronic-kidney-disease', 'kidney-stones'],
     departmentSlugs: ['nephrology'],
     faqs: [
       {
@@ -569,6 +573,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '空腹血糖與糖化血色素（HbA1c）代表什麼？糖尿病前期的判斷、追蹤頻率與就醫時機。',
     priority: 3,
+    relatedDiseases: ['diabetes'],
     departmentSlugs: ['endocrinology'],
     faqs: [
       {
@@ -604,6 +609,7 @@ export const guides: GuideEntry[] = [
       '帶長輩看診前該準備什麼？如何整理多重用藥、與醫師有效溝通，以及高齡者就醫的常見注意事項。',
     priority: 2,
     relatedGuides: ['chronic-prescription-guide', 'drug-interaction-guide'],
+    relatedDiseases: ['dementia', 'alzheimers-disease', 'parkinsons-disease'],
     faqs: [
       {
         q: '帶長輩看診要準備什麼？',
@@ -635,6 +641,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '小朋友發燒、腹瀉什麼時候該掛急診？兒童就醫的科別選擇、急診警訊與預防接種時程重點。',
     priority: 2,
+    relatedDiseases: ['childhood-fever', 'enterovirus', 'pediatric-asthma'],
     departmentSlugs: ['pediatrics'],
     faqs: [
       {
@@ -667,6 +674,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '產檢時程怎麼安排？各階段檢查項目與就醫前準備，以及孕婦就醫時應主動告知的事項。',
     priority: 3,
+    relatedDiseases: ['preeclampsia'],
     departmentSlugs: ['obstetrics-gynecology'],
     faqs: [
       {
@@ -703,6 +711,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['endocrinology'],
     relatedGuides: ['blood-sugar-guide', 'chronic-prescription-guide'],
+    relatedDiseases: ['diabetes'],
     faqs: [
       {
         q: '血糖多久量一次？',
@@ -760,6 +769,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '抽血前要空腹嗎？常見抽血檢驗項目與報告重點，以及檢驗前的準備事項。',
     priority: 3,
+    relatedDiseases: ['anemia', 'iron-deficiency-anemia'],
     existing: true,
     faqs: [],
   },
@@ -782,6 +792,7 @@ export const guides: GuideEntry[] = [
     metaDescription:
       '血壓怎麼量才準？高血壓的用藥原則、生活調整與定期追蹤重點。',
     priority: 2,
+    relatedDiseases: ['hypertension'],
     existing: true,
     faqs: [],
   },
@@ -817,6 +828,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['family-medicine', 'internal-medicine'],
     relatedGuides: ['lipid-profile-guide', 'chronic-kidney-disease-guide'],
+    relatedDiseases: ['hyperlipidemia'],
     faqs: [
       { q: '高血脂一定要吃藥嗎？', a: '不一定。醫師會先評估整體心血管風險；若風險不高，通常會先建議生活型態調整並在一段時間後重測。實際是否用藥依醫師評估。' },
       { q: '高血脂有症狀嗎？', a: '多數高血脂沒有明顯症狀，常在健康檢查或就醫抽血時才發現，因此需要定期檢查。' },
@@ -834,6 +846,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['internal-medicine', 'dialysis'],
     relatedGuides: ['hyperlipidemia-guide', 'kidney-function-guide'],
+    relatedDiseases: ['chronic-kidney-disease'],
     faqs: [
       { q: '腎功能不好一定要洗腎嗎？', a: '不一定。多數患者在早期至中期透過控制血糖血壓、飲食調整與規律追蹤可延緩惡化，是否需要透析由醫師評估。' },
       { q: '腎臟病患者可以吃蛋白質嗎？', a: '可以，但需依期別與個人狀況調整攝取量，建議諮詢醫師或營養師。' },
@@ -851,6 +864,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['internal-medicine', 'family-medicine'],
     relatedGuides: ['child-medical-guide'],
+    relatedDiseases: ['asthma', 'pediatric-asthma'],
     faqs: [
       { q: '氣喘會好嗎？', a: '氣喘是慢性疾病，多數人需長期控制；部分兒童隨年齡成長症狀可能改善，但仍需依醫師評估追蹤。' },
       { q: '沒有症狀就可以停藥嗎？', a: '不建議自行停藥。控制型藥物針對氣道慢性發炎，停藥後發炎可能持續存在，增加急性發作風險。' },
@@ -868,6 +882,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['family-medicine', 'internal-medicine'],
     relatedGuides: ['hyperlipidemia-guide'],
+    relatedDiseases: ['hyperlipidemia'],
     faqs: [
       { q: '血脂檢查一定要空腹嗎？', a: '部分血脂項目（尤其三酸甘油酯）建議空腹受檢，實際要求依各院所與醫師指示。' },
       { q: '膽固醇偏低有關係嗎？', a: '膽固醇過低較少見，可能與營養、甲狀腺或其他疾病有關，若明顯偏低建議由醫師評估。' },
@@ -885,6 +900,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['internal-medicine', 'family-medicine'],
     relatedGuides: ['hyperlipidemia-guide'],
+    relatedDiseases: ['hyperthyroidism', 'hypothyroidism'],
     faqs: [
       { q: 'TSH 偏高就一定是甲狀腺低下嗎？', a: '不一定。TSH 偏高需搭配 Free T4 與症狀綜合判讀，部分情形可能是暫時性變化，請由醫師確認。' },
       { q: '甲狀腺檢查需要空腹嗎？', a: '一般甲狀腺功能抽血不要求空腹，若同時安排其他需空腹的檢查，依院所指示辦理。' },
@@ -953,6 +969,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['family-medicine'],
     relatedGuides: ['discharge-prep-guide', 'first-visit-guide'],
+    relatedDiseases: ['pneumonia', 'appendicitis'],
     faqs: [
       { q: '住院一定要有人陪病嗎？', a: '依病情與院所規定而異。部分情形可自理，部分情形建議有家屬或陪病人員協助，實際可與護理站討論。' },
       { q: '住院期間可以服用自己帶的藥嗎？', a: '不建議自行服用院外藥物。住院期間用藥應由醫護人員評估與安排，若有自備藥物請主動告知。' },
@@ -970,6 +987,7 @@ export const guides: GuideEntry[] = [
     priority: 2,
     departmentSlugs: ['family-medicine'],
     relatedGuides: ['hospitalization-prep-guide', 'chronic-prescription-guide'],
+    relatedDiseases: ['stroke', 'heart-failure'],
     faqs: [
       { q: '出院後可以馬上回原本的診所嗎？', a: '可依出院摘要與醫師建議安排。部分情形需先回醫院回診追蹤，之後再由診所接手；實際依醫師指示。' },
       { q: '出院準備服務要另外申請嗎？', a: '可主動向醫護人員詢問。部分院所在出院前會評估照護需求並提供轉介，實際流程依各院規定。' },

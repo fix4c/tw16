@@ -1,7 +1,8 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "../../components/Header";
-import { ShareButtons } from "../../components/ShareButtons"; 
+import { ShareButtons } from "../../components/ShareButtons";
+import rawDiseases from "@/data/diseases.json"; 
 
 export const metadata: Metadata = {
   title: "高血壓日常控制指南 | 台灣醫療入口",
@@ -14,6 +15,10 @@ export const metadata: Metadata = {
 };
 
 export default function HypertensionGuidePage() {
+  const allDiseases = rawDiseases as { slug: string; name: string; summary: string }[];
+  const relatedDiseases = ["hypertension"]
+    .map((slug) => allDiseases.find((d) => d.slug === slug))
+    .filter((d): d is { slug: string; name: string; summary: string } => Boolean(d));
   // 👇 醫療結構化數據
   const jsonLd = {
     "@context": "https://schema.org",
@@ -131,6 +136,22 @@ export default function HypertensionGuidePage() {
               </div>
             </div>
           </div>
+
+          {relatedDiseases.length > 0 && (
+            <div className="mt-8 pt-6 border-t border-slate-100">
+              <h2 className="text-xl font-bold text-slate-900 mb-3">相關疾病</h2>
+              <ul className="space-y-2">
+                {relatedDiseases.map((d) => (
+                  <li key={d.slug}>
+                    <Link href={`/diseases/${d.slug}`} className="text-teal-600 hover:underline font-medium">
+                      {d.name}
+                    </Link>
+                    <span className="text-sm text-slate-500 ml-2">— {d.summary.slice(0, 40)}…</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <div className="mt-12 pt-8 border-t border-slate-100">
             <Link href="/guides" className="text-sm font-bold text-teal-700 hover:underline">

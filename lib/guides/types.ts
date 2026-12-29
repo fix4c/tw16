@@ -19,6 +19,7 @@ export type GuideEntry = {
   priority: 1 | 2 | 3;
   departmentSlugs?: string[];
   relatedGuides?: string[];
+  relatedDiseases?: string[];
   existing?: boolean;
   faqs: GuideFaq[];
 };
