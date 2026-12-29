@@ -4,6 +4,9 @@ import fs from "node:fs";
 import path from "node:path";
 import rawData from "@/data/clinics.json";
 import { Header } from "../../components/Header";
+import rawCounties from "@/data/counties.json";
+import { ContentHubLinks } from "../../components/ContentHubLinks";
+import { SPECIALTY_NAME_TO_SLUG } from "@/lib/institutions/specialty-alias";
 
 type Clinic = {
   name: string;
@@ -233,6 +236,7 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
   const [rawCounty, ...rawSpecs] = decodedSlug.split("-");
   const countyName = normalizeCountyName(rawCounty);
   const specialtyName = rawSpecs.join("-");
+  const countySlug = (rawCounties as { county: string; slug: string }[]).find((c) => c.county === countyName)?.slug;
 
   const allCounties = Array.from(new Set(clinics.map((c) => getCountyFromAddress(c.address)))).filter(c => c !== "其他").sort();
 
@@ -294,6 +298,25 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
                 </Link>
               ))}
             </div>
+          </div>
+
+          <div className="mt-4 flex flex-wrap gap-2 text-sm">
+            {specialtyName && SPECIALTY_NAME_TO_SLUG[specialtyName] && (
+              <Link
+                href={`/specialties/${SPECIALTY_NAME_TO_SLUG[specialtyName]}`}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-teal-50 border border-teal-200 text-teal-700 hover:bg-teal-100 transition-colors font-medium"
+              >
+                看{specialtyName}科別導覽 →
+              </Link>
+            )}
+            {countySlug && (
+              <Link
+                href={`/counties/${countySlug}`}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-blue-700 hover:bg-blue-100 transition-colors font-medium"
+              >
+                看{countyName}醫療資源報告 →
+              </Link>
+            )}
           </div>
 
         </div>
@@ -375,6 +398,10 @@ export default async function ClinicLocationPage({ params }: { params: Promise<{
             僅顯示前 30 筆，請使用上方「返回全台搜尋」進行更精準的篩選。
           </p>
         )}
+      </section>
+
+      <section className="max-w-5xl mx-auto px-6 pb-8 w-full">
+        <ContentHubLinks current="" />
       </section>
 
       </main>

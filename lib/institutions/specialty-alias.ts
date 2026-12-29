@@ -20,6 +20,7 @@ export const SPECIALTY_NAME_TO_SLUG: Record<string, string> = {
   "整形外科": "plastic-surgery",
   "職業醫學科": "occupational-medicine",
   "洗腎科（腎臟科）": "dialysis",
+  "洗腎科": "dialysis",
   "牙科": "dentistry",
   "中醫一般科": "traditional-chinese-medicine",
   // 語意 alias（保守版：僅無爭議對應）
