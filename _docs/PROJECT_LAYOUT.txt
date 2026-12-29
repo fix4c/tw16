@@ -2740,4 +2740,138 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 檔案數 3,113 不變
   - 四方向進度：方向 1/2/3 結案，方向 4（新內容擴充）待做
 
+
+----------------------------------------------------------------
+【61】v5.17：方向 4 B1（guides 擴充 +10）
+----------------------------------------------------------------
+【第一批 5 篇（commit c777ce1）】
+  chronic-disease 分類：
+    hyperlipidemia-guide（高血脂管理指南）
+    chronic-kidney-disease-guide（慢性腎臟病管理指南）
+    asthma-management-guide（氣喘管理指南）
+  report-reading 分類：
+    lipid-profile-guide（血脂報告判讀指南）
+    thyroid-function-guide（甲狀腺功能判讀指南）
+
+【第二批 5 篇（commit 5c039a0）】
+  special-groups 分類：
+    foreigner-medical-guide（外籍人士就醫指南）
+    disability-medical-guide（身心障礙者就醫指南）
+    rural-medical-guide（偏鄉就醫指南）
+  process 分類：
+    hospitalization-prep-guide（住院準備指南）
+    discharge-prep-guide（出院準備指南）
+
+【guides 總數變化】
+  28 → 33 篇（7 獨立 page.tsx + 26 動態 [slug]）
+  分類分布：
+    chronic-disease：1 → 4
+    report-reading：5 → 7
+    special-groups：3 → 6（動態）
+    process：5 → 7
+
+【每篇 guide 需改 4 處】
+  1. content/guides/{slug}.tsx
+     新檔，export const content: GuideContent
+     GuideContent 型別（lib/guides/types.ts）：
+       intro: ReactNode（單段 <p>，約 80–120 字）
+       highlights: string[]（3–4 條摘要）
+       body: ReactNode（多個 <h2> + <ul className="list-disc
+         space-y-1 pl-6"> + FAQ <h3>）
+  2. content/guides/registry.ts
+     import { content as xxxGuide } from './{slug}';
+     Record 加 '{slug}': xxxGuide
+  3. lib/guides/manifest.ts
+     guides 陣列加 GuideEntry（slug/category/title/seoTitle/
+     metaDescription/priority/departmentSlugs/relatedGuides/faqs）
+     動態 guide 不寫 existing（或 existing: false）
+  4. app/sitemap.ts
+     guides URL 是硬編碼字串陣列（非自動讀 manifest），
+     需手動加 '/guides/{slug}'
+
+【驗證】
+  檔案總數：3,113 → 3,123（+10）
+  5 個新 guide 頁（231–235 KB）含「這篇指南」+「常見問題」
+  sitemap 含 5 個新 URL
+  /guides 索引頁列出（動態從 manifest 讀，自動包含）
+  線上 5 頁抽查通過（HTTP 200）
+
+【踩坑記錄】
+  1. 簡體字殘留需修正：
+     hyperlipidemia-guide.tsx 的「怎么」→「怎麼」
+     discharge-prep-guide.tsx 的「马上」→「馬上」
+  2. 簡體字檢查清單含繁簡同形字（南、高、白、西、方、程、
+     段、史、向）造成 21 個假陽性——這些字繁簡同形，不是簡體
+  3. manifest 陣列結尾錨點 `    ],\n  },\n];` 唯一匹配
+     （其他 guide 條目後接 `{` 不是 `];`），可用 split 計數確認
+
+變更記錄 v5.17 (2026-12-29)
+  - 方向 4 B1 完成（guides +10，兩批各 5 篇）
+  - 檔案數 3,113 → 3,123
+  - guides 總數 28 → 33 篇
+
+----------------------------------------------------------------
+【62】v5.18：方向 4 B2（疾病知識庫 100 → 125）
+----------------------------------------------------------------
+【新增 25 個疾病（5 批各 5 個）】
+  血液疾病（+4）：iron-deficiency-anemia（缺鐵性貧血）、
+    thalassemia（地中海貧血）、leukemia（白血病）、
+    thrombocytopenia（血小板低下）
+  兒科疾病（+5）：pediatric-asthma（兒童氣喘）、
+    pediatric-pneumonia（兒童肺炎）、hand-foot-mouth-disease
+    （手足口症）、pediatric-diarrhea（兒童腹瀉與脫水）、
+    neonatal-jaundice（新生兒黃疸）
+  婦科疾病（+3）：pelvic-inflammatory-disease（骨盆腔發炎）、
+    vaginitis（陰道炎）、preeclampsia（妊娠高血壓）
+  癌症（+3）：thyroid-cancer（甲狀腺癌）、oral-cancer（口腔癌）、
+    cervical-cancer（子宮頸癌）
+  腸胃疾病（+2）：fatty-liver-disease（脂肪肝）、
+    appendicitis（闌尾炎）
+  神經疾病（+2）：tension-headache（緊縮性頭痛）、
+    bell-palsy（顏面神經麻痺）
+  眼科疾病（+2）：amblyopia（弱視）、
+    subconjunctival-hemorrhage（結膜下出血）
+  皮膚疾病（+2）：contact-dermatitis（接觸性皮膚炎）、
+    vitiligo（白斑）
+  骨骼肌肉疾病（+2）：carpal-tunnel-syndrome（腕隧道症候群）、
+    ankylosing-spondylitis（僵直性脊椎炎）
+
+【分類分布變化】
+  血液 1→5、兒科 2→7、婦科 5→8、癌症 6→9、腸胃 8→10、
+  神經 7→9、眼科 7→9、皮膚 6→8、骨骼肌肉 6→8
+
+【變更方式（只改 1 個檔案）】
+  data/diseases.json：JSON.parse → push 5 筆 → JSON.stringify(dis,
+  null, 2) 寫回（2 空格縮排，與原格式一致）
+  sitemap 的 diseaseUrls 從 rawDiseases 讀 → 自動包含
+  app/diseases/[slug]/page.tsx 的 generateStaticParams 從
+  diseases.json 讀 → 自動生成頁面
+  （不需改 sitemap.ts 或 page.tsx）
+
+【驗證】
+  檔案總數：3,123 → 3,148（+25）
+  25 個新疾病頁存在（232–235 KB）
+  抽樣 5 頁含「常見症狀」+「就醫警訊」
+  sitemap 25 / 25 個新疾病 URL
+  /diseases 索引頁列出
+  線上 5 頁抽查通過（HTTP 200）
+
+【commit】
+  cf6b334  feat(content): expand disease knowledge base 100→125
+           (direction 4 B2)
+           （commit message 筆誤「100→25」，實際 100→125）
+
+【注意】
+  新疾病的 relatedSpecialties 有部分名稱不在 SPECIALTY_NAME_TO_SLUG
+  （風濕免疫科、急診科、腫瘤科、血液科、腸胃內科等），
+  這些連結會走 /clinics/臺北市-{科別} fallback（方向 2 第一批的
+  設計），不影響功能。
+  SPECIALTY_NAME_TO_SLUG 目前 39 鍵（19 精確 + 19 語意 alias +
+  1 補「洗腎科」）。
+
+變更記錄 v5.18 (2026-12-29)
+  - 方向 4 B2 完成（疾病知識庫 100 → 125）
+  - 檔案數 3,123 → 3,148
+  - 四方向全部結案（方向 1/2/3 + 方向 4 B1/B2）
+
 ----------------------------------------------------------------
