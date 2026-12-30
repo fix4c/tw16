@@ -2986,4 +2986,233 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 全部疾病頁的「相關指南」區塊（反向查詢）
   - 檔案數 3,148 不變
 
+
+----------------------------------------------------------------
+【64】v5.20：疾病 125→150 + guides 33→38
+----------------------------------------------------------------
+【疾病 +25（5 批各 5，commit fbd6ef9）】
+  心血管 +4：atrial-fibrillation（心房顫動）、
+    myocardial-infarction（心肌梗塞）、
+    valvular-heart-disease（瓣膜性心臟病）、
+    aortic-dissection（主動脈剝離）
+  精神 +4：panic-disorder（恐慌症）、ocd（強迫症）、
+    ptsd（創傷後壓力症候群）、eating-disorder（飲食障礙）
+  泌尿 +4：prostatitis（攝護腺炎）、
+    erectile-dysfunction（勃起功能障礙）、
+    overactive-bladder（膀胱過動症）、
+    acute-kidney-injury（急性腎損傷）
+  血液 +3：hemophilia（血友病）、lymphoma（淋巴癌）、
+    multiple-myeloma（多發性骨髓瘤）
+  兒科 +3：pediatric-eczema（兒童異位性皮膚炎）、
+    pediatric-obesity（兒童肥胖）、
+    pediatric-sleep-disorder（兒童睡眠障礙）
+  其他 +3：hearing-loss（聽力損失）、sleep-disorder（睡眠障礙）、
+    halitosis（口臭）
+  眼科 +2：stye（針眼）、retinal-tear（視網膜裂孔）
+  癌症 +2：pancreatic-cancer（胰臟癌）、
+    esophageal-cancer（食道癌）
+  分類分布變化：心血管 7→11、精神 6→10、泌尿 6→10、
+    血液 5→8、兒科 7→10、其他 5→8、眼科 9→11、癌症 9→11
+
+【guides +5（commit fbd6ef9）】
+  medication-safety +3（4→7）：
+    antibiotic-use-guide（抗生素正確使用指南）
+    painkiller-safety-guide（止痛藥安全使用指南）
+    herbal-supplement-guide（保健食品與中藥交互作用指南）
+  nhi-rights +2（5→7）：
+    nhi-reimbursement-guide（健保自費與差額負擔指南）
+    medical-record-guide（病歷與檢查報告取得指南）
+  guides 33 → 38 篇（7 獨立 + 31 動態）
+  新增 5 篇的 relatedDiseases 不設（用藥安全/健保權益類，
+    無特定疾病對應）——與 nhi-*、prescription 等相同
+
+【驗證】
+  檔案數：3,148 → 3,178（+30：疾病 +25 + guides +5）
+  5 個新 guide 頁（229–233 KB）含「這篇指南」+「常見問題」
+  sitemap 含 5 個新 guide URL
+  /guides 索引頁列出 5 個新 guide
+  新 guide 頁「相關疾病」= false（無 relatedDiseases，正確）
+
+【踩坑記錄】
+  1. 簡體字殘留需修正：
+     myocardial-infarction FAQ「用药」→「用藥」
+     panic-disorder summary「不适」→「不適」
+     arrhythmia FAQ「吃药」→「吃藥」
+  2. 簡體字檢查清單含繁簡同形字（周、何、程、任、金、石、夏、
+     付、雷、毛、戴、孔、向）造成 13 個假陽性——皆為正確繁體
+  3. push 被拒（遠端有 0c79041 每日自動更新），git pull --rebase
+     後重放，commit 1633c21 → fbd6ef9
+
+變更記錄 v5.20 (2026-12-30)
+  - 疾病 125→150（+25）、guides 33→38（+5）
+  - 檔案數 3,148 → 3,178
+
+----------------------------------------------------------------
+【65】v5.21：醫院詳細頁 84 頁（/hospitals/[slug]）
+----------------------------------------------------------------
+【背景】
+  app/hospitals/page.tsx 是 13,545 chars 的 "use client" 元件，
+  有前端篩選/搜尋/評論投票/地理排序，84 家醫院列在同一頁
+  （357 KB），但無醫院詳細頁。
+
+【新增】
+  1. app/hospitals/[slug]/page.tsx（新檔，84 頁）
+     - generateStaticParams 回傳 84 個 id
+     - 基本資訊：層級、地區、地址、電話（tel: 連結）
+     - 掛號連結按鈕（外連 registrationUrl，
+       target="_blank" rel="noopener noreferrer"）
+     - 相關連結：縣市醫療資源報告（/counties/{slug}）、
+       縣市診所列表（/clinics/{縣市}）、科別導覽（/specialties）
+     - JSON-LD：Hospital schema（address/telephone）
+       + BreadcrumbList（3 項）
+     - canonical + og:image + twitter:*
+     - countySlug 用 counties.json 的 county→slug 對照
+       （normalizeCounty 把「台」轉「臺」）
+  2. app/hospitals/page.tsx
+     醫院名包 <Link href={`/hospitals/${h.id}`}>
+     （h3 內，84 個連結）
+  3. app/sitemap.ts
+     加 rawHospitals import + hospitalUrls（84 個 URL）
+
+【驗證】
+  檔案數：3,178 → 3,262（+84）
+  醫院詳細頁（ntuh/vghtpe/cch）：221 KB、含「基本資訊」+
+    「相關連結」+「前往掛號網站」
+  sitemap 含 84 個 /hospitals/{id} URL
+  線上：hospital ntuh/vghtpe 200、hospitals 索引頁
+    /hospitals/{id} 連結數 = 84
+
+【踩坑記錄】
+  1. app/hospitals/[slug]/ 目錄不存在，writeFileSync 報 ENOENT
+     → 需先 fs.mkdirSync(dir, { recursive: true })
+  2. sitemap 的 return 語句結尾無分號（...countyUrls] 而非
+     ...countyUrls];），regex /return \[([^\]]+)\];/ 匹配失敗
+     → 改用字串錨點 ...countyUrls] 與 \nreturn [...] 
+  3. 驗證腳本 regex /href="\/hospitals\/[a-z0-9-]+"/g 太嚴
+     （只匹配小寫）→ 顯示 40 個連結，實際用 [^"]+ 確認 84/84
+     無重複
+
+【commit】
+  f29d0b9  feat(seo): add 84 hospital detail pages with index
+           links and sitemap
+
+變更記錄 v5.21 (2026-12-30)
+  - 醫院詳細頁 84 頁完成（+84 檔案）
+  - 檔案數 3,178 → 3,262
+
+----------------------------------------------------------------
+【66】v5.22：效能/SEO 審計 + canonical 修復
+----------------------------------------------------------------
+【審計結果】
+  HTML >1MB：0 個（v4.4 已修醫療器材 city 頁）
+  HTML >500KB：258 個（medical-device district 頁，最大 792 KB）
+    → 可選優化機會（v4.4 只修 city 頁，district 頁未動）
+  JSON-LD：7 類頁面全有（各 2 個 application/ld+json）
+    涵蓋 diseases/guides/hospitals/counties/specialties/exams/symptoms
+  圖片 alt：首頁 <img> 1 個（Header logo），0 缺失
+  sitemap：3,182 URL vs 3,218 HTML，差 35：
+    - 33 個空 city 頁（institutions 某 category 在該縣市 0 筆）
+      正確排除（與 §v4.0 district 頁邏輯一致，非 bug）
+    - 1 個 Google 驗證檔 + 1 個 _not-found（不需 sitemap）
+
+【canonical 缺口（已修）】
+  審計抽樣發現：
+  - 首頁（out/index.html）：canonical=false
+  - 7 篇獨立 guide（existing: true，手寫 page.tsx）：
+    canonical=false
+  動態 guide（走 [slug]）有 canonical（generateMetadata 有設）
+
+  修復：
+  1. app/page.tsx：加 import type { Metadata } 與
+     export const metadata: Metadata = {
+       alternates: { canonical: "https://tw16.net" },
+     };
+  2. 7 篇獨立 guide 的 metadata 加
+     alternates: { canonical: "https://tw16.net/guides/{slug}" }
+     7 篇：registration-guide、nhi-card-guide、blood-test-guide、
+     health-checkup-guide、hypertension-guide、
+     new-resident-guide、cross-strait-guide
+  註：diabetes-management-guide 先前被誤判為獨立 guide
+    （用 seg.includes('existing: true') 判斷，segment 切到
+    下一筆的 existing），實際是動態 guide，不需加
+
+【驗證】
+  檔案數：3,262 不變
+  首頁 canonical=true
+  7 篇獨立 guide canonical=true
+
+【commit】
+  bd61dc3  fix(seo): add canonical to homepage and 7 standalone
+           guides
+
+變更記錄 v5.22 (2026-12-30)
+  - 效能/SEO 審計完成
+  - canonical 修復（首頁 + 7 獨立 guide）
+  - 檔案數 3,262 不變
+
+----------------------------------------------------------------
+【67】v5.23：JSON district 同步 2,800 筆
+----------------------------------------------------------------
+【背景（承接 §v5.12）】
+  v5.12 記錄「已知資料層不一致」：
+  resolveDistrict 先從 address 解析，失敗才 fallback 到 JSON
+  district。JSON district 舊值不影響 render（address 解析成功時
+  不讀 JSON district），但直接讀 JSON 的人會被誤導。
+
+【盤點】
+  掃描 99,971 筆機構：
+    使用 fallback（address 解析失敗 → 依賴 JSON district）：228 筆
+    不一致：3,028 筆（含 undefined vs null 差異）
+  精確分類：
+    一致：96,943
+    需同步（JSON district 有值但不正確）：1,667
+    emptyDistrict（JSON district 為 ""）：1,134
+    noDistrictKey（JSON 無 district 欄位）：223
+    resolvedNull（JSON 有值但 resolveDistrict 回 null）：4
+
+【做法 A：資料層同步（不改 districts.ts 程式碼）】
+  腳本對 13 個 JSON 的每筆機構：
+  1. 複製 parseFromAddress 邏輯（與 districts.ts 相同）
+  2. address 解析成功者（d 有值）：若 JSON district !== d
+     → 寫回 i.district = d
+  3. address 解析失敗者（d 為 null）：continue 不動
+
+  同步結果（13 個 JSON 全有變更）：
+    health-center 2、pharmacy 106、long-term-care 924、
+    animal-hospital 41、nursing-home 7、home-nursing 55、
+    medical-lab 33、mental-rehab 30、postpartum-care 3、
+    nursery 194、blood-donation 5、smoking-cessation 211、
+    medical-device 1189
+    合計 2,800 筆
+
+【驗證】
+  重跑分類：
+    一致 96,943 → 99,743（+2,800）
+    需同步 1,667 → 0
+    emptyDistrict 1,134 → 2
+    noDistrictKey 223 → 222
+    resolvedNull 4 → 4（不變）
+  git diff --stat lib/institutions/districts.ts：無輸出
+    （程式碼零變動）
+  檔案數：3,262 不變（address 與 resolveDistrict 邏輯都沒動
+    → render 結果必然一致）
+
+【未處理（記錄用）】
+  noDistrictKey 222 筆：address 解析失敗（如衛生所地址
+    「國豐三街123號4樓」無行政區），無從補
+  resolvedNull 4 筆：animal-hospital 的「_新竹市」「新竹市」
+    （district === city → null）
+  emptyDistrict 2 筆：邊界
+
+【commit】
+  67cc173  fix(data): sync 2800 institution district fields with
+           resolveDistrict result
+
+變更記錄 v5.23 (2026-12-30)
+  - JSON district 同步 2,800 筆（做法 A，不改程式碼）
+  - 需同步 1,667 → 0、emptyDistrict 1,134 → 2
+  - 檔案數 3,262 不變
+  - 本輪四大項全部結案（疾病/guides 擴充、醫院頁、審計、
+    district 同步）
+
 ----------------------------------------------------------------
