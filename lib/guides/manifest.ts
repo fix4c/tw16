@@ -995,6 +995,91 @@ export const guides: GuideEntry[] = [
       { q: '有長照需求怎麼銜接？', a: '可透過各縣市長期照顧管理中心申請評估與轉介，或於出院前詢問院所的出院準備服務。' },
     ],
   },
+  {
+    slug: 'antibiotic-use-guide',
+    category: 'medication-safety',
+    title: '抗生素正確使用指南：常見迷思、療程與副作用',
+    seoTitle: '抗生素正確使用指南：常見迷思、療程與副作用｜tw16.net',
+    metaDescription:
+      '整理抗生素的正確使用觀念、常見迷思、副作用與抗藥性問題，幫助你與醫師共同做出合適的用藥決定。',
+    priority: 2,
+    departmentSlugs: ['family-medicine'],
+    relatedGuides: ['drug-interaction-guide', 'prescription-guide'],
+    faqs: [
+      { q: '感冒要吃抗生素嗎？', a: '多數感冒是病毒引起，抗生素對病毒無效。是否需抗生素由醫師評估。' },
+      { q: '抗生素療程一定要吃完嗎？', a: '多數情況建議依醫囑完成療程，避免細菌殘留或抗藥性。是否調整療程請與醫師討論。' },
+      { q: '抗生素可以跟牛奶一起吃嗎？', a: '部分抗生素會與牛奶或含鈣食物影響吸收，實際依藥物種類而異，服用前可詢問醫師或藥師。' },
+      { q: '吃抗生素會影響避孕藥效果嗎？', a: '部分抗生素可能影響避孕藥效果，實際依藥物種類而異，建議與醫師或藥師確認。' },
+    ],
+  },
+  {
+    slug: 'painkiller-safety-guide',
+    category: 'medication-safety',
+    title: '止痛藥安全使用指南：種類、劑量與副作用',
+    seoTitle: '止痛藥安全使用指南：種類、劑量與副作用｜tw16.net',
+    metaDescription:
+      '整理常見止痛藥的類型、正確使用方式、副作用與注意事項，幫助你安全用藥。',
+    priority: 2,
+    departmentSlugs: ['family-medicine'],
+    relatedGuides: ['drug-interaction-guide', 'chronic-kidney-disease-guide'],
+    faqs: [
+      { q: '止痛藥可以空腹吃嗎？', a: '部分止痛藥建議飯後服用以減少腸胃不適，實際依藥品說明或醫師藥師指示。' },
+      { q: '止痛藥吃多了會怎樣？', a: '過量可能造成肝臟、腎臟或腸胃傷害，嚴重時可能危及生命。應依建議劑量使用，若不慎過量請立即就醫。' },
+      { q: '頭痛可以長期吃止痛藥嗎？', a: '不建議長期自行服用。過度使用止痛藥可能導致藥物過度使用性頭痛，若頭痛頻繁建議就醫評估。' },
+      { q: '止痛藥和酒精可以一起嗎？', a: '服用止痛藥期間應避免過量飲酒，以免增加肝臟負擔。' },
+    ],
+  },
+  {
+    slug: 'herbal-supplement-guide',
+    category: 'medication-safety',
+    title: '保健食品與中藥交互作用指南：使用注意事項',
+    seoTitle: '保健食品與中藥交互作用指南：使用注意事項｜tw16.net',
+    metaDescription:
+      '整理保健食品與中藥可能與西藥交互作用的風險、使用注意事項與就醫時應告知的資訊。',
+    priority: 2,
+    departmentSlugs: ['family-medicine'],
+    relatedGuides: ['drug-interaction-guide'],
+    faqs: [
+      { q: '保健食品可以取代藥物嗎？', a: '不建議。保健食品與中藥不應取代醫師開立的藥物，若有調整需求請與醫師討論。' },
+      { q: '中藥與西藥可以一起吃嗎？', a: '部分中藥與西藥可能交互作用，建議間隔服用並告知醫師與藥師，由專業人員評估。' },
+      { q: '如何判斷保健食品是否安全？', a: '選購時注意產品標示、來源與許可字號，避免來路不明產品；若有疑慮可諮詢醫師或藥師。' },
+      { q: '哪些人要特別注意保健食品？', a: '慢性病患者、孕婦與哺乳婦女、手術前後患者，以及正在服用多種藥物者應特別注意並告知醫師。' },
+    ],
+  },
+  {
+    slug: 'nhi-reimbursement-guide',
+    category: 'nhi-rights',
+    title: '健保自費與差額負擔指南：常見項目與確認方式',
+    seoTitle: '健保自費與差額負擔指南：常見項目與確認方式｜tw16.net',
+    metaDescription:
+      '整理健保給付與自費的差異、差額負擔、常見自費項目與就醫前的確認方式。',
+    priority: 2,
+    departmentSlugs: ['family-medicine'],
+    relatedGuides: ['nhi-copayment-guide', 'hospitalization-prep-guide'],
+    faqs: [
+      { q: '自費項目一定要做嗎？', a: '不一定。醫師建議自費項目時，可詢問必要性、風險與替代方案，再共同決定。' },
+      { q: '健保不給付的項目可以申請補助嗎？', a: '部分情形可能有其他補助或商業保險理賠，實際依各項規定與保單內容。' },
+      { q: '如何查詢健保給付規定？', a: '可透過健保署網站、健保快易通 APP 或向院所詢問，實際規定以健保署公告為準。' },
+      { q: '商業保險可以理賠自費項目嗎？', a: '部分自費項目可能可申請商業保險理賠，實際依保單內容與理賠條件，就醫前可先確認。' },
+    ],
+  },
+  {
+    slug: 'medical-record-guide',
+    category: 'nhi-rights',
+    title: '病歷與檢查報告取得指南：申請方式與注意事項',
+    seoTitle: '病歷與檢查報告取得指南：申請方式與注意事項｜tw16.net',
+    metaDescription:
+      '整理如何取得病歷與檢查報告、常見申請方式、費用與注意事項。',
+    priority: 2,
+    departmentSlugs: ['family-medicine'],
+    relatedGuides: ['first-visit-guide', 'nhi-app-guide'],
+    faqs: [
+      { q: '可以申請家人的病歷嗎？', a: '需依規定辦理，通常需委託書與相關證明文件，實際依各院規定。' },
+      { q: '病歷申請要多久？', a: '依各院規定與資料複雜度而異，建議提前申請並確認工作天數。' },
+      { q: '健保快易通可以看到所有病歷嗎？', a: '健保快易通可查詢部分就醫與用藥紀錄，完整病歷仍需向院所申請。' },
+      { q: '病歷與檢查報告可以作為第二意見參考嗎？', a: '可以。取得報告後可作為轉診、尋求第二意見或後續追蹤的參考資料。' },
+    ],
+  },
 ];
 
 export const guideSlugs = guides.map((g) => g.slug);

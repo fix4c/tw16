@@ -30,6 +30,11 @@ import { content as disabilityMedicalGuide } from './disability-medical-guide';
 import { content as ruralMedicalGuide } from './rural-medical-guide';
 import { content as hospitalizationPrepGuide } from './hospitalization-prep-guide';
 import { content as dischargePrepGuide } from './discharge-prep-guide';
+import { content as antibioticUseGuide } from './antibiotic-use-guide';
+import { content as painkillerSafetyGuide } from './painkiller-safety-guide';
+import { content as herbalSupplementGuide } from './herbal-supplement-guide';
+import { content as nhiReimbursementGuide } from './nhi-reimbursement-guide';
+import { content as medicalRecordGuide } from './medical-record-guide';
 
 export const guideContent: Record<string, GuideContent> = {
   'hospital-level-guide': hospitalLevelGuide,
@@ -63,6 +68,11 @@ export const guideContent: Record<string, GuideContent> = {
   'rural-medical-guide': ruralMedicalGuide,
   'hospitalization-prep-guide': hospitalizationPrepGuide,
   'discharge-prep-guide': dischargePrepGuide,
+  'antibiotic-use-guide': antibioticUseGuide,
+  'painkiller-safety-guide': painkillerSafetyGuide,
+  'herbal-supplement-guide': herbalSupplementGuide,
+  'nhi-reimbursement-guide': nhiReimbursementGuide,
+  'medical-record-guide': medicalRecordGuide,
 };
 
 export function getGuideContent(slug: string): GuideContent | undefined {
