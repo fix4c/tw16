@@ -5,6 +5,7 @@ import { ShareButtons } from "../../components/ShareButtons";
 import rawDiseases from "@/data/diseases.json"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/hypertension-guide" },
   title: "高血壓日常控制指南 | 台灣醫療入口",
   description: "高血壓是沈默的殺手。了解如何正確量血壓、飲食控制（得舒飲食），以及何時應該就醫。",
   openGraph: {

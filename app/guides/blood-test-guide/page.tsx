@@ -5,6 +5,7 @@ import { ShareButtons } from "../../components/ShareButtons";
 import rawDiseases from "@/data/diseases.json"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/blood-test-guide" },
   title: "看懂常規抽血報告 | 台灣醫療入口",
   description: "抽血報告紅字代表生病了嗎？帶你讀懂肝功能（GPT）、腎功能（eGFR）與血脂肪（膽固醇）的常見指標。",
 };

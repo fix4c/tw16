@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { ShareButtons } from "../../components/ShareButtons"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/nhi-card-guide" },
   title: "健保卡遺失換發指南 | 台灣醫療入口",
   description: "健保卡不見了怎麼辦？三種補辦管道、需要文件與無卡就醫解決方案。",
 };

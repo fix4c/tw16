@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { ShareButtons } from "../../components/ShareButtons"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/registration-guide" },
   title: "全台醫院掛號指南 | 台灣醫療入口",
   description: "搞懂台灣醫院掛號流程！從網路掛號、現場號、轉診到各大醫院系統差異，幫助您節省候診時間。",
 };

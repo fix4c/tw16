@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { ShareButtons } from "../../components/ShareButtons"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/health-checkup-guide" },
   title: "看懂健康檢查報告 | 台灣醫療入口",
   description: "健檢報告紅字解析，帶你讀懂常見血液、肝腎功能與三高數據。",
 };

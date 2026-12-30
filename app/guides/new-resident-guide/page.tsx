@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { ShareButtons } from "../../components/ShareButtons"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/new-resident-guide" },
   title: "新住民就醫指南 | 台灣醫療入口",
   description: "新住民與外籍移工在台就醫指南，包含健保卡申辦、就醫流程與友善醫療資源。",
 };

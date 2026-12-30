@@ -4,6 +4,7 @@ import { Header } from "../../components/Header";
 import { ShareButtons } from "../../components/ShareButtons"; 
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net/guides/cross-strait-guide" },
   title: "兩岸醫療面面觀 | 台灣醫療入口",
   description: "台灣民眾赴大陸就醫，或大陸同胞來台就醫的實用指南。涵蓋健保給付、就醫流程與醫療資源導航。",
 };

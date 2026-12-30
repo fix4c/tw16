@@ -6,6 +6,11 @@ import { DynamicHealthDashboard } from "./components/DynamicHealthDashboard";
 import { PersonalizedBadge } from "@/components/news/PersonalizedBadge";
 import NewsLink from "@/components/news/NewsLink";
 import { getSiteStats } from "@/lib/site-stats";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://tw16.net" },
+};
 
 const data = rawData as HeadlineFeed;
 
