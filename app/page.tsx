@@ -6,6 +6,12 @@ import { DynamicHealthDashboard } from "./components/DynamicHealthDashboard";
 import { PersonalizedBadge } from "@/components/news/PersonalizedBadge";
 import NewsLink from "@/components/news/NewsLink";
 import { getSiteStats } from "@/lib/site-stats";
+import { guides } from "@/lib/guides/manifest";
+import rawHospitals from "@/data/hospitals.json";
+import rawCounties from "@/data/counties.json";
+import rawExams from "@/data/exams.json";
+import rawSpecialties from "@/data/specialties.json";
+import rawDiseases from "@/data/diseases.json";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -205,6 +211,78 @@ export default function HomePage() {
               <span className="font-bold text-indigo-900 text-sm">症狀查科別</span>
               <span className="text-xs text-indigo-600 mt-1">快速找到科別</span>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 醫療知識庫（兩層目錄） */}
+      <section className="max-w-5xl mx-auto px-6 pt-10 pb-4 w-full">
+        <div className="flex items-center gap-3 mb-4">
+          <span className="h-1 w-8 bg-teal-500 rounded-full"></span>
+          <p className="text-xs font-bold tracking-widest text-teal-700 uppercase">醫療知識庫</p>
+        </div>
+        <h2 className="font-serif text-2xl md:text-3xl font-bold text-slate-900 leading-tight mb-3">
+          從疾病、檢查到就醫指南，一次看懂
+        </h2>
+        <p className="text-slate-600 leading-relaxed mb-6 max-w-2xl">
+          除了查詢院所，本站也整理了完整的醫療知識內容，幫助你在就醫前後都能獲得實用資訊。
+        </p>
+
+        {/* 第一層：六個內容庫 */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mb-6">
+          <Link href="/diseases" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">🔬</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">疾病知識庫</span>
+            <span className="block text-xs text-slate-500 mt-1">{(rawDiseases as unknown[]).length} 篇疾病說明</span>
+          </Link>
+          <Link href="/guides" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">📋</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">就醫指南</span>
+            <span className="block text-xs text-slate-500 mt-1">{guides.length} 篇就醫指南</span>
+          </Link>
+          <Link href="/specialties" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">🏥</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">科別導覽</span>
+            <span className="block text-xs text-slate-500 mt-1">{(rawSpecialties as unknown[]).length} 個科別介紹</span>
+          </Link>
+          <Link href="/exams" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">🩺</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">檢查解讀</span>
+            <span className="block text-xs text-slate-500 mt-1">{(rawExams as unknown[]).length} 項檢查說明</span>
+          </Link>
+          <Link href="/counties" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">🗺️</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">縣市醫療資源</span>
+            <span className="block text-xs text-slate-500 mt-1">{(rawCounties as unknown[]).length} 縣市報告</span>
+          </Link>
+          <Link href="/hospitals" className="group bg-white rounded-2xl p-4 border border-slate-100 shadow-sm hover:border-teal-400 hover:shadow-md transition-all">
+            <span className="block text-2xl mb-1">🏨</span>
+            <span className="block font-bold text-slate-900 group-hover:text-teal-700">醫院詳細頁</span>
+            <span className="block text-xs text-slate-500 mt-1">{((rawHospitals as { hospitals: unknown[] }).hospitals).length} 家醫院資訊</span>
+          </Link>
+        </div>
+
+        {/* 第二層：熱門疾病 + 熱門指南 */}
+        <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+          <p className="text-sm font-bold text-slate-600 mb-3">熱門疾病</p>
+          <div className="flex flex-wrap gap-2 mb-5">
+            <Link href="/diseases/hypertension" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">高血壓</Link>
+            <Link href="/diseases/diabetes" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">糖尿病</Link>
+            <Link href="/diseases/common-cold" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">感冒</Link>
+            <Link href="/diseases/asthma" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">氣喘</Link>
+            <Link href="/diseases/insomnia" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">失眠</Link>
+            <Link href="/diseases/gerd" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">胃食道逆流</Link>
+            <Link href="/diseases/migraine" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">偏頭痛</Link>
+            <Link href="/diseases/atopic-dermatitis" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">異位性皮膚炎</Link>
+          </div>
+          <p className="text-sm font-bold text-slate-600 mb-3">熱門就醫指南</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/guides/hospital-level-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">醫院分級怎麼選</Link>
+            <Link href="/guides/first-visit-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">第一次看診準備</Link>
+            <Link href="/guides/referral-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">轉診指南</Link>
+            <Link href="/guides/emergency-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">急診與門診怎麼選</Link>
+            <Link href="/guides/nhi-copayment-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">健保部分負擔</Link>
+            <Link href="/guides/hypertension-guide" className="px-3 py-1.5 text-sm rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-teal-400 hover:text-teal-700 transition-colors">高血壓指南</Link>
           </div>
         </div>
       </section>
