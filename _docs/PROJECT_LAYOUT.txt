@@ -3215,4 +3215,104 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
   - 本輪四大項全部結案（疾病/guides 擴充、醫院頁、審計、
     district 同步）
 
+
+----------------------------------------------------------------
+【68】v5.24：首頁兩層目錄曝光
+----------------------------------------------------------------
+【背景】
+  首頁原本只曝光「機構查詢」與「症狀導航」兩個入口，
+  過去幾輪累積的六大內容庫完全沒在首頁出現：
+    疾病 150 篇、指南 38 篇、科別 19 科、檢查 25 項、
+    縣市 22、醫院詳細頁 84 家
+  → 首頁資訊架構沒反映網站的實際深度。
+
+【變更（只改 app/page.tsx）】
+  1. import 補 6 行：
+     rawDiseases、rawSpecialties、rawExams、rawCounties、
+     rawHospitals、guides（from lib/guides/manifest）
+  2. 插入「醫療知識庫」兩層導覽區塊（依類別找機構之後、
+     今日醫療大事之前）：
+     第一層：6 個內容庫卡片（圖示 + 標題 + 動態數量 + 說明）
+       🔬 疾病知識庫（(rawDiseases as unknown[]).length 篇）
+       📋 就醫指南（guides.length 篇）
+       🏥 科別導覽（19 科）
+       🩺 檢查解讀（25 項）
+       🗺️ 縣市醫療資源（22 縣市）
+       🏨 醫院詳細頁（84 家）
+       數量從資料 .length 動態計算，未來擴充自動更新
+     第二層：熱門內容標籤
+       熱門疾病 8 個：高血壓、糖尿病、感冒、氣喘、失眠、
+         胃食道逆流、偏頭痛、異位性皮膚炎
+       熱門就醫指南 6 個：醫院分級怎麼選、第一次看診準備、
+         轉診指南、急診與門診怎麼選、健保部分負擔、高血壓指南
+
+【驗證】
+  檔案數：3,262 不變
+  首頁含「醫療知識庫」= true
+  6 內容庫連結全 true（/diseases、/guides、/specialties、
+    /exams、/counties、/hospitals）
+  熱門疾病連結 8 / 8
+  熱門指南連結 6 / 6
+  線上首頁：200、含醫療知識庫/疾病知識庫/就醫指南/熱門疾病/
+    熱門就醫指南全 true
+
+【commit】
+  5b3ec3b  feat(home): add two-level medical knowledge hub navigation
+
+變更記錄 v5.24 (2026-12-31)
+  - 首頁兩層目錄曝光（6 內容庫卡片 + 8 熱門疾病 + 6 熱門指南）
+  - 檔案數 3,262 不變
+
+----------------------------------------------------------------
+【69】v5.25：Header 導覽重整（全站選單改任務導向）
+----------------------------------------------------------------
+【背景】
+  使用者反映「目錄沒變化」——Header 選單仍是 3 組：
+    找醫療（醫院掛號/院所查詢/機構總覽/口碑排行）
+    健康工具（症狀查科別/BMI計算）
+    知識（就醫指南）
+  「知識」只有 /guides 一篇，內容庫完全不在 Header。
+
+【關鍵發現：Header 是資料驅動】
+  app/components/Header.tsx 讀 config/site.ts 的 NAV_GROUPS：
+    {NAV_GROUPS.map((group) =>
+      group.links.length === 1 ? (單一連結) : (下拉選單)
+    )}
+  桌面版與手機版（漢堡選單）都讀同一份 NAV_GROUPS
+  → 改 Header.tsx 無效，需改 config/site.ts
+
+【變更（只改 config/site.ts）】
+  NAV_GROUPS 從 3 組 → 5 組（任務導向，非內容類型導向）：
+  1. 找院所 ▾（4）：診所與醫院查詢、醫院詳細頁、機構總覽、
+     縣市醫療資源
+  2. 醫療知識 ▾（4）：疾病知識庫、科別導覽、檢查解讀、就醫指南
+  3. 健康工具 ▾（5）：症狀查科別、AI 分診助手、BMI 計算、
+     每日飲水量、三高記錄
+  4. 排行榜（1）：口碑排行（links.length === 1 → 單一連結無下拉）
+  5. 關於 ▾（3）：關於本站、免責聲明、隱私權政策
+  保留 NAV_LINKS、TOOL_LINKS 不動（可能被其他元件使用）
+
+【設計理由】
+  一級選單 = 使用者主要任務（不超過 6 個）
+  二級選單 = 該任務下的具體路徑
+  過去完全不在 Header 的內容庫現在全有入口：
+    /diseases、/specialties、/exams、/counties、/hospitals
+
+【驗證】
+  檔案數：3,262 不變（純 HTML 內容變化，全站每頁 Header 都更新）
+  首頁 + 疾病頁 + 指南頁：新選單=true（找院所/醫療知識）
+    /diseases、/specialties、/exams、/counties 連結全 true
+  線上首頁：200、含找院所/醫療知識/疾病知識庫/科別導覽/
+    檢查解讀/縣市醫療資源全 true
+
+【commit】
+  8b4d703  feat(nav): reorganize header navigation with medical
+           knowledge hub
+
+變更記錄 v5.25 (2026-12-31)
+  - Header 導覽重整（3 組 → 5 組任務導向）
+  - 內容庫全進 Header（/diseases、/specialties、/exams、
+    /counties、/hospitals）
+  - 檔案數 3,262 不變
+
 ----------------------------------------------------------------
