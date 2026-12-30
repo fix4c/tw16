@@ -26,23 +26,43 @@ export const TOOL_LINKS = [
 // 分組導航（Header 使用）。只有一個連結的群組，桌面版會直接顯示為一般連結。
 export const NAV_GROUPS = [
   {
-    label: "找醫療",
+    label: "找院所",
     links: [
-      { href: "/hospitals", label: "醫院掛號" },
-      { href: "/clinics", label: "院所查詢" },
+      { href: "/clinics", label: "診所與醫院查詢" },
+      { href: "/hospitals", label: "醫院詳細頁" },
       { href: "/institutions", label: "機構總覽" },
-      { href: "/rankings", label: "口碑排行" },
+      { href: "/counties", label: "縣市醫療資源" },
+    ],
+  },
+  {
+    label: "醫療知識",
+    links: [
+      { href: "/diseases", label: "疾病知識庫" },
+      { href: "/specialties", label: "科別導覽" },
+      { href: "/exams", label: "檢查解讀" },
+      { href: "/guides", label: "就醫指南" },
     ],
   },
   {
     label: "健康工具",
     links: [
       { href: "/tools/symptoms", label: "症狀查科別" },
-      { href: "/tools/bmi", label: "BMI計算" },
+      { href: "/tools/assistant", label: "AI 分診助手" },
+      { href: "/tools/bmi", label: "BMI 計算" },
+      { href: "/tools/water", label: "每日飲水量" },
+      { href: "/tools/health-tracker", label: "三高記錄" },
     ],
   },
   {
-    label: "知識",
-    links: [{ href: "/guides", label: "就醫指南" }],
+    label: "排行榜",
+    links: [{ href: "/rankings", label: "口碑排行" }],
+  },
+  {
+    label: "關於",
+    links: [
+      { href: "/about", label: "關於本站" },
+      { href: "/disclaimer", label: "免責聲明" },
+      { href: "/privacy", label: "隱私權政策" },
+    ],
   },
 ];
