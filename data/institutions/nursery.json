@@ -4930,7 +4930,7 @@
       "address": "嘉義市東區保義路20號",
       "phone": "(05)2773603",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "50",
         "type": "私立",
@@ -4943,7 +4943,7 @@
       "address": "嘉義市西區大吉街108號1-3樓",
       "phone": "(05)2841486",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "capacity": "23",
         "type": "私立",
@@ -4956,7 +4956,7 @@
       "address": "嘉義市東區大雅路234巷25號",
       "phone": "(05)2715229",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "64",
         "type": "私立",
@@ -4969,7 +4969,7 @@
       "address": "嘉義市東區軍輝路98、100、102號1~2樓",
       "phone": "(05)2397602",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "71",
         "type": "私立",
@@ -4982,7 +4982,7 @@
       "address": "嘉義市西區大華路150號",
       "phone": "(05)2858852",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "capacity": "62",
         "type": "私立",
@@ -4995,7 +4995,7 @@
       "address": "嘉義市西區中興路188、190號1~2樓",
       "phone": "(05)2911842",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "capacity": "65",
         "type": "私立",
@@ -5008,7 +5008,7 @@
       "address": "嘉義市西區國揚一街20號3樓",
       "phone": "(05)2312667",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "capacity": "52",
         "type": "公辦民營",
@@ -5021,7 +5021,7 @@
       "address": "嘉義市東區大業街57號",
       "phone": "(05)2252358",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "52",
         "type": "公辦民營",
@@ -5034,7 +5034,7 @@
       "address": "嘉義市東區林森東路722-16號",
       "phone": "(05)2780569",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "28",
         "type": "公辦民營",
@@ -5047,7 +5047,7 @@
       "address": "嘉義市東區林森東路151號(國立嘉義大學林森校區)",
       "phone": "(05)2763008",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "12",
         "type": "公辦民營",
@@ -5060,7 +5060,7 @@
       "address": "嘉義市西區德安路2號2樓",
       "phone": "(05)2810006",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "capacity": "12",
         "type": "公辦民營",
@@ -5099,7 +5099,7 @@
       "address": "臺南市北區大興街517號1-2樓",
       "phone": "(06)3505950",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "20",
         "quasiPublic": "是",
@@ -5112,7 +5112,7 @@
       "address": "臺南市北區南園街109巷5號1-3樓",
       "phone": "(06)2743016",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "17",
         "quasiPublic": "否",
@@ -5125,7 +5125,7 @@
       "address": "臺南市北區文成二街212巷21弄2號1-3樓",
       "phone": "(06)2835295",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "47",
         "quasiPublic": "是",
@@ -5138,7 +5138,7 @@
       "address": "臺南市北區大豐里1鄰武聖路6號",
       "phone": "(06)3582623",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "20",
         "quasiPublic": "是",
@@ -5151,7 +5151,7 @@
       "address": "臺南市北區賢北街38號1樓",
       "phone": "(06)2597796",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "66",
         "quasiPublic": "是",
@@ -5164,7 +5164,7 @@
       "address": "臺南市北區南園街127巷50之1號",
       "phone": "(06)2002719",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "58",
         "quasiPublic": "是",
@@ -5177,7 +5177,7 @@
       "address": "臺南市北區育德一街330號2-3樓",
       "phone": "(06)2828001",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "57",
         "quasiPublic": "是",
@@ -5190,7 +5190,7 @@
       "address": "臺南市北區北成路481巷50號1-2樓",
       "phone": "(06)3589802",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "28",
         "quasiPublic": "是",
@@ -5203,7 +5203,7 @@
       "address": "臺南市北區東豐路166號1樓",
       "phone": "(06)2095110",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "60",
         "quasiPublic": "是",
@@ -5216,7 +5216,7 @@
       "address": "臺南市北區海安路三段818號1-2樓",
       "phone": "(06)2516611",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "35",
         "quasiPublic": "是",
@@ -5229,7 +5229,7 @@
       "address": "臺南市北區大和路252號1-3樓",
       "phone": "(06)3585509",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "29",
         "quasiPublic": "是",
@@ -5242,7 +5242,7 @@
       "address": "臺南市北區大和路252號1-3樓",
       "phone": "(06)3585509",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "112.08.29歇業",
         "quasiPublic": "",
@@ -5255,7 +5255,7 @@
       "address": "臺南市北區海安路三段176號1-2樓",
       "phone": "(06)3587379",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "32",
         "quasiPublic": "是",
@@ -5268,7 +5268,7 @@
       "address": "臺南市北區林森路三段197號1-2樓",
       "phone": "(06)2743016",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "capacity": "112.06.30歇業",
         "quasiPublic": "",
@@ -5424,7 +5424,7 @@
       "address": "臺南市東區德光里22鄰崇學路59巷7、9號1樓",
       "phone": "(06)3351491",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "37",
         "quasiPublic": "是",
@@ -5437,7 +5437,7 @@
       "address": "臺南市東區裕興街77號1-3樓",
       "phone": "(06)3314293",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "20",
         "quasiPublic": "是",
@@ -5450,7 +5450,7 @@
       "address": "臺南市東區龍山街57號1-3樓",
       "phone": "(06)2895388",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "63",
         "quasiPublic": "是",
@@ -5463,7 +5463,7 @@
       "address": "臺南市東區崇善路642號1-3樓",
       "phone": "(06)2890883",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "64",
         "quasiPublic": "是",
@@ -5476,7 +5476,7 @@
       "address": "臺南市東區崇善路646號1-2樓",
       "phone": "(06)2890883",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "33",
         "quasiPublic": "是",
@@ -5489,7 +5489,7 @@
       "address": "臺南市東區崇信里21鄰中華東路3段44巷41號1-2樓",
       "phone": "(06)2686821",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "30",
         "quasiPublic": "是",
@@ -5502,7 +5502,7 @@
       "address": "臺南市東區東區裕英街101之1號1-2樓",
       "phone": "(06)3316367",
       "city": "臺南市",
-      "district": "東區東區",
+      "district": "東區",
       "extra": {
         "capacity": "33",
         "quasiPublic": "是",
@@ -5515,7 +5515,7 @@
       "address": "臺南市東區崇明路300號1-2樓",
       "phone": "(06)2600609",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "35",
         "quasiPublic": "是",
@@ -5528,7 +5528,7 @@
       "address": "臺南市東區東寧路562號2樓、2樓-1",
       "phone": "(06)2006156",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "43",
         "quasiPublic": "是",
@@ -5541,7 +5541,7 @@
       "address": "臺南市東區崇善九街60號2樓",
       "phone": "(06)2675009",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "17",
         "quasiPublic": "是",
@@ -5554,7 +5554,7 @@
       "address": "臺南市東區文化二街70號1-2樓",
       "phone": "(06)2680144",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "46",
         "quasiPublic": "是",
@@ -5567,7 +5567,7 @@
       "address": "臺南市東區東智街77號1-2樓",
       "phone": "(06)2890183",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "94",
         "quasiPublic": "是",
@@ -5580,7 +5580,7 @@
       "address": "臺南市東區崇善九街43號1-2樓",
       "phone": "(06)2898717",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "44",
         "quasiPublic": "否",
@@ -5593,7 +5593,7 @@
       "address": "臺南市東區榮譽街95號2-3樓",
       "phone": "(06)2908872",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "72",
         "quasiPublic": "是",
@@ -5606,7 +5606,7 @@
       "address": "臺南市東區崇學路203巷9號1-2樓(含夾層)",
       "phone": "(06)2891588",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "67",
         "quasiPublic": "是",
@@ -5619,7 +5619,7 @@
       "address": "臺南市東區裕孝三街8號1樓",
       "phone": "(06)3310860",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "58",
         "quasiPublic": "是",
@@ -5632,7 +5632,7 @@
       "address": "臺南市東區崇善十六街111巷37號1-3樓",
       "phone": "(06)2906000",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "capacity": "80",
         "quasiPublic": "是",
@@ -5853,7 +5853,7 @@
       "address": "臺南市南區金華路2段147巷56號1-3樓",
       "phone": "(06)2637941",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "capacity": "40",
         "quasiPublic": "是",
@@ -5866,7 +5866,7 @@
       "address": "臺南市南區金華路一段460巷1號1-2樓",
       "phone": "(06)2646789",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "capacity": "50",
         "quasiPublic": "是",
@@ -5879,7 +5879,7 @@
       "address": "臺南市南區福吉三街2號1-3樓",
       "phone": "(06)2200708",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "capacity": "77",
         "quasiPublic": "否",
@@ -5892,7 +5892,7 @@
       "address": "臺南市南區萬年五街40巷20號1樓",
       "phone": "(06)2623686",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "capacity": "49",
         "quasiPublic": "是",
@@ -5905,7 +5905,7 @@
       "address": "臺南市南區夏林路154號1-3樓",
       "phone": "(06)2637588",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "capacity": "50",
         "quasiPublic": "是",
@@ -6672,7 +6672,7 @@
       "address": "臺南市新市區新市里10鄰中正路321之2號、321之3號(2樓)",
       "phone": "(06)5890505",
       "city": "臺南市",
-      "district": "新市區新市",
+      "district": "新市區",
       "extra": {
         "capacity": "47",
         "quasiPublic": "否",
@@ -8258,7 +8258,7 @@
       "address": "臺北市南港區市民大道8段369號2樓之1",
       "phone": "",
       "city": "臺北市",
-      "district": "南港區市",
+      "district": "南港區",
       "extra": {
         "code": "AWA00027637",
         "unifiedId": "88127144",
@@ -8927,7 +8927,7 @@
       "address": "臺北市信義區市府路1號2樓南區",
       "phone": "",
       "city": "臺北市",
-      "district": "信義區市",
+      "district": "信義區",
       "extra": {
         "code": "AWA00031812",
         "unifiedId": "42526885",
@@ -9003,7 +9003,7 @@
       "address": "臺中市北區美德街470號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00021597",
         "unifiedId": "82396297",
@@ -9042,7 +9042,7 @@
       "address": "臺中市東區一心街327巷13號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "BWA00021777",
         "unifiedId": "88618562",
@@ -9094,7 +9094,7 @@
       "address": "臺中市南區東興路一段101號1、2、3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00021830",
         "unifiedId": "47615231",
@@ -9224,7 +9224,7 @@
       "address": "臺中市西區精誠路304巷5號(1-3樓及地下室)",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00026231",
         "unifiedId": "92234027",
@@ -9263,7 +9263,7 @@
       "address": "臺中市西區五權三街79巷9號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00028798",
         "unifiedId": "38974559",
@@ -9289,7 +9289,7 @@
       "address": "臺中市南區建國南路一段226號1樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00029968",
         "unifiedId": "82514702",
@@ -9341,7 +9341,7 @@
       "address": "臺中市東區樂業一路151號3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "BWA00031181",
         "unifiedId": "92341482",
@@ -9471,7 +9471,7 @@
       "address": "臺中市南區國光路261號1樓(書香樓)",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00031433",
         "unifiedId": "93415047",
@@ -9627,7 +9627,7 @@
       "address": "臺中市北區北平路一段62號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00031604",
         "unifiedId": "38903936",
@@ -9705,7 +9705,7 @@
       "address": "臺中市北區中清路一段100號3樓之3",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00031668",
         "unifiedId": "88422814",
@@ -9874,7 +9874,7 @@
       "address": "臺中市東區東區育英路51號1-3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "東區東區",
+      "district": "東區",
       "extra": {
         "code": "BWA00031820",
         "unifiedId": "72459379"
@@ -9885,7 +9885,7 @@
       "address": "臺中市清水區鎮政路99巷10號",
       "phone": "",
       "city": "臺中市",
-      "district": "清水區鎮",
+      "district": "清水區",
       "extra": {
         "code": "BWA00031839",
         "unifiedId": "82542904",
@@ -9924,7 +9924,7 @@
       "address": "臺中市西區華美西街一段70巷8號3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00031884",
         "unifiedId": "47586242",
@@ -10002,7 +10002,7 @@
       "address": "臺中市南區忠明南路918號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00031956",
         "unifiedId": "72365443",
@@ -10067,7 +10067,7 @@
       "address": "臺中市北區梅川西路四段149號1.2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032009",
         "unifiedId": "72399561",
@@ -10119,7 +10119,7 @@
       "address": "臺中市西區梅川東路一段42號1、2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032045",
         "unifiedId": "82518236",
@@ -10171,7 +10171,7 @@
       "address": "臺中市北區永定一街41號1-2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032081",
         "unifiedId": "82399695",
@@ -10184,7 +10184,7 @@
       "address": "臺中市北區中華路二段195號2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032090",
         "unifiedId": "82483686",
@@ -10210,7 +10210,7 @@
       "address": "臺中市南區工學三街25號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00032117",
         "unifiedId": "72577642",
@@ -10223,7 +10223,7 @@
       "address": "臺中市北區益華街21號1樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032126",
         "unifiedId": "72592192",
@@ -10236,7 +10236,7 @@
       "address": "臺中市西區精誠三十街41號1-2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032135",
         "unifiedId": "72589437",
@@ -10260,7 +10260,7 @@
       "address": "臺中市西區五權西六街168號1-2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032153",
         "unifiedId": "82370304",
@@ -10286,7 +10286,7 @@
       "address": "臺中市東區大智路359號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "BWA00032180",
         "unifiedId": "82576636",
@@ -10312,7 +10312,7 @@
       "address": "臺中市北區太平路74號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032207",
         "unifiedId": "85985753",
@@ -10416,7 +10416,7 @@
       "address": "臺中市西區三民路1段199號2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032298",
         "unifiedId": "87231915",
@@ -10624,7 +10624,7 @@
       "address": "臺中市北區忠太東路55之1號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032487",
         "unifiedId": "39159956",
@@ -10650,7 +10650,7 @@
       "address": "臺中市北區文化街3號1、2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032504",
         "unifiedId": "47226789",
@@ -10689,7 +10689,7 @@
       "address": "臺中市北區太原路二段261號1、2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032531",
         "unifiedId": "47363946",
@@ -10715,7 +10715,7 @@
       "address": "臺中市北區永興街315巷22之1號1-2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032559",
         "unifiedId": "47355592",
@@ -10741,7 +10741,7 @@
       "address": "臺中市西區大墩十街26號1-3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032577",
         "unifiedId": "47446003",
@@ -10806,7 +10806,7 @@
       "address": "臺中市南區南陽街22-1號1.2.3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00032621",
         "unifiedId": "47558941",
@@ -10858,7 +10858,7 @@
       "address": "臺中市西區東興路三段144號1、2、3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032667",
         "unifiedId": "47569291",
@@ -10884,7 +10884,7 @@
       "address": "臺中市西區華美街35號1、2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032685",
         "unifiedId": "39889905",
@@ -10962,7 +10962,7 @@
       "address": "臺中市北區太原路二段257號1.2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032757",
         "unifiedId": "38892207",
@@ -10988,7 +10988,7 @@
       "address": "臺中市西區大同街180號1-2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00032775",
         "unifiedId": "38914336",
@@ -11118,7 +11118,7 @@
       "address": "臺中市東區進化路221巷25號1F",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "BWA00032892",
         "unifiedId": "39910077",
@@ -11131,7 +11131,7 @@
       "address": "臺中市南區工學路13之1號1、2、3樓及13號1、2、3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00032900",
         "unifiedId": "17734604",
@@ -11144,7 +11144,7 @@
       "address": "臺中市南區文心南十路195號1、2F",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00032919",
         "unifiedId": "39753267",
@@ -11170,7 +11170,7 @@
       "address": "臺中市北區31鄰民權路534號1-3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00032937",
         "unifiedId": "13527800",
@@ -11261,7 +11261,7 @@
       "address": "臺中市西區西區大忠南街2號1-3樓(含地下室)",
       "phone": "",
       "city": "臺中市",
-      "district": "西區西區",
+      "district": "西區",
       "extra": {
         "code": "BWA00033008",
         "unifiedId": "98750456"
@@ -11298,7 +11298,7 @@
       "address": "臺中市西區精誠路197號2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00033035",
         "unifiedId": "95850023",
@@ -11337,7 +11337,7 @@
       "address": "臺中市北區進化路476號1、2、3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00033062",
         "unifiedId": "21427488",
@@ -11465,7 +11465,7 @@
       "address": "臺中市西區貴和街25號1-3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00033161",
         "unifiedId": "45674584",
@@ -11504,7 +11504,7 @@
       "address": "臺中市南區復興路一段439號3樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "BWA00033198",
         "unifiedId": "38778923",
@@ -11556,7 +11556,7 @@
       "address": "臺中市西區17鄰大昌街191號",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "BWA00033233",
         "unifiedId": "38901141",
@@ -11582,7 +11582,7 @@
       "address": "臺中市北區天津路一段132號1.2樓",
       "phone": "",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "BWA00033251",
         "unifiedId": "39780813",
@@ -11801,7 +11801,7 @@
       "address": "臺南市北區大和路252號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00022071",
         "unifiedId": "88917169",
@@ -11905,7 +11905,7 @@
       "address": "臺南市北區北門路二段591號2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00026671",
         "unifiedId": "73502206",
@@ -11957,7 +11957,7 @@
       "address": "臺南市東區14鄰榮譽街95號2-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00029263",
         "unifiedId": "85580789",
@@ -11970,7 +11970,7 @@
       "address": "臺南市北區東豐路166號1樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00030991",
         "unifiedId": "89043299",
@@ -11983,7 +11983,7 @@
       "address": "臺南市北區北成路481巷50號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00032269",
         "unifiedId": "85592384",
@@ -11996,7 +11996,7 @@
       "address": "臺南市南區臺南市南區金華路2段147巷56號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "南區臺南市",
+      "district": "南區",
       "extra": {
         "code": "DWA00033295",
         "unifiedId": "36889016"
@@ -12031,7 +12031,7 @@
       "address": "臺南市東區臺南市東區中華東路三段44巷41號",
       "phone": "",
       "city": "臺南市",
-      "district": "東區臺南市",
+      "district": "東區",
       "extra": {
         "code": "DWA00033330",
         "unifiedId": "37627321"
@@ -12042,7 +12042,7 @@
       "address": "臺南市東區崇學路59巷7號、9號1樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033349",
         "unifiedId": "14536193",
@@ -12055,7 +12055,7 @@
       "address": "臺南市北區臺南市北區武聖路6號",
       "phone": "",
       "city": "臺南市",
-      "district": "北區臺南市",
+      "district": "北區",
       "extra": {
         "code": "DWA00033358",
         "unifiedId": "37637897"
@@ -12090,7 +12090,7 @@
       "address": "臺南市北區臺南市北區大興街517號1+2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "北區臺南市",
+      "district": "北區",
       "extra": {
         "code": "DWA00033385",
         "unifiedId": "9028042"
@@ -12123,7 +12123,7 @@
       "address": "臺南市北區臺南市北區南園街109巷5號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "北區臺南市",
+      "district": "北區",
       "extra": {
         "code": "DWA00033411",
         "unifiedId": "25789757"
@@ -12134,7 +12134,7 @@
       "address": "臺南市東區臺南市東區裕興街77號2、3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "東區臺南市",
+      "district": "東區",
       "extra": {
         "code": "DWA00033420",
         "unifiedId": "13988774"
@@ -12145,7 +12145,7 @@
       "address": "臺南市北區臺南市北區文成二街212巷21弄2號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "北區臺南市",
+      "district": "北區",
       "extra": {
         "code": "DWA00033439",
         "unifiedId": "87180275"
@@ -12156,7 +12156,7 @@
       "address": "臺南市東區臺南市東區龍山街57號",
       "phone": "",
       "city": "臺南市",
-      "district": "東區臺南市",
+      "district": "東區",
       "extra": {
         "code": "DWA00033448",
         "unifiedId": "26463687"
@@ -12289,7 +12289,7 @@
       "address": "臺南市東區東寧路562號2樓、2樓-1",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033565",
         "unifiedId": "40767508",
@@ -12302,7 +12302,7 @@
       "address": "臺南市北區林森路三段197號",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00033583",
         "unifiedId": "40776844",
@@ -12315,7 +12315,7 @@
       "address": "臺南市東區崇善路642號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033592",
         "unifiedId": "40773614",
@@ -12378,7 +12378,7 @@
       "address": "臺南市東區崇明路300號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033673",
         "unifiedId": "40836195",
@@ -12391,7 +12391,7 @@
       "address": "臺南市南區萬年五街40巷20號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "DWA00033682",
         "unifiedId": "85678426",
@@ -12469,7 +12469,7 @@
       "address": "臺南市東區12鄰崇善九街43號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033754",
         "unifiedId": "85820057",
@@ -12586,7 +12586,7 @@
       "address": "臺南市東區東智街77號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00033844",
         "unifiedId": "85566251",
@@ -12664,7 +12664,7 @@
       "address": "臺南市北區育德一街330號2-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00033907",
         "unifiedId": "81664745",
@@ -12716,7 +12716,7 @@
       "address": "臺南市南區金華路一段460巷1號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "DWA00033943",
         "unifiedId": "81323424",
@@ -12755,7 +12755,7 @@
       "address": "臺南市南區福吉三街2號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "DWA00033970",
         "unifiedId": "81387186",
@@ -12781,7 +12781,7 @@
       "address": "臺南市北區南園街127巷50之1號",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00034005",
         "unifiedId": "81397500",
@@ -12794,7 +12794,7 @@
       "address": "臺南市東區文化二街70號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034014",
         "unifiedId": "81290866",
@@ -12859,7 +12859,7 @@
       "address": "臺南市東區12鄰崇善九街60號2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034078",
         "unifiedId": "47928607",
@@ -12872,7 +12872,7 @@
       "address": "臺南市東區8鄰崇善路646號",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034087",
         "unifiedId": "47930879",
@@ -12911,7 +12911,7 @@
       "address": "臺南市北區賢北街38號",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00034122",
         "unifiedId": "81286743",
@@ -12961,7 +12961,7 @@
       "address": "臺南市東區林森路一段311號3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034168",
         "unifiedId": "9592217",
@@ -13037,7 +13037,7 @@
       "address": "臺南市南區夏林路154號1-3樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "DWA00034230",
         "unifiedId": "88784822",
@@ -13050,7 +13050,7 @@
       "address": "臺南市東區仁和路113巷39號2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034249",
         "unifiedId": "9592217",
@@ -13128,7 +13128,7 @@
       "address": "臺南市東區裕英街101之1號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "DWA00034348",
         "unifiedId": "89085184",
@@ -13245,7 +13245,7 @@
       "address": "臺南市北區海安路三段818號1-2樓",
       "phone": "",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "DWA00034447",
         "unifiedId": "92402776",
@@ -14569,7 +14569,7 @@
       "address": "高雄市路竹區後鄉路37號1樓之3、5",
       "phone": "",
       "city": "高雄市",
-      "district": "路竹區後鄉",
+      "district": "路竹區",
       "extra": {
         "code": "EWA00034266",
         "unifiedId": "88059032",
@@ -16340,7 +16340,7 @@
       "address": "新北市板橋區區運路101號1樓",
       "phone": "",
       "city": "新北市",
-      "district": "板橋區區",
+      "district": "板橋區",
       "extra": {
         "code": "FWA00028127",
         "unifiedId": "41124547",
@@ -18053,7 +18053,7 @@
       "address": "新北市淡水區新市一路三段101巷168號1樓及夾層",
       "phone": "",
       "city": "新北市",
-      "district": "淡水區新市",
+      "district": "淡水區",
       "extra": {
         "code": "FWA00030223",
         "unifiedId": "72747604",
@@ -18656,7 +18656,7 @@
       "address": "新北市淡水區新市一路三段101巷32號1樓",
       "phone": "",
       "city": "新北市",
-      "district": "淡水區新市",
+      "district": "淡水區",
       "extra": {
         "code": "FWA00031006",
         "unifiedId": "91617285",
@@ -18797,7 +18797,7 @@
       "address": "新北市淡水區新市二路三段172巷27弄1、3、5號",
       "phone": "",
       "city": "新北市",
-      "district": "淡水區新市",
+      "district": "淡水區",
       "extra": {
         "code": "FWA00031240",
         "unifiedId": "",
@@ -21540,7 +21540,7 @@
       "address": "嘉義市東區林森東路151號",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "IWA00023291",
         "unifiedId": "10155447",
@@ -21553,7 +21553,7 @@
       "address": "嘉義市東區軍輝路102號1~2樓",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "IWA00023309",
         "unifiedId": "",
@@ -21566,7 +21566,7 @@
       "address": "嘉義市東區大雅路234巷25號",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "IWA00023354",
         "unifiedId": "85734953",
@@ -21579,7 +21579,7 @@
       "address": "嘉義市東區保成路63號",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "IWA00023363",
         "unifiedId": "40751750",
@@ -21592,7 +21592,7 @@
       "address": "嘉義市西區大吉街108號1-3樓",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "IWA00023372",
         "unifiedId": "10811485",
@@ -21605,7 +21605,7 @@
       "address": "嘉義市東區大業街57號",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "IWA00025019",
         "unifiedId": "",
@@ -21618,7 +21618,7 @@
       "address": "嘉義市西區國揚一街20號3樓",
       "phone": "",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "IWA00028683",
         "unifiedId": "40945530",
@@ -23146,7 +23146,7 @@
       "address": "新竹市東區新竹市光復路一段343號1-3樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00020621",
         "unifiedId": "37918263"
@@ -23157,7 +23157,7 @@
       "address": "新竹市東區新竹市埔頂路245號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00020694",
         "unifiedId": "34882713"
@@ -23168,7 +23168,7 @@
       "address": "新竹市東區新竹市公園路286號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00020702",
         "unifiedId": "37948338"
@@ -23179,7 +23179,7 @@
       "address": "新竹市東區新竹市東光路35號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00020784",
         "unifiedId": "40966696"
@@ -23190,7 +23190,7 @@
       "address": "新竹市東區新竹市東區東新路186號1、2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00021026",
         "unifiedId": "91667910"
@@ -23201,7 +23201,7 @@
       "address": "新竹市東區埔頂路522號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00021071",
         "unifiedId": "92582448",
@@ -23214,7 +23214,7 @@
       "address": "新竹市東區埔頂路586號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00021215",
         "unifiedId": "50596188",
@@ -23227,7 +23227,7 @@
       "address": "新竹市東區建功一路65號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00021279",
         "unifiedId": "99758224",
@@ -23240,7 +23240,7 @@
       "address": "新竹市東區東光路29號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00021549",
         "unifiedId": "50731071",
@@ -23253,7 +23253,7 @@
       "address": "新竹市北區南勢六街11號3樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022467",
         "unifiedId": "85420587",
@@ -23266,7 +23266,7 @@
       "address": "新竹市東區建美路27號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022656",
         "unifiedId": "42217895",
@@ -23279,7 +23279,7 @@
       "address": "新竹市東區埔頂三路77號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022665",
         "unifiedId": "40976940",
@@ -23292,7 +23292,7 @@
       "address": "新竹市東區光復路二段928號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022683",
         "unifiedId": "50572799",
@@ -23305,7 +23305,7 @@
       "address": "新竹市東區錦華街18巷23號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022692",
         "unifiedId": "50577555",
@@ -23318,7 +23318,7 @@
       "address": "新竹市東區龍山東路202號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022719",
         "unifiedId": "40976940",
@@ -23331,7 +23331,7 @@
       "address": "新竹市東區新竹市東區西大路102巷2號及2號2樓之1",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00022728",
         "unifiedId": "40977700"
@@ -23355,7 +23355,7 @@
       "address": "新竹市東區科學園路107巷26號1、2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022746",
         "unifiedId": "34918677",
@@ -23368,7 +23368,7 @@
       "address": "新竹市東區新竹市金山北一街100號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00022755",
         "unifiedId": "34945554"
@@ -23379,7 +23379,7 @@
       "address": "新竹市東區新竹市食品路134巷55號",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00022764",
         "unifiedId": "39960287"
@@ -23390,7 +23390,7 @@
       "address": "新竹市東區民生路211巷11號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022773",
         "unifiedId": "31506996",
@@ -23403,7 +23403,7 @@
       "address": "新竹市北區光華街78巷1號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022782",
         "unifiedId": "",
@@ -23416,7 +23416,7 @@
       "address": "新竹市北區新竹市水田街1號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "北區新竹市",
+      "district": "北區",
       "extra": {
         "code": "OWA00022791",
         "unifiedId": "82294952"
@@ -23427,7 +23427,7 @@
       "address": "新竹市北區武陵路179巷10號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022809",
         "unifiedId": "37862134",
@@ -23440,7 +23440,7 @@
       "address": "新竹市北區金竹一路182號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022836",
         "unifiedId": "9846697"
@@ -23462,7 +23462,7 @@
       "address": "新竹市北區東大路二段230號1-3樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022854",
         "unifiedId": "9696070",
@@ -23475,7 +23475,7 @@
       "address": "新竹市東區東路149號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022872",
         "unifiedId": "87394993"
@@ -23486,7 +23486,7 @@
       "address": "新竹市東區12鄰埔頂二路188號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022881",
         "unifiedId": "85423466",
@@ -23499,7 +23499,7 @@
       "address": "新竹市北區東大路二段184號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00022890",
         "unifiedId": "85371755",
@@ -23512,7 +23512,7 @@
       "address": "新竹市東區新莊街100、102及106號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022944",
         "unifiedId": "85281966",
@@ -23525,7 +23525,7 @@
       "address": "新竹市東區慈雲路69號1樓、1樓夾層及2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00022953",
         "unifiedId": "85222329",
@@ -23538,7 +23538,7 @@
       "address": "新竹市東區慈雲路85號3樓之1",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023006",
         "unifiedId": "72796219",
@@ -23551,7 +23551,7 @@
       "address": "新竹市東區立鵬路126號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023033",
         "unifiedId": "85222329",
@@ -23564,7 +23564,7 @@
       "address": "新竹市北區金竹路146-148號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00023042",
         "unifiedId": "72771189",
@@ -23590,7 +23590,7 @@
       "address": "新竹市北區四維路63號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00023079",
         "unifiedId": "72700973",
@@ -23603,7 +23603,7 @@
       "address": "新竹市北區育英路27號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00023088",
         "unifiedId": "72623569",
@@ -23629,7 +23629,7 @@
       "address": "新竹市東區科學園路113號1-2樓.111號1-2樓.109號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023123",
         "unifiedId": "92573314",
@@ -23642,7 +23642,7 @@
       "address": "新竹市東區占梅路26號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023141",
         "unifiedId": "92572547",
@@ -23655,7 +23655,7 @@
       "address": "新竹市東區慈雲路75號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023169",
         "unifiedId": "91364845",
@@ -23668,7 +23668,7 @@
       "address": "新竹市東區林森路203號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00023178",
         "unifiedId": "91354380",
@@ -23681,7 +23681,7 @@
       "address": "新竹市北區中清路一段368、370號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00023204",
         "unifiedId": "87564899",
@@ -23694,7 +23694,7 @@
       "address": "新竹市東區新竹市關東路23巷21號",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00024032",
         "unifiedId": "39994195"
@@ -23705,7 +23705,7 @@
       "address": "新竹市北區少年街43-1號1-2樓及45號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "OWA00024285",
         "unifiedId": "42090806",
@@ -23718,7 +23718,7 @@
       "address": "新竹市東區埔頂里慈雲路109號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00027138",
         "unifiedId": "87357245",
@@ -23731,7 +23731,7 @@
       "address": "新竹市東區經國路一段379巷15號1-2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00027796",
         "unifiedId": "31656925",
@@ -23744,7 +23744,7 @@
       "address": "新竹市東區東南街188巷13號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00027804",
         "unifiedId": "31656925",
@@ -23757,7 +23757,7 @@
       "address": "新竹市東區新竹市園區二路9路1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "東區新竹市",
+      "district": "東區",
       "extra": {
         "code": "OWA00027813",
         "unifiedId": "31769890"
@@ -23768,7 +23768,7 @@
       "address": "新竹市東區建中路40號1樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00028696",
         "unifiedId": "15585213",
@@ -23781,7 +23781,7 @@
       "address": "新竹市東區金城一路50-8號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00031016",
         "unifiedId": "91618215",
@@ -23794,7 +23794,7 @@
       "address": "新竹市東區水源街69號2樓",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00034617",
         "unifiedId": "91917620",
@@ -23807,7 +23807,7 @@
       "address": "新竹市東區世傑路230號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00034707",
         "unifiedId": "91258020",
@@ -23833,7 +23833,7 @@
       "address": "新竹市東區埔頂一路280號、282號、286號及288號",
       "phone": "",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "OWA00035148",
         "unifiedId": "85353601",
@@ -23846,7 +23846,7 @@
       "address": "新竹市北區新竹市北區武陵路179巷6-1號",
       "phone": "",
       "city": "新竹市",
-      "district": "北區新竹市",
+      "district": "北區",
       "extra": {
         "code": "OWA00035526",
         "unifiedId": "2762969"

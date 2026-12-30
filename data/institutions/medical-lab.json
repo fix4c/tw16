@@ -749,7 +749,7 @@
       "address": "新竹市東區育賢里民族路２４號１樓及地下１樓",
       "phone": "03-5247375",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9412010022",
         "group": "2",
@@ -762,7 +762,7 @@
       "address": "新竹市北區竹光路１４６號",
       "phone": "035-310345",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9412040244",
         "group": "2",
@@ -775,7 +775,7 @@
       "address": "新竹市北區光華東一街１２號２樓",
       "phone": "03-5310257",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9412041269",
         "group": "2",
@@ -866,7 +866,7 @@
       "address": "新竹市東區復興里自由路９５巷１８弄２６號１樓及２樓之２",
       "phone": "03-5330188",
       "city": "新竹市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "JY12010022",
         "group": "2",
@@ -879,7 +879,7 @@
       "address": "新竹市北區興南里西門街１５８號１樓",
       "phone": "03-5226082",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "JY12040039",
         "group": "2",
@@ -892,7 +892,7 @@
       "address": "新竹市北區演藝路２３號Ｂ１",
       "phone": "03-5351556",
       "city": "新竹市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "JY12040048",
         "group": "2",
@@ -1061,7 +1061,7 @@
       "address": "臺中市東區十甲路３４６號１樓",
       "phone": "04-22152881",
       "city": "臺中市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9417021347",
         "group": "3",
@@ -1074,7 +1074,7 @@
       "address": "臺中市北區健行路６４０．６４２號１樓",
       "phone": "04-22057046",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9417050062",
         "group": "3",
@@ -1087,7 +1087,7 @@
       "address": "臺中市北區進化路５７８－１號１樓",
       "phone": "04-22308660",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9417050071",
         "group": "3",
@@ -1100,7 +1100,7 @@
       "address": "臺中市北區太平路１１３號１樓",
       "phone": "04-22248815",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9417050133",
         "group": "3",
@@ -1113,7 +1113,7 @@
       "address": "臺中市北區忠明路３９２號．３９２之１號１樓",
       "phone": "04-22080837",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9417050437",
         "group": "3",
@@ -1126,7 +1126,7 @@
       "address": "臺中市北區中清路１段５２６號１樓",
       "phone": "04-22954868",
       "city": "臺中市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9417051578",
         "group": "3",
@@ -1568,7 +1568,7 @@
       "address": "臺中市中區三民路二段５９號１樓",
       "phone": "04-22223216",
       "city": "臺中市",
-      "district": "",
+      "district": "中區",
       "extra": {
         "code": "JY03220010",
         "group": "3",
@@ -1581,7 +1581,7 @@
       "address": "臺中市西區館前路５５號２樓之３",
       "phone": "04-23282697",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "JY03240021",
         "group": "3",
@@ -1594,7 +1594,7 @@
       "address": "臺中市西區臺灣大道二段１８６號１６樓之１",
       "phone": "04-23014233",
       "city": "臺中市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "JY03240030",
         "group": "3",
@@ -1607,7 +1607,7 @@
       "address": "臺中市南區平和里五權南路４０２號",
       "phone": "04-22653600",
       "city": "臺中市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "JY03250027",
         "group": "3",
@@ -1711,7 +1711,7 @@
       "address": "臺南市東區龍山里東門路二段２２０號",
       "phone": "06-2673209",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9421010030",
         "group": "4",
@@ -1724,7 +1724,7 @@
       "address": "臺南市南區新興里新興路１８８號",
       "phone": "06-2619736",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "9421020054",
         "group": "4",
@@ -1750,7 +1750,7 @@
       "address": "臺南市北區公園南路３３６號",
       "phone": "06-2281115",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9421040261",
         "group": "4",
@@ -1763,7 +1763,7 @@
       "address": "臺南市北區東興里東豐路４９４號",
       "phone": "06-2084560",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "9421041311",
         "group": "4",
@@ -1828,7 +1828,7 @@
       "address": "嘉義市東區公明路２５９號",
       "phone": "05-2169955",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9422010034",
         "group": "4",
@@ -1841,7 +1841,7 @@
       "address": "嘉義市東區吳鳳北路２４７號",
       "phone": "05-2275318",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9422010043",
         "group": "4",
@@ -1854,7 +1854,7 @@
       "address": "嘉義市東區民族路２６８巷７號１、２樓",
       "phone": "05-2256977",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "9422010383",
         "group": "4",
@@ -1867,7 +1867,7 @@
       "address": "嘉義市西區新榮路１５１號１樓",
       "phone": "05-2167881",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "9422021439",
         "group": "4",
@@ -1880,7 +1880,7 @@
       "address": "嘉義市西區仁愛路３４７號４樓８",
       "phone": "05-2235142",
       "city": "嘉義市",
-      "district": "",
+      "district": "西區",
       "extra": {
         "code": "9422021644",
         "group": "4",
@@ -2114,7 +2114,7 @@
       "address": "臺南市東區東安里東門路２段８３號１－２樓",
       "phone": "06-2903509",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "JY05320022",
         "group": "4",
@@ -2127,7 +2127,7 @@
       "address": "臺南市東區和平里東門路３段２５３號５樓之４",
       "phone": "06-2695829",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "JY05320031",
         "group": "4",
@@ -2140,7 +2140,7 @@
       "address": "臺南市北區北成路２９號１樓",
       "phone": "06-2815562",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "JY05350011",
         "group": "4",
@@ -2153,7 +2153,7 @@
       "address": "臺南市北區東興里小東路２３５號１－２樓",
       "phone": "06-2096589",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "JY05350020",
         "group": "4",
@@ -2166,7 +2166,7 @@
       "address": "臺南市北區海安路三段２４７號１至３樓",
       "phone": "06-2505055",
       "city": "臺南市",
-      "district": "",
+      "district": "北區",
       "extra": {
         "code": "JY05350039",
         "group": "4",
@@ -2179,7 +2179,7 @@
       "address": "臺南市東區北門路１段２２號１樓",
       "phone": "06-2270905",
       "city": "臺南市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "JY21010012",
         "group": "4",
@@ -2192,7 +2192,7 @@
       "address": "臺南市南區金華路２段２４８號１樓",
       "phone": "06-2643335",
       "city": "臺南市",
-      "district": "",
+      "district": "南區",
       "extra": {
         "code": "JY21020018",
         "group": "4",
@@ -2231,7 +2231,7 @@
       "address": "嘉義市東區中山路２１５號１樓",
       "phone": "05-2251437",
       "city": "嘉義市",
-      "district": "",
+      "district": "東區",
       "extra": {
         "code": "JY22010014",
         "group": "4",
