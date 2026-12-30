@@ -285,7 +285,11 @@ export default function HospitalsPage() {
                 </span>
                 <span className="text-xs font-medium text-slate-500">{normalizeCounty(h.region)}</span>
               </div>
-              <h3 className="font-serif text-xl font-bold text-slate-900 mb-2">{h.name}</h3>
+              <h3 className="font-serif text-xl font-bold text-slate-900 mb-2">
+              <Link href={`/hospitals/${h.id}`} className="hover:text-teal-700 hover:underline">
+                {h.name}
+              </Link>
+            </h3>
               <p className="text-sm text-slate-600 mb-1">{h.address}</p>
               <p className="text-sm text-slate-500 mb-5">電話：{h.phone || "—"}</p>
               <a

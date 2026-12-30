@@ -15,6 +15,7 @@ import { CATEGORIES } from "@/lib/institutions/categories";
 import { CITIES } from "@/lib/institutions/cities";
 import { loadCategory } from "@/lib/institutions/loader";
 import { resolveDistrict, shouldHaveDistrictPage } from "@/lib/institutions/districts";
+import rawHospitals from "@/data/hospitals.json";
 
 export const dynamic = "force-static";
 
@@ -256,5 +257,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls, ...symptomGuideUrls, ...countyUrls]
+
+const hospitalsData = (rawHospitals as { hospitals: { id: string }[] }).hospitals;
+const hospitalUrls: MetadataRoute.Sitemap = hospitalsData.map((h) => ({
+  url: `${baseUrl}/hospitals/${h.id}`,
+  lastModified: new Date(),
+  changeFrequency: 'monthly' as const,
+  priority: 0.7,
+}));
+
+return [...staticUrls, ...dynamicUrls, ...institutionUrls, ...districtUrls, ...diseaseUrls, ...specialtyUrls, ...examUrls, ...symptomGuideUrls, ...countyUrls, ...hospitalUrls]
 }
