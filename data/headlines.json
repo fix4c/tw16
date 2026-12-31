@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-30T02:32:27.839Z",
+  "lastUpdated": "2026-12-31T02:24:40.927Z",
   "headlines": [
     {
-      "id": "UjFc34mTps5sRORMfErgFA",
-      "title": "明年1月5日起 放寬65歲以上長者免費接種加強型流感疫苗",
-      "summary": "疾病管制署宣布自2027年1月5日起，擴大公費加強型流感疫苗接種資格，凡65歲以上尚未接種本季流感疫苗的長者皆可免費接種。目前全國公費流感疫苗尚有剩餘，呼籲符合資格者儘速至合約院所接種，以提升重症防護力。",
-      "whyItMatters": "家中有滿65歲長輩的民眾，可協助家人把握公費放寬機會完成接種，防範冬春之際流感病毒的感染威脅。",
+      "id": "VRllnpdH4h6PiJrhdAD7wQ",
+      "title": "明年起輪狀病毒疫苗納入公費 預計12.5萬名幼兒受惠",
+      "summary": "衛生福利部宣布自明年1月1日起，正式將輪狀病毒疫苗納入公費接種項目，預計首年將有約12.5萬名幼兒受惠。完整接種每名幼兒可為家長節省約5000元至6300元的疫苗費用負擔。",
+      "whyItMatters": "新手家長可依接種時程帶寶寶至合約院所施打公費輪狀病毒疫苗，減輕家庭經濟負擔並提升幼兒腸胃道防護力。",
       "sourceName": "疾病管制署",
-      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/UjFc34mTps5sRORMfErgFA?typeId=9",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeId=9",
       "sourceTier": 1,
-      "publishedAt": "2026-12-29",
-      "fetchedAt": "2026-12-30T02:31:59.945Z"
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31T02:19:14.083Z"
     },
     {
-      "id": "t634838",
-      "title": "食藥署規劃緊急事後避孕藥試辦計畫 擬開放藥局專業評估給藥",
-      "summary": "食品藥物管理署規劃緊急事後避孕藥試辦計畫，民眾未來可透過線上問卷預評或至指定藥局諮詢。藥品給予需經藥師專業評估與衛教指導，並設有保障隱私的空間與醫療轉介機制，兼顧時效性與用藥安全。",
-      "whyItMatters": "若有緊急避孕需求，民眾未來能以更有隱私且迅速的方式在藥局取得專業諮詢與適當處置，維護生育健康權益。",
-      "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634838&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
-      "sourceTier": 1,
-      "publishedAt": "2026-12-29",
-      "fetchedAt": "2026-12-30T02:31:59.945Z"
-    },
-    {
-      "id": "cp-16-88925-1",
-      "title": "全國首座兒少專屬心智病房啟用 提升兒童精神醫療照護品質",
-      "summary": "衛生福利部補助臺大兒童醫院建置全國首座兒童青少年專屬心智病房，由跨專業團隊提供適齡照護。因應學童心智健康需求，政府預計分年於全台北、中、南區布建專屬心智病房，完善兒少醫療網絡。",
-      "whyItMatters": "家中有情緒或心智健康需求的兒少，未來能獲得獨立且專屬的專業精神醫療服務，改善過去缺乏兒少專屬病房的困境。",
+      "id": "cp-16-88931-1",
+      "title": "推動電子處方箋 憑手機APP即可至藥局快速領藥",
+      "summary": "健保署推動電子處方箋服務，以數位化取代傳統紙本處方箋。民眾看診後可利用健保快易通或醫院APP，出示條碼由健保特約藥局藥師掃描，即可快速完成調劑領藥。",
+      "whyItMatters": "民眾與慢性病患無須擔心紙本處方箋遺失，出示手機條碼即可至特約藥局領藥，提升就醫領藥的便利性與效率。",
       "sourceName": "衛生福利部",
-      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88925-1.html",
+      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88931-1.html",
+      "sourceTier": 1,
+      "publishedAt": "2026-12-30",
+      "fetchedAt": "2026-12-31T02:19:14.083Z"
+    },
+    {
+      "id": "t634828",
+      "title": "食藥署規劃緊急事後避孕藥試辦計畫 增加藥局取得管道",
+      "summary": "食藥署著手規劃緊急事後避孕藥試辦計畫，採雙軌模式保留原處方藥管理，另開放具備隱私諮詢空間的指定藥局供藥。民眾透過線上初步評估或現場藥師衛教評估後，即可於社區藥局取得藥品。",
+      "whyItMatters": "有緊急避孕需求的民眾未來可透過專業藥師諮詢與評估，在保護個人隱私的前提下更快速、便利地取得藥物與相關衛教資訊。",
+      "sourceName": "食品藥物管理署",
+      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634828&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
       "sourceTier": 1,
       "publishedAt": "2026-12-29",
-      "fetchedAt": "2026-12-30T02:31:59.945Z"
+      "fetchedAt": "2026-12-31T02:19:14.083Z"
     }
   ]
 }
