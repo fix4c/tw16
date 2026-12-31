@@ -3315,4 +3315,58 @@ B. GitHub Actions workflow `.github/workflows/daily-update.yml`
     /counties、/hospitals）
   - 檔案數 3,262 不變
 
+
+----------------------------------------------------------------
+【70】v5.26：Header 響應式斷點調整（平板改漢堡選單）
+----------------------------------------------------------------
+【問題】
+  平板直式（768–1023px）顯示水平導覽，5 組選單（找院所/
+  醫療知識/健康工具/排行榜/關於）擠壓到左側 Logo。
+  使用者反映平板上的目錄擠壓 Logo。
+
+【解法：5 處 md: → lg:】
+  app/components/Header.tsx（只有 1 個檔案）：
+  1. 第 16 行：flex-col md:flex-row md:items-center
+     → flex-col lg:flex-row lg:items-center（整體佈局方向）
+  2. 第 33 行：md:hidden（手機按鈕區）→ lg:hidden
+  3. 第 47 行：hidden md:flex（桌面導覽）→ hidden lg:flex
+  4. 第 95 行：md:hidden（手機翻譯列）→ lg:hidden
+  5. 第 103 行：md:hidden（漢堡選單）→ lg:hidden
+
+【保留 md: 的部分（不影響佈局）】
+  第 16 行：px-4 md:px-6 py-2 md:py-3（padding）
+  第 21 行：gap-2 md:gap-3（gap）
+  第 25 行：md:h-12 md:w-12（Logo 大小）
+  第 27 行：md:text-xl（標題大小）
+
+【效果：裝置歸類（平板與手機歸為同一類）】
+  手機     < 768px        → 漢堡選單
+  平板直式 768–1023px     → 漢堡選單（原為水平導覽，已改）
+  平板橫式 1024–1279px    → 水平導覽
+  電腦     >= 1024px      → 水平導覽
+
+【驗證】
+  檔案數：3,262 不變（純 CSS 斷點變化，HTML 內容不變）
+  斷點驗證：第 16、33、47、95、103 行都是 lg:；
+    md: 只剩 padding/gap/Logo/標題
+  首頁 HTML 仍含「找院所」+「醫療知識」
+  線上首頁：200、含 lg:hidden=true、lg:flex=true
+
+【commit】
+  28f26f4  fix(responsive): move header nav breakpoint from md
+           to lg for tablet compatibility
+           （rebase 前為 a574bc2，因遠端有 2f26b59 每日自動更新）
+
+【踩坑記錄】
+  push 被拒（遠端有 2f26b59 chore: 每日自動更新醫療資訊），
+  git pull --rebase 後重放，commit a574bc2 → 28f26f4
+  → 教訓：git fetch 看到 HEAD..origin/main 有輸出時，
+    應「先 git pull --rebase origin main 再 git add + commit
+    + push」（而不是 commit 後才 rebase）
+
+變更記錄 v5.26 (2026-12-31)
+  - Header 響應式斷點調整（md → lg）
+  - 平板直式改用漢堡選單，不再擠壓 Logo
+  - 檔案數 3,262 不變
+
 ----------------------------------------------------------------
