@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-31T02:24:40.927Z",
+  "lastUpdated": "2027-01-01T02:35:08.418Z",
   "headlines": [
     {
-      "id": "VRllnpdH4h6PiJrhdAD7wQ",
-      "title": "明年起輪狀病毒疫苗納入公費 預計12.5萬名幼兒受惠",
-      "summary": "衛生福利部宣布自明年1月1日起，正式將輪狀病毒疫苗納入公費接種項目，預計首年將有約12.5萬名幼兒受惠。完整接種每名幼兒可為家長節省約5000元至6300元的疫苗費用負擔。",
-      "whyItMatters": "新手家長可依接種時程帶寶寶至合約院所施打公費輪狀病毒疫苗，減輕家庭經濟負擔並提升幼兒腸胃道防護力。",
+      "id": "20261230-rotavirus-vaccine",
+      "title": "明起輪狀病毒疫苗納入公費 預計首年惠及12.5萬名幼兒",
+      "summary": "衛生福利部疾病管制署宣布，自2027年1月1日起將輪狀病毒疫苗正式納入公費預防接種項目。每名幼兒完成完整接種後，可幫家長節省約5,000至6,300元的疫苗費用，有助於大幅減輕育兒負擔並提升嬰幼兒腸胃防護力。",
+      "whyItMatters": "家中若有即將出生或適齡的幼兒，家長可依接種時程帶孩子前往合約院所施打公費疫苗，省下數千元自費開銷並預防幼兒嚴重腹瀉。",
       "sourceName": "疾病管制署",
       "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ?typeId=9",
       "sourceTier": 1,
       "publishedAt": "2026-12-30",
-      "fetchedAt": "2026-12-31T02:19:14.083Z"
+      "fetchedAt": "2027-01-01T02:33:11.012Z"
     },
     {
-      "id": "cp-16-88931-1",
-      "title": "推動電子處方箋 憑手機APP即可至藥局快速領藥",
-      "summary": "健保署推動電子處方箋服務，以數位化取代傳統紙本處方箋。民眾看診後可利用健保快易通或醫院APP，出示條碼由健保特約藥局藥師掃描，即可快速完成調劑領藥。",
-      "whyItMatters": "民眾與慢性病患無須擔心紙本處方箋遺失，出示手機條碼即可至特約藥局領藥，提升就醫領藥的便利性與效率。",
-      "sourceName": "衛生福利部",
-      "sourceUrl": "https://www.mohw.gov.tw/cp-16-88931-1.html",
-      "sourceTier": 1,
-      "publishedAt": "2026-12-30",
-      "fetchedAt": "2026-12-31T02:19:14.083Z"
-    },
-    {
-      "id": "t634828",
-      "title": "食藥署規劃緊急事後避孕藥試辦計畫 增加藥局取得管道",
-      "summary": "食藥署著手規劃緊急事後避孕藥試辦計畫，採雙軌模式保留原處方藥管理，另開放具備隱私諮詢空間的指定藥局供藥。民眾透過線上初步評估或現場藥師衛教評估後，即可於社區藥局取得藥品。",
-      "whyItMatters": "有緊急避孕需求的民眾未來可透過專業藥師諮詢與評估，在保護個人隱私的前提下更快速、便利地取得藥物與相關衛教資訊。",
-      "sourceName": "食品藥物管理署",
-      "sourceUrl": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t634828&utm_source=rss&utm_medium=feed&utm_campaign=rss_subscription",
+      "id": "20261229-flu-vaccine-elderly",
+      "title": "1月5日起放寬65歲以上長者免費接種加強型流感疫苗",
+      "summary": "疾管署表示，為因應冬季潛在流感疫情並加強保護高風險族群，自2027年1月5日起擴大公費加強型流感疫苗接種對象。凡於民國51年12月31日以前出生、且本季尚未接種流感疫苗的65歲以上長者均可施打。",
+      "whyItMatters": "家中如有長輩尚未完成本季流感疫苗接種，請把握機會儘速前往院所評估施打加強型疫苗，降低冬季呼吸道重症風險。",
+      "sourceName": "疾病管制署",
+      "sourceUrl": "https://www.cdc.gov.tw/Bulletin/Detail/UjFc34mTps5sRORMfErgFA?typeId=9",
       "sourceTier": 1,
       "publishedAt": "2026-12-29",
-      "fetchedAt": "2026-12-31T02:19:14.083Z"
+      "fetchedAt": "2027-01-01T02:33:11.012Z"
+    },
+    {
+      "id": "20131023-smartphone-eye-health",
+      "title": "關燈看手機恐致失明？眼科專家破解黃斑部病變迷思",
+      "summary": "針對網路盛傳「在黑暗中看手機易罹患眼底癌症或失明」的訊息，眼科專家澄清該說法缺乏科學根據。黃斑部病變需經眼底光學相干斷層掃描等專業檢查才能確診，平時亦可適量補充葉黃素進行眼部保健。",
+      "whyItMatters": "民眾無須過度恐慌網路謠言，但長時間在暗處使用手機仍易導致眼睛疲勞，建議保持適當光源與用眼休息。",
+      "sourceName": "新華網",
+      "sourceUrl": "http://news.xinhuanet.com/health/2013-10/23/c_125583915.htm",
+      "sourceTier": 1,
+      "publishedAt": "2013-10-23",
+      "fetchedAt": "2027-01-01T02:33:11.012Z"
     }
   ]
 }
